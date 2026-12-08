@@ -1,0 +1,2223 @@
+www.Padasalai.Net
+PACM H S S – 10th SCIENCE - 1 M
+2024-2025
+Prepared by – G.Ragupathi
+choose, Fill, Match, T/F
+QUARTERLY PORTION
+UNIT 1
+I. Choose the correct answer
+1) Inertia of a body depends on
+a) weight of the object
+b) acceleration due to gravity of the planet
+c) mass of the object
+d) Both a & b
+2) Impulse is equals to
+a) rate of change of momentum
+b) rate of force and time
+c) change of momentum
+d) rate of change of mass
+3) Newton’s III law is applicable
+a) for a body is at rest
+b) for a body in motion
+c) both a & b
+d) only for bodies with equal masses
+4) Plotting a graph for momentum on the
+Y-axis and time on X-axis. slope of momen-
+tum-time graph gives
+a) Impulsive force b) Acceleration
+c) Force d) Rate of force
+5) In which of the following sport the
+turning
+of effect of force used
+a) swimming b) tennis
+c) cycling d) hockey
+6) The unit of ‘g’ is m s-2. It can be also
+expressed as
+Kindly Send me Your Key Answer to O
+
+===PAGEHALF===
+
+www.Trb Tnpsc.Com
+MARK – BOOK BACK QUESTIONS
+- BATCH
+a) cms-1 b) Nkg-1
+c) Nm2kg-1 d) cm2s-2
+7) One kilogram force equals to
+a) 9.8 dyne b) 9.8 × 104 N
+c) 98 × 104 dyne d) 980 dyne
+8) The mass of a body is measured on
+planet Earth as M kg. When it is taken to a
+planet of radius half that of the Earth then
+its value will be____kg
+a) 4 M b) 2M c) M/4 d) M9) If the Earth
+shrinks to 50% of its real radius its mass
+remaining the same, the weight of a
+body on the Earth will
+a) decrease by 50% b) increase by 50%
+c) decrease by 25% d) increase by 300%
+10) To project the rockets which of the
+follow-ing principle(s) is /(are) required?
+a) Newton’s third law of motion
+b) Newton’s law of gravitation
+c) law of conservation of linear momentum
+d) both a and c
+II. Fill in the blanks
+1. To produce a displacement ___________
+is required
+2. Passengers lean forward when sudden
+brake is applied in a moving vehicle. This
+can be explained by ___________
+3. By convention, the clockwise moments
+are taken as ___________ and the
+anticlockwise moments are taken
+as__________
+4. ____ is used to change the speed of car.
+5. A man of mass 100 kg has a weight of
+___________ at the surface of the Earth
+Our email id - Padasalai.net@gmail.Com
+
+===PAGEHALF===
+
+www.Padasalai.Net
+III. State whether the following
+statements are true or false. Correct
+the statement if it is false.
+1. The linear momentum of a system of
+particles is always conserved.
+2. Apparent weight of a person is always
+equal to his actual weight
+3. Weight of a body is greater at the
+equator and less at the polar region.
+4. Turning a nut with a spanner having a
+short handle is so easy than one with a
+long handle.
+5. There is no gravity in the orbiting space
+station around the Earth. So the astronauts
+feel weightlessness.
+IV. Match the following
+Column I Column II
+a. Newton’s I law - propulsion of a rocket
+b. Newton’s II law - Stable equilibrium of
+a body
+c. Newton’s III law - Law of force
+d. Law of conservation
+of Linear momentum - Flying nature of
+bird
+UNIT 2
+I Choose the correct answer
+1. The refractive index of four substances A,
+B, C and D are 1.31, 1.43, 1.33, 2.4
+respectively.
+The speed of light is maximum in
+a) A b) B c) C d) D
+2. Where should an object be placed so
+that a real and inverted image of same size
+is
+Kindly Send me Your Key Answer to O
+
+===PAGEHALF===
+
+www.Trb Tnpsc.Com
+obtained by a convex lens
+a) f b) 2f c) infinity d) between f and 2f
+3. A small bulb is placed at the principal
+focus of a convex lens. When the bulb is
+switched on, the lens will produce
+a) a convergent beam of light
+b) a divergent beam of light
+c) a parallel beam of light
+d) a coloured beam of light
+4. Magnification of a convex lens is
+a) Positive b) negativec) either positive or
+negative d) zero
+5. A convex lens forms a real, diminished
+point sized image at focus. Then the
+position of the object is at
+a) focus b) infinity
+c) at 2f d) between f and 2f
+6. Power of a lens is –4D, then its focal
+length is
+a) 4m b) –40m
+c) –0.25 m d) –2.5 m
+7. In a myopic eye, the image of the object
+is formed
+a) behind the retina b) on the retina
+c) in front of the retina d) on the blind spot
+8. The eye defect ‘presbyopia’ can be
+corrected by
+a) convex lens b) concave lens
+c) convex mirror d) Bi focal lens
+9. Which of the following lens would you
+prefer
+to use while reading small letters found in
+a dictionary?
+a) A convex lens of focal length 5 cm
+b) A concave lens of focal length 5 cm
+c) A convex lens of focal length 10 cm
+d) A concave lens of focal length 10 cm
+10. If VB, VG, VR be the velocity of blue,
+Our email id - Padasalai.net@gmail.Com
+
+===PAGEHALF===
+
+www.Padasalai.Net
+green and red light respectively in a glass
+prism, then which of the following
+statement gives the correct relation?
+a) VB = VG = VR b) VB > VG >VR
+c) VB < VG < VR d) VB < VG > VR
+II. Fill in the blanks:
+1. The path of the light is called as
+2. The refractive index of a transparent
+medium is always greater than
+3. If the energy of incident beam and the
+scattered beam are same, then the
+scattering of light is called as scattering.
+4. According to Rayleigh’s scattering law,
+the amount of scattering of light is
+inversely proportional to the fourth power
+of its
+5. Amount of light entering into the eye is
+controlled by
+III. True or False. If false correct it.
+1. Velocity of light is greater in denser
+medium than in rarer medium
+2. The power of lens depends on the focal
+length of the lens
+3. Increase in the converging power of eye
+lens cause ‘hypermetropia’
+4. The convex lens always gives small
+virtual image.
+IV. Match the following:
+Column - I Column - II
+1 Retina a) Path way of light
+2 Pupil b) Far point comes
+closer
+3 Ciliary muscles c) near point moves
+4 Myopia d) Screen of the eye
+Away
+5 Hypermetropia e) Power of
+accommodation
+Kindly Send me Your Key Answer to O
+
+===PAGEHALF===
+
+www.Trb Tnpsc.Com
+UNIT 3
+I. Choose the correct answer
+1. The value of universal gas constant
+a) 3.81 Jmol–1 K–1 b) 8.03 Jmol–1 K–1
+c) 1.38 Jmol– 1K–1 d) 8.31 Jmol–1K–1
+2. If a substance is heated or cooled, the
+change in mass of that substance is
+a) positive b) negative c) zero d) none of
+the above
+3. If a substance is heated or cooled, the
+linear expansion occurs along the axis of
+a) X or –X b) Y or –Y c) both (a) and (b) d) (a)
+or (b)
+4. Temperature is the average
+___________ of the molecules of a
+substance
+a) difference in K.E and P.E b) sum of P.E
+and K.E
+c) difference in T.E and P.E d) difference in
+K.E and T.E
+5. In the Given diagram, the possible
+direction of heat energy transformation is
+II. Fill in the blanks:
+1. The value of Avogadro number
+________
+2. The temperature and heat are
+_________ quantities
+Our email id - Padasalai.net@gmail.Com
+
+===PAGEHALF===
+
+www.Padasalai.Net
+3. One calorie is the amount of heat energy
+required to raise the temperature of
+_______ of water through______.
+4. According to Boyle’s law, the shape of
+the graph between pressure and reciprocal
+of volume is ________________
+III. State whether the following
+statements are true or false, if false
+explain why?
+1. For a given heat in liquid, the apparent
+expansion is more than that of real
+expansio
+2. Thermal energy always flows from a
+system at higher temperature to a system
+at lower temperature.
+3. According to Charles’s law, at constant
+pressure, the temperature is inversely
+proportional to volume.
+IV. Match
+Column-I Column-II
+1. Linear expansion - (a) change in
+volume
+2. Superficial expansion - (b) hot body to
+cold body
+3. Cubical expansion -(c) 1.381 X 10-23 JK-1
+4. Heat transformation - (d) change
+inlength
+5. Boltzmann constant - (e) change in area
+UNIT 4
+I. Choose the best answer
+1. Which of the following is correct?
+a) Rate of change of charge is electrical
+power.
+b) Rate of change of charge is current.
+Kindly Send me Your Key Answer to O
+
+===PAGEHALF===
+
+www.Trb Tnpsc.Com
+c) Rate of change of energy is current.
+d) Rate of change of current is charge.
+2. SI unit of resistance is
+a) mho b) joule
+c) ohm d) ohm meter
+3. In a simple circuit, why does the bulb
+glow when you close the switch?
+a) The switch produces electricity.
+b) Closing the switch completes the circuit.
+c) Closing the switch breaks the circuit.
+d) The bulb is getting charged.
+4. Kilowatt hour is the unit of
+a) resistivity b) conductivity
+c) electrical energy d) electrical power
+II. Fill in the blanks
+1. When a circuit is open, _____________
+cannot pass through it.
+2. The ratio of the potential difference to
+the current is known as ________.
+3. The wiring in a house consists of
+_________ circuits.
+4. The power of an electric device is a
+product of _________ and __________.
+5. LED stands for ___________________.
+III. State whether the following
+statements are true or false: If false
+correct the statement.
+1. Ohm’s law states the relationship
+between power and voltage.
+2. MCB is used to protect house hold
+electrical appliances.
+3. The SI unit for electric current is the
+coulomb.
+4. One unit of electrical energy consumed
+is equal to 1000 kilowatt hour.
+5. The effective resistance of three
+resistors connected in series is lesser than
+Our email id - Padasalai.net@gmail.Com
+
+===PAGEHALF===
+
+www.Padasalai.Net
+the lowest
+of the individual resistances.
+IV. Match the following
+Column - I Column - II
+(i) electric current (a) volt
+(ii) potential difference (b) ohm meter
+(iii) specific resistance (c) watt
+(iv) electrical power (d) joule
+(v) electrical energy (e) ampere
+UNIT 7
+I. Choose the best answer.
+1. Which of the following has the smallest
+mass?
+a. 6.023 × 1023 atoms of He b. 1 atom of He
+c. 2 g of He d. 1 mole atoms of He
+2. Which of the following is a triatomic
+molecule?
+a. Glucose b. Helium
+c. Carbon dioxide d. Hydrogen
+3. The volume occupied by 4.4 g of CO at
+2
+S.T.P
+a. 22.4 litre b. 2.24 litre
+c. 0.24 litre d. 0.1 litre
+4. Mass of 1 mole of Nitrogen atom is
+a. 28 amu b. 14 amu c. 28 g d. 14 g
+5. Which of the following represents 1 amu?
+a. Mass of a C – 12 atom b. Mass of a
+hydrogen atom
+c. 1/12th of the mass of a C – 12 atom d.
+Mass of O – 16 atom
+6. Which of the following statement is
+incorrect?
+a. 12 gram of C – 12 contains Avogadro’s
+number of atoms.
+b. One mole of oxygen gas contains
+Kindly Send me Your Key Answer to O
+
+===PAGEHALF===
+
+www.Trb Tnpsc.Com
+Avogadro’s number of molecules.
+c. One mole of hydrogen gas contains
+Avogadro’s number of atoms.
+d. One mole of electrons stands for 6.023 ×
+1023 electrons.
+7. The volume occupied by 1 mole of a
+diatomic gas at S.T.P is
+a. 11.2 litre b. 5.6 litre
+c. 22.4 litre d. 44.8 litre
+8. In the nucleus of Ca40, there are
+20
+a. 20 protons and 40 neutrons b. 20
+protons and 20 neutrons
+c. 20 protons and 40 electrons d. 40
+protons and 20 electrons
+9. The gram molecular mass of oxygen
+molecule is
+a. 16 g b. 18 g c. 32 g d. 17 g
+10. 1 mole of any substance contains ____
+molecules.
+a. 6.023 × 1023 b. 6.023 × 10-23
+c. 3.0115 × 1023 d. 12.046 × 1023
+II. Fill in the blanks
+1. Atoms of different elements having
+_______ mass number, but ________
+atomic
+numbers are called isobars.
+2. Atoms of different elements having
+same number of ___________ are called
+isotones.
+3. Atoms of one element can be
+transmuted into atoms of other element
+by ________
+4. The sum of the numbers of protons and
+neutrons of an atom is called its
+__________
+5. Relative atomic mass is otherwise
+known as __________
+6. The average atomic mass of hydrogen is
+Our email id - Padasalai.net@gmail.Com
+
+===PAGEHALF===
+
+www.Padasalai.Net
+___________ amu.
+7. If a molecule is made of similar kind of
+atoms, then it is called ____________
+atomic molecule.
+8. The number of atoms present in a
+molecule is called its ____________
+9. One mole of any gas occupies ________
+ml at S.T.P
+10 Atomicity of phosphorous is
+___________
+III. Match the following
+1. 8 g of O - 4 moles
+2
+2. 4 g of H - 0.25 moles
+2
+3. 52 g of He - 2 moles
+4. 112 g of N - 0.5 moles
+2
+5. 35.5 g of Cl - 13 moles
+2
+IV. True or False: (If false give the
+correct statement)
+1. Two elements sometimes can form
+more than one compound.
+2. Noble gases are Diatomic
+3. The gram atomic mass of an element has
+no unit
+4. 1 mole of Gold and Silver contain same
+number of atoms
+5. Molar mass of CO is 42g.
+2
+UNIT 8
+I. Choose the best answer.
+1. The number of periods and groups in the
+periodic table are______.
+a) 6,16 b) 7,17 c) 8,18 d) 7,18
+2. The basis of modern periodic law
+is______.
+a) atomic number b) atomic mass c)
+isotopic mass d) number of neutrons
+3. _____ group contains the member of
+halogen family.
+Kindly Send me Your Key Answer to O
+
+===PAGEHALF===
+
+www.Trb Tnpsc.Com
+a) 17th b) 15th c) 18th d) 16th
+4. _____ is a relative periodic property
+a) atomic radii b) ionic radii c) electron
+affinity d) electronegativity
+5. Chemical formula of rust is ________.
+a) FeO.xH O b) FeO .xH O c) Fe O .xH O
+2 4 2 2 3 2
+d) FeO
+6. In the alumino thermic process the role
+of Al is _____.
+a) oxidizing agent b) reducing agent
+c) hydrogenating agent d) sulphurising
+agent
+7. The process of coating the surface of
+metal with a thin layer of zinc is
+called______.
+a) painting b) thinning
+c) galvanization d) electroplating
+8. Which of the following have inert gases
+2 electrons in the outermost shell.
+a) He b) Ne c) Ar d) Kr
+9. Neon shows zero electron affinity due to
+_____.a) stable arrangement of neutrons
+b) stable configuration of electrons
+c) reduced size
+d) increased density
+10. ______ is an important metal to form
+amalgam.
+a) Ag b) Hg c) Mg d) Al
+II. Fill in the blanks
+1. If the electronegativity difference
+between two bonded atoms in a molecule
+is greater than 1.7, the nature of bonding is
+______
+2. ________ is the longest period in the
+periodical table.
+3. ________ forms the basis of modern
+periodic table.
+Our email id - Padasalai.net@gmail.Com
+
+===PAGEHALF===
+
+www.Padasalai.Net
+4. If the distance between two Cl atoms in
+Cl2molecule is 1.98Å, then the radius of Cl
+atom is ________.
+5. Among the given species A–,A+, and A,
+the smallest one in size is ________.
+6. The scientist who propounded the
+modern periodic law is ________.
+7. Across the period, ionic radii
+________(increases,decreases).
+8. ________ and ________ are called inner
+transition elements.
+9. The chief ore of Aluminium is ________.
+10.The chemical name of rust is ________.
+III. Match the following
+1. Galvanisation - Noble gas elements
+2. Calcination - Coating with Zn
+3. Redox reaction - Silver-tin amalgam
+4. Dental filling - Alumino thermic process
+5. Group 18 elements- Heating in the
+absence of air
+IV. True or False: (If false give the
+correct statement)
+1. Moseley’s periodic table is based on
+atomic mass.
+2. Ionic radius increases across the period
+from left to right.
+3. All ores are minerals; but all minerals
+cannot be called as ores;
+4. Al wires are used as electric cables due
+to their silvery white colour.
+5. An alloy is a heterogenous mixture of
+metals
+UNIT 9
+1. Choose the correct answer.
+1. A solution is a __________ mixture.
+Kindly Send me Your Key Answer to O
+
+===PAGEHALF===
+
+www.Trb Tnpsc.Com
+a. homogeneous b. heterogeneous
+c. homogeneous and heterogeneous
+d. non homogeneous
+2. The number of components in a binary
+solution is __________
+a. 2 b. 3 c. 4 d. 5
+3. Which of the following is the universal
+solvent?
+a. Acetone b. Benzene
+c. Water d. Alcohol
+4. A solution in which no more solute can
+be dissolved in a definite amount of
+solvent at a
+given temperature is called _______
+a. Saturated solution b. Un saturated
+solution
+c. Super saturated solution d. Dilute
+solution
+5. Identify the non aqueous solution.
+a. sodium chloride in water b. glucose in
+water
+c. copper sulphate in water d. sulphur in
+carbon-di-sulphide
+6. When pressure is increased at constant
+temperature the solubility of gases in
+liquid ___________.
+a. No change b. increases
+c. decreases d. no reaction
+7. Solubility of NaCl in 100 ml water is 36 g.
+If 25 g of salt is dissolved in 100 ml of
+water how much more salt is required for
+saturation _____________.
+a. 12g b. 11g c. 16g d. 20g
+8. A 25% alcohol solution means
+a. 25 ml alcohol in 100 ml of water b. 25 ml
+alcohol in 25 ml of water
+c. 25 ml alcohol in 75 ml of water d. 75 ml
+alcohol in 25 ml of water
+Our email id - Padasalai.net@gmail.Com
+
+===PAGEHALF===
+
+www.Padasalai.Net
+9. Deliquescence is due to __________
+a. Strong affinity to water b. Less affinity to
+water
+c. Strong hatred to waterd. Inertness to
+water
+10. Which of the following is hygroscopic in
+nature?
+a. ferric chloride b. copper sulphate penta
+hydrate c. silica gel d. none of the above
+II. Fill in the blanks
+1. The component present in lesser
+amount, in a solution is called _______
+2. Example for liquid in solid type solution
+is _____
+3. Solubility is the amount of solute
+dissolved in _____ g of solvent.
+4. Polar compounds are soluble in _____
+solvents
+5. Volume persentage decreases with
+increases in temperature because _____
+III. Match the following
+1. Blue vitriol – CaSO 2H O
+4 2
+2. Gypsum – CaO
+3. Deliquescence – CuSO 5H O
+4 2
+4. Hygroscopic – NaOH
+IV. True or False: (If false give the
+correct statement)
+1. Solutions which contain three
+components are called binary solution.
+2. In a solution the component which is
+present in lesser amount is called solvent.
+3. Sodium chloride dissolved in water
+forms a non-aqueous solution.
+4. The molecular formula of green vitriol is
+MgSO 7H O
+4 2
+5. When Silica gel is kept open, it absorbs
+Kindly Send me Your Key Answer to O
+
+===PAGEHALF===
+
+www.Trb Tnpsc.Com
+moisture from the air, because it is
+hygroscopic in nature
+UNIT 12
+I. Choose the correct answer
+1. Casparian strips are present in the
+_____________ of the root.
+a) cortex b) pith
+c) pericycle d) endodermis
+2. The endarch condition is the
+characteristic feature of
+a) root b) stem c) leaves d) flower
+3. The xylem and phloem arranged side by
+side on same radius is called _________
+a) radial b) amphivasal c) conjoint d) None
+of these
+4. Which is formed during anaerobic
+respiration
+a) Carbohydrate b) Ethyl alcohol b) Acetyl
+CoA d) Pyruvate
+5. Kreb’s cycle takes place in
+a) chloroplast b) mitochondrial matrix
+c) stomata d) inner mitochondrial
+membrane
+6. Oxygen is produced at what point during
+photosynthesis ?
+a) when ATP is converted to ADP b) when
+CO2 is fixed
+c) when H2O is splitted d) All of these
+II. Fill in the blanks.
+1. The innermost layer of cortex in root is
+called ____________.
+2. Xylem and phloem are arranged in an
+alternate radii constitute a vascular bundle
+called ____________.
+3. Glycolysis takes place in
+_______________.
+Our email id - Padasalai.net@gmail.Com
+
+===PAGEHALF===
+
+www.Padasalai.Net
+4. The source of O2 liberated in
+photosynthesis is ________________.
+5. ______________ is ATP factory of the
+cells
+III. State whether the statements are
+true or false. Correct the false
+statement.
+1. Phloem tissue is involved in the
+transport of water in plant.
+2. The waxy protective covering of a plant
+is called as cuticle.
+3. In monocot stem cambium is present in
+between xylem and phloem.
+4. Palisade parenchyma cells occur below
+upper epidermis in dicot root.
+5. Mesophyll contains chlorophyll.
+6. Anaerobic respiration produces more
+ATP than aerobic respiration.
+IV. Match the following
+1. Amphicribal - Dracaena
+2. Cambium - Translocation of food
+3. Amphivasal - Fern
+4. Xylem - Secondary growth
+5. Phloem - Conduction of wate
+UNIT 13
+I. Choose the correct answer
+1. In leech locomotion is performed by
+a) Anterior sucker b) Parapodia
+c) Setae d) Contraction and relaxation of
+muscles
+2. The segments of leech are known as
+a) Metameres (somites) b) Proglottidsc)
+Strobila d) All the above
+3. Pharyngeal ganglion in leech is a part of
+a) Excretory system b) Nervous system
+c) Reproductive system d) Respiratory
+Kindly Send me Your Key Answer to O
+
+===PAGEHALF===
+
+www.Trb Tnpsc.Com
+system
+4. The brain of leech lies above the
+a) Mouth b) Buccal Cavity c) Pharynx d)
+Crop
+5. The body of leech has
+a) 23 segments b) 33 segments c) 38
+segments d) 30 segments
+6. Mammals are ______________ animals.
+a) Cold blooded b) Warm blooded c)
+Poikilothermic d) All the above
+7. The animals which give birth to young
+ones are
+a) Oviparous b) Viviparous c)
+Ovoviviparous d) All the above
+II. Fill in the blanks
+1. The posterior sucker is formed by the
+fusion of the ___________ segments.
+2. The existence of two sets of teeth in the
+life of an animal is called ______ dentition.
+3. The anterior end of leech has a lobe-like
+structure called _____________.
+4. The blood sucking habit of leech is
+known as _________.
+5. ___________ separate nitrogenous
+waste from the blood in rabbit.
+7. _____________ spinal nerves are
+present in rabbit.
+III. Identify whether the statements
+are True or False. Correct the false
+statement
+1. An anticoagulant present in saliva of
+leech is called heparin.
+2. The vas deferens serves to transport the
+ovum.
+3. Diastema is a gap between premolar
+and molar teeth in rabbit.
+Our email id - Padasalai.net@gmail.Com
+
+===PAGEHALF===
+
+www.Padasalai.Net
+4. The cerebral hemispheres of rabbit are
+connected by band of nerve tissue called
+corpora quadrigemina.
+5.The rabit has third eye- lid called
+lympanie membrane which is movable
+IV. Match columns I, II and III
+correctly
+Organs - Membrne covering - Location
+Brain - pleura - abdominalcavity
+Kidney - capsule - mediastinum
+Heart - meninges - enclosed
+thoraciccavity
+Lungs - pericardium - cranial cavity
+UNIT 14
+I. Choose the correct answer
+1. Active transport involves
+a) movement of molecules from lower to
+higher concentration b) expenditure of
+energy
+c) it is an uphill task d) all of the above
+2. Water which is absorbed by roots is
+transported to aerial parts of the plant
+through
+a) cortex b) epidermis c) phloem d) xylem
+3. During transpiration there is loss of
+a) carbon dioxide b) oxygen c) water d)
+none of the above
+4. Root hairs are
+a) cortical cell b) projection of epidermal
+cell c) unicellular d) both b and c
+5. Which of the following process requires
+energy?
+a) active transport b) diffusion c) osmosis d)
+all of them
+6. The wall of human heart is made of
+Kindly Send me Your Key Answer to O
+
+===PAGEHALF===
+
+www.Trb Tnpsc.Com
+a) Endocardium b) Epicardium c)
+Myocardium d) All of the above
+7. Which is the correct sequence of blood
+flow
+a) ventricle atrium vein arteries b) atrium
+ventricle veins arteries
+c) atrium ventricle arteries vein d)
+ventricles vein atrium arteries
+8. A patient with blood group O was
+injured in an accident and has blood loss.
+Which group of blood should be used by
+doctor for transfusion?
+a) O group b) AB group c) A or B group d)
+all blood group
+9. ‘Heart of heart’ is called
+a) SA node b) AV node c) Purkinje fibres d)
+Bundle of His
+10. Which one of the following shows
+correct composition of blood
+a) Plasma - Blood + Lymphocyte b) Serum -
+Blood + Fibrinogen
+c) Lymph - Plasma + RBC + WBC d) Blood -
+Plasma + RBC+ WBC +Platelets
+II. Fill in the blanks
+1. __________ involves evaporative loss of
+water from aerial parts.
+2. Water enters into the root hair cell
+through __________ membrane.
+3. Part of the root that absorbs water from
+the soil is __________.
+4. Normal blood pressure is __________.
+5. The normal human heartbeat rate is
+about ____________ time per minute.
+III. Match the following
+Section I
+1. Symplastic pathway - Leaf
+2. Transpiration - Plasmodesmata
+Our email id - Padasalai.net@gmail.Com
+
+===PAGEHALF===
+
+www.Padasalai.Net
+3. Osmosis - Pressure in xylem
+4. Root Pressure - Pressure gradient
+Section II
+1. Leukemia - Thrombocytes
+2. Platelets - Phagocyte
+3. Monocytes - Decrease in leucocytes
+4. Leucopenia - Blood Cancer
+5. AB blood group - Allergic condition
+6. O blood group - Inflammation
+7. Eosinophil - Absence of antigen
+8. Neutrophils - Absence of antibody
+IV. State whether True or False. If
+false write the correct statement
+1. The phloem is responsible for the
+translocation of food.
+2. Plants lose water by the process of
+transpiration.
+3. The form of sugar transported through
+the phloem is glucose.
+4. In apoplastic movement the water
+travels through the cell membrane and
+enter the cell.
+5. When guard cells lose water the stoma
+opens.
+6. Initiation and stimulation of heart beat
+take place by nerves.
+7. All veins carry deoxygenated blood.
+8. WBC defend the body from bacterial and
+viral infections.
+9. The closure of the mitral and tricuspid
+valves at the start of the ventricular systole
+produces the first sound ‘LUBB’.
+UNIT 15
+I. Choose the correct answer
+1. Bipolar neurons are found in
+(a) retina of eye (b) cerebral cortex (c)
+Kindly Send me Your Key Answer to O
+
+===PAGEHALF===
+
+www.Trb Tnpsc.Com
+embryo (d) respiratory epithelium
+2. Site for processing of vision, hearing,
+memory, speech, intelligence and thought
+is
+(a) kidney (b) ear (c) brain (d) lungs
+3. In reflex action, the reflex arc is formed
+by
+(a) brain, spinal cord, muscle (b) receptor,
+muscle, spinal cord
+(c) muscle, receptor, brain (d) receptor,
+spinal cord, muscle
+4. Dendrites transmit impulse cell body
+and axon transmit impulse cell body.
+(a) away from, away from (b) towards,
+away from
+(c) towards,towards (d) away from,
+towards
+5. The outer most of the three cranial
+meninges is
+(a) arachnoid membrane (b) piamater (c)
+duramater (d) myelin sheath
+6. There are pairs of cranial nerves and
+pairs of spinal nerves.
+(a) 12, 31 (b) 31, 12 (c) 12, 13 (d) 12, 21
+7. The neurons which carries impulse from
+the central nervous system to the muscle
+fibre.
+(a) afferent neurons (b) association neuron
+(c) efferent neuron (d) unipolar neuron
+8. Which nervous band connects the two
+cerebral hemispheres of brain?
+(a) thalamus (b) hypothalamus (c) corpus
+callosum (d) pons
+9. Node of Ranvier is found in
+(a) muscles (b) axons (c) dendrites (d)
+cyton
+10. Vomiting centre is located in.(a)
+medulla oblongata (b) stomach (c)
+Our email id - Padasalai.net@gmail.Com
+
+===PAGEHALF===
+
+www.Padasalai.Net
+cerebrum (d) hypothalamus
+11. Nerve cells do not possess
+(a) neurilemma (b) sarcolemma (c) axon (d)
+dendrites
+12. A person who met with an accident lost
+control of body temperature, water
+balance, and hunger. Which of the
+following part of brain is supposed to be
+damaged?
+(a) Medulla oblongata (b) cerebrum (c)
+pons (d) hypothalamus
+II. Fill in the blanks
+1.------ is the longest cell in our body.
+2. Impulses travels rapidly in neurons.
+3. A change in the environment that causes
+an animal to react is called .
+4. carries the impulse towards the cell
+body.
+5. The two antagonistic component of
+autonomic nervous system are and .
+6. A neuron contains all cell organelles
+except
+7. maintains the constant pressure inside
+the cranium.
+8. and increases the surface area of
+cerebrum.
+9. The part of human brain which acts as
+relay center is .
+III. State whether true or false, if
+false write the correct statement
+1. Dendrons are the longest fibres that
+conducts impulses away from the cell body.
+2. Sympathetic nervous system is a part of
+central nervous system.
+3. Hypothalamus is the thermoregulatory
+centre of human body.
+Kindly Send me Your Key Answer to O
+
+===PAGEHALF===
+
+www.Trb Tnpsc.Com
+4. Cerebrum controls the voluntary actions
+of our body.
+5. In the central nervous system
+myelinated fibres form the white matter.
+6. All the nerves in the body are covered
+and protected by meninges.
+7. Cerebrospinal fluid provides nutrition to
+brain.
+8. Reflex arc allows the rapid response of
+the body to a stimulus.
+9. Pons helps in regulating respiration.
+IV. Match the following
+Column I Column II
+A. Nissil’s granules - Forebrain
+B. Hypothalamus - Peripheral Nervous
+system
+C. Cerebellum - Cyton
+D. Schwann cell - Hindbrain
+UNIT 16
+I Choose the correct answer
+1. Gibberellins cause:
+a) Shortening of genetically tall plants b)
+Elongation of dwarf plants
+c) Promotion of rootingd) Yellowing of
+young leaves
+2. The hormone which has positive effect
+on apical dominance is:
+a) Cytokinin b) Auxin c) Gibberellin d)
+Ethylene
+3. Which one of the following hormones is
+naturally not found in plants:
+a) 2, 4-D b) GA3 c) Gibberellin d) IAA
+4. Avena coleoptile test was conducted by
+a) Darwin b) N. Smit c) Paal d) F.W. Went
+5. To increase the sugar production in
+sugarcanes they are sprayed with _______
+Our email id - Padasalai.net@gmail.Com
+
+===PAGEHALF===
+
+www.Padasalai.Net
+a) Auxin b) Cytokinin c) Gibberellins d)
+Ethylene
+6. LH is secreted by
+a) Adrenal gland b) Thyroid gland c)
+Anterior pituitary d) Hypothalamus.
+7. Identify the exocrine gland
+a) Pituitary gland b) Adrenal gland c)
+Salivary gland d) Thyroid gland
+8. Which organ acts as both exocrine gland
+as well as endocrine gland
+a) Pancreas b) Kidney c) Liver d) Lungs
+9. Which one is referred as “Master Gland”?
+a) Pineal gland b) Pituitary gland c) Thyroid
+gland d) Adrenal gland
+II Fill in the blanks
+1. _________ causes cell elongation, apical
+dominance and prevents abscission.
+2. _________ is a gaseous hormone
+involved in abscission of organs and
+acceleration of
+fruit ripening.
+3. _________ causes stomatal closure.
+4. Gibberellins induce stem elongation in
+_________ plants.
+5. The hormone which has negative effect
+on apical dominance is _________.
+6. Calcium metabolism of the body is
+controlled by _________.
+7. In the islets of Langerhans, beta cells
+secrete _________.
+8. The growth and functions of thyroid
+gland is controlled by _________.
+9. Decreased secretion of thyroid
+hormones in the children leads to
+_________.
+III Match
+Kindly Send me Your Key Answer to O
+
+===PAGEHALF===
+
+www.Trb Tnpsc.Com
+Column I Column II Column III
+Auxin Gibberella fujikuroi Abscission
+EthyleneCoconutmilkInternodallelongation
+Abscisic Coleoptile tip Apical dominance
+acid
+Cytokinin Chloroplast Ripening
+Gibberellins Fruits Cell division
+III Match the following hormones
+with their deficiency states
+Hormones Disorders
+a) Thyroxine - Acromegaly
+b) Insulin - Tetany
+c) Parathormone - Simple goitre
+d) Growth hormone - Diabetes insipidus
+e) ADH - Diabetes mellitus
+IV State whether True or false, If
+false write the correct statement
+1. A plant hormone concerned with
+stimulation of cell division and promotion
+of nutrient mobilization is cytokinin.
+2. Gibberellins cause parthenocarpy in
+tomato.
+3. Ethylene retards senescence of leaves,
+flowers and fruits.
+4. Exopthalmic goiter is due to the over
+secretion of thyroxine.
+5. Pituitary gland is divided into four lobes.
+6. Estrogen is secreted by corpus luteum.
+UNIT 17
+I. Choose the correct answer
+1. The plant which propagates with the
+help of its leaves is ___________ .
+a) Onion b) Neem c) Ginger d) Bryophyllum
+2. Asexual reproduction takes place
+through budding in ___________ .
+a) Amoeba b) Yeast c) Plasmodium d)
+Bacteria
+Our email id - Padasalai.net@gmail.Com
+
+===PAGEHALF===
+
+www.Padasalai.Net
+3. Syngamy results in the formation of
+_________ .
+a) Zoospores b) Conidi c) Zygote d)
+Chlamydospores
+4. The essential parts of a flower are
+___________ .
+a) Calyx and Corollab) Calyx and
+Androeciumc) Corolla and Gynoeciumd)
+Androecium and Gynoecium
+5. Anemophilous flowers have
+__________ .
+a) Sessile stigmab) Small smooth stigmac)
+Colored flower d) Large feathery stigma
+6. Male gametes in angiosperms are
+formed by the division of ___________ .
+a) Generative cell b) Vegetative cell c)
+Microspore mother cell d) Microspore
+7 What is true of gametes?
+a) They are diploid b) They give rise to
+gonads
+c) They produce hormonesd) They are
+formed from gonads
+8. A single highly coiled tube where sperms
+are stored, get concentrated and mature is
+known as a) Epididymis b) Vasa efferentia
+c) Vas deferens d) Seminiferous tubules
+9. The large elongated cells that provide
+nutrition to developing sperms are
+a) Primary germ cells b) Sertoli cells c)
+Leydig cells d) Spermatogonia
+10 Estrogen is secreted by
+a) Anterior pituitary b) Primary follicle c)
+Graffian follicle d) Corpus luteum
+11. Which one of the following is an IUCD?
+a) Copper – T b) Oral pills c) Diaphragm d)
+Tubectomy
+II. Fill in the blanks
+1. The embryo sac in a typical dicot at the
+Kindly Send me Your Key Answer to O
+
+===PAGEHALF===
+
+www.Trb Tnpsc.Com
+time of fertilization is ___________ .
+2. After fertilization the ovary develops
+into ___________ .
+3. Planaria reproduces asexually by
+___________ .
+4. Fertilization is __________ in humans
+5. The implantation of the embryo occurs
+at about ___________ day of fertilization
+6. ___________ is the first secretion from
+the mammary gland after child birth
+7. Prolactin is a hormone produced by
+___________ .
+III. (a) Match the following
+Column 1 Column 2
+Fission Spirogyra
+Budding Amoeba
+Fragmentation Yeast
+III. (b) Match the following terms
+with their respective meanings
+a) Parturition - 1) Duration between
+pregnancy and birth
+b) Gestation - 2) Attachment of zygote to
+endometrium
+c) Ovulation - 3) Delivery of baby from
+uterus
+d) Implantation - 4) Release of egg from
+Graafian follicle
+IV. State whether the following
+statements are True or False. Correct
+the false statement
+1. Stalk of the ovule is called pedicle.
+2. Seeds are the product of asexual
+reproduction.
+Our email id - Padasalai.net@gmail.Com
+
+===PAGEHALF===
+
+www.Padasalai.Net
+3. Yeast reproduces asexually by means of
+multiple fission.
+4. The part of the pistil which serves as a
+receptive structure for the pollen is called
+as style.
+5. Insect pollinated flowers are
+characterized by dry and smooth pollen.
+6. Sex organs produce gametes which are
+diploid.
+7. LH is secreted by the posterior pituitary.
+8. Menstrual cycle ceases during pregnancy.
+9. Surgical methods of contraception
+prevent gamete formation.
+10. The increased level of estrogen and
+progesterone is responsible for
+menstruation.
+UNIT 18
+I.Choose the correct answer
+1. According to Mendel alleles have the
+following character
+a) Pair of genes b) Responsible for
+character c) Production of gametes
+d) Recessive factors
+2. 9 : 3 : 3 : 1 ratio is due to
+a) Segregation b) Crossing over c)
+Independent assortment d) Recessiveness
+3. The region of the chromosome where
+the spindle fibres get attached during cell
+division
+a) Chromomere b) Centrosomec)
+Centromere d) Chromonema
+4. The centromere is found at the centre of
+the ________________ chromosome.
+a) Telocentric b) Metacentric c) Sub-
+metacentric d) Acrocentric
+5. The _____________ units form the
+backbone of the DNA.
+a) 5 carbon sugar b) Phosphate c)
+Kindly Send me Your Key Answer to O
+
+===PAGEHALF===
+
+www.Trb Tnpsc.Com
+Nitrogenous bases d) Sugar phosphate
+6. Okasaki fragments are joined together
+by ___________________.
+a) Helicase b) DNA polymerase c) RNA
+primer d) DNA ligase
+7. The number of chromosomes found in
+human beings are __________________.
+a) 22 pairs of autosomes and 1 pair of
+allosomes.
+b) 22 autosomes and 1 allosomec) 46
+autosomes
+d) 46 pairs autosomes and 1 pair of
+allosomes.
+8. The loss of one or more chromosome in
+a ploidy is called ___________.
+a) Tetraploidy b) Aneuploidyc) Euploidy d)
+polyploidy
+II. Fill in the blanks
+1. The pairs of contrasting character (traits)
+of Mendel are called _________.
+2. Physical expression of a gene is called
+_ _ _______
+3. The thin thread like structures found in
+the nucleus of each cell are called
+_________4. DNA consists of two
+____________ chains
+5. An inheritable change in the amount or
+the structure of a gene or a chromosome is
+called _______________.
+III. Identify whether the statement
+are True or False. Correct the false
+statement
+1. A typical Mendelian dihybrid ratio of
+F2generation is 3:1.
+2. A recessive factor is altered by the
+presence of a dominant factor.
+3. Each gamete has only one allele of a
+Our email id - Padasalai.net@gmail.Com
+
+===PAGEHALF===
+
+www.Padasalai.Net
+gene.
+4. Hybrid is an offspring from a cross
+between genetically different parent.
+5. Some of the chromosomes have an
+elongated knob-like appendages known as
+telomere.
+6. New nucleotides are added and new
+complementary strand of DNA is formed
+with the help of enzyme DNA polymerase.
+7. Down’s syndrome is the genetic
+condition with chromosomes
+IV. Match the following
+1. Autosomes - Trisomy 21
+2. Diploid condition - 9:3:3:1
+3. Allosome - 22 pair of chromosome
+4. Down’s syndrome - 2n
+5. Dihybrid ratio - 23rd pair of
+chromosome
+HALF YEARLY PORTION
+Uniit 5
+I. Choose the correct answer
+1. When a sound wave travels through air,
+the air particles
+a) vibrate along the direction of the wave
+motion
+b) vibrate but not in any fixed direction
+c) vibrate perpendicular to the direction
+of the wave motion
+d) do not vibrate
+2. Velocity of sound in a gaseous medium
+is
+330 ms–1. If the pressure is increased by 4
+times
+without causing a change in the
+temperature,
+the velocity of sound in the gas is
+Kindly Send me Your Key Answer to O
+
+===PAGEHALF===
+
+www.Trb Tnpsc.Com
+a) 330 ms–1 b) 660 ms1
+c) 156 ms–1 d) 990 ms–1
+3. The frequency, which is audible to the
+human ear is
+a) 50 kHz b) 20 kHz
+c) 15000 kHz d) 10000 kHz
+4. The velocity of sound in air at a
+particular
+temperature is 330 ms–1. What will be its
+value when temperature is doubled and
+the pressure is halved?
+a) 330 ms–1 b) 165 ms–1
+c) 330 × √2 ms–1 d) 320 / √ 2 ms–1
+5. If a sound wave travels with a frequency
+of 1.25 × 104 Hz at 344 ms–1, the
+wavelength will be
+a) 27.52 m b) 275.2 m
+c) 0.02752 m d) 2.752 m
+6. The sound waves are reflected from an
+obstacle into the same medium from
+which they were incident. Which of the
+following changes?
+a) speed b) frequency
+c) wavelength d) none of these
+7. Velocity of sound in the atmosphere of a
+planet is 500 ms–1. The minimum distance
+between the sources of sound and the
+obstacle to hear the echo, should be
+a) 17 m b) 20 m c) 25 m d) 50 m
+II. Fill up the blanks
+1. Rapid back and forth motion of a
+particle
+about its mean position is called _____
+2. If the energy in a longitudinal wave
+travelsfrom south to north, the particles of
+themedium would be vibrating in _____
+3. A whistle giving out a sound of
+frequency
+450 Hz approaches a stationary observer at
+a speed of 33 ms–1. The frequency heard by
+the observer is (speed of sound = 330 ms–1)
+______.
+4. A source of sound is travelling with a
+velocity 40 km/h towards an observer and
+Our email id - Padasalai.net@gmail.Com
+
+===PAGEHALF===
+
+www.Padasalai.Net
+emits a sound of frequency 2000 Hz. If the
+velocity of sound is 1220 km/h, then the
+apparent frequency heard by the observer
+is ___________.
+III. True or false:- (If false give the
+reason)
+1. Sound can travel through solids, gases,
+liquids and even vacuum.
+2. Waves created by Earth Quake are
+Infrasonic.
+3. The velocity of sound is independent of
+temperature.
+4. The Velocity of sound is high in gases
+than
+liquids.
+IV. Match the following
+1. Infrasonic - (a) Compressions
+2. Echo - (b) 22 kHz
+3. Ultrasonic - (c) 10 Hz
+4. High pressure
+region - (d)Ultrasonography
+Unit 6
+I. Choose the correct answer
+1. Man-made radioactivity is also known as
+_____________
+a. Induced radioactivity
+b. Spontaneous radioactivity
+c. Artificial radioactivity
+d. a & c
+2. Unit of radioactivity is _____________
+a. roentgen b. curie
+c. becquerel d. all the above
+3. Artificial radioactivity was discovered by
+____________
+a. Bequerel b. Irene Curie
+c. Roentgen d. Neils Bohr
+4. In which of the following, no change in
+mass
+number of the daughter nuclei takes place
+i) α decay ii) β decay
+iii) γ decay iv) neutron decay
+Kindly Send me Your Key Answer to O
+
+===PAGEHALF===
+
+www.Trb Tnpsc.Com
+a. (i) is correct
+b. (ii) and (iii) are correct
+c. (i) & ( iv) are correct
+d. (ii) & (iv) are correct
+5. ____________ isotope is used for the
+treatment of cancer.
+a. Radio Iodine b. Radio Cobalt
+c. Radio Carbon d. Radio Nickel
+6. Gamma radiations are dangerous
+because
+a. it affects eyes & bones
+b. it affects tissues
+c. it produces genetic disorder
+d. it produces enormous amount of heat
+7. _____________ aprons are used to
+protect
+us from gamma radiations
+a. Lead oxide b. Iron
+c. Lead d. Aluminium
+8. Which of the following statements
+is/are
+correct?
+i. α particles are photons
+ii. Penetrating power of γ radiation is very
+low
+iii. Ionization power is maximum for α rays
+iv. Penetrating power of γ radiation is very
+high
+a. (i) & (ii) are correct
+b. (ii) & (iii) are correct
+c. (iv) only correct
+d. (iii) & (iv) are correct
+9. Proton - Proton chain reaction is an
+example of -------------
+a. Nuclear fission b. α - decay
+c. Nuclear fusion d. β - decay
+10. In the nuclear reaction 6X12 α decay
+ZYA,
+the value of A & Z.
+a. 8, 6 b. 8, 4
+c. 4, 8 d. cannot be determined
+with the given data
+11. Kamini reactor is located at
+__________
+Our email id - Padasalai.net@gmail.Com
+
+===PAGEHALF===
+
+www.Padasalai.Net
+a. Kalpakkam b. Koodankulam
+c. Mumbai d. Rajasthan
+12. Which of the following is/are correct?
+i. Chain reaction takes place in a nuclear
+reactor and an atomic bomb.
+ii. The chain reaction in a nuclear reactor is
+controlled
+iii. The chain reaction in a nuclear reactor
+is not
+controlled
+iv. No chain reaction takes place in an
+atom bomb
+a. (i) only correct b. (i) & (ii) are correct
+c. (iv) only correct d. (iii) & (iv) are correct
+II. Fill in the blanks
+1. One roentgen is equal to ____________
+disintegrations per second
+2. Positron is an____________.
+3. Anemia can be cured by ____________
+isotope
+4. Abbreviation of ICRP______
+5. _________is used to measure exposure
+rate of radiation in humans.
+6. ________ has the greatest penetration
+power.
+7. YA → YA + X ; Then, X is __________
+Z Z+1
+8. XA → YAThis reaction is possible in
+Z Z
+______________ decay.
+9. The average energy released in each
+fusionreaction is about ________ J.
+10. Nuclear fusion is possible only at an
+extremely high temperature of the order
+of____ K.
+11. The radio isotope of ________ helps to
+increase the productivity of crops.
+12. If the radiation exposure is 100 R, it
+may cause ______________.
+III State whether the following
+statements
+are true or false: If false, correct the
+statement
+1. Plutonium -239 is a fissionable material.
+2. Elements having atomic number greater
+Kindly Send me Your Key Answer to O
+
+===PAGEHALF===
+
+www.Trb Tnpsc.Com
+than 83 can undergo nuclear fusion.
+3. Nuclear fusion is more dangerous than
+nuclear fission.
+4. Natural uranium U-238 is the core fuel
+used in a nuclear reactor.
+5. If a moderator is not present, then a
+nuclear reactor will behave as an atom
+bomb.
+6. During one nuclear fission on an average,
+to 3 neutrons are produced.
+us from gamma radiations
+a. Lead oxide b. Iron
+c. Lead d. Aluminium
+7. Einstein’s theory of mass energy
+equivalence is used in nuclear fission and
+fusion.
+IV. Match the following
+Match: I
+a. BARC - Kalpakkam
+b. India’s first atomic power - Apsara
+station
+c. IGCAR - Mumbai
+d. First nuclear reactor in India - Tarapur
+Match: II
+a. Fuel - lead
+b. Moderator - heavy water
+c. Control rods - cadmium rods
+d. Shield - uranium
+Match: III
+a. Soddy Fajan - Natural radioactivity
+b. Irene Curie - Displacement law
+c. Henry
+Bequerel - Mass energy equivalence
+d. Albert Einstein - Artificial Radioactivity
+Match: IV
+a. Uncontrolled fission - Hydrogen Bomb
+reaction
+b. Fertile material - Nuclear Reactor
+c. Controlled fission - Breeder reactor
+reaction
+d. Fusion reaction - Atom bomb
+Match: V
+a. Co - 60 - Age of fossil
+b. I – 131 - Function of Heart
+Our email id - Padasalai.net@gmail.Com
+
+===PAGEHALF===
+
+www.Padasalai.Net
+c. Na - 24 - Leukemia
+d. C - 14 - Thyroid disease
+Unit 10
+I. Choose the correct answer.
+1. H2(g) + Cl29(g) → 2HCl(g) is a
+a. Decomposition Reaction
+b. Combination Reaction
+c. Single Displacement Reaction
+d. Double Displacement Reaction
+2. Photolysis is a decomposition reaction
+caused by ___________
+a. heat b. electricity
+c. light d. mechanical energy
+3. A reaction between carbon and oxygen
+is represented by C(s) + O (g) → CO (g) +
+2 2
+Heat.
+In which of the type(s), the above reaction
+can be classified?
+(i) Combination Reaction
+(ii) Combustion Reaction
+(iii) Decomposition
+Reaction
+(iv) Irreversible Reaction
+a. i and ii b. i and iv
+c. i, ii and iii d. i, ii and iv
+4. The chemical equation
+Na SO (aq) + BaCl (aq) → BaSO (s)↓ +
+2 4 2 4
+2NaCl(aq)
+represents which of the following types of
+reaction?
+a. Neutralisation
+b. Combustion
+c. Precipitation
+d. Single displacement
+5. Which of the following statements are
+correct about a chemical equilibrium?
+(i) It is dynamic in nature
+(ii) The rate of the forward and backward
+reactions are equal at equilibrium
+(iii) Irreversible reactions do not attain
+chemical equilibrium
+(iv) The concentration of reactants and
+products may be different
+Kindly Send me Your Key Answer to O
+
+===PAGEHALF===
+
+www.Trb Tnpsc.Com
+a. i, ii and iii b. i, ii and iv
+c. ii, iii and iv d. i, iii and iv
+6. A single displacement reaction is
+represented
+by X(s) + 2HCl(aq) → XCl2(aq) + H2(g).
+Which of
+the following(s) could be X.
+(i) Zn (ii) Ag (iii) Cu (iv) Mg.
+Choose the best pair.
+a. i and ii b. ii and iii
+c. iii and iv d. i and iv
+7. Which of the following is not an
+“element + element → compound” type
+reaction?
+a. C(s) + O (g) → CO (g)
+2 2
+b. 2K(s) + Br (l) → 2KBr(s)
+2
+c. 2CO(g) + O (g) → 2CO (g)
+2 2
+d. 4Fe(s) + 3O (g) → 2Fe2O (s)
+2 3
+8. Which of the following represents a
+precipitation reaction?
+a. A(s) + B(s) → C(s) + D(s)
+b. A(s) + B(aq) → C(aq) + D(l)
+c. A(aq) + B(aq) → C(s) + D(aq)
+d. A(aq) + B(s) → C(aq) + D(l)
+9. The pH of a solution is 3. Its [OH–]
+concentration is
+a. 1 × 10–3 M
+b. 3 M
+c. 1 × 10–11 M
+d. 11 M
+10. Powdered CaCO reacts more rapidly
+3
+than
+flaky CaCO because of ___________.
+3
+a. large surface area
+b. high pressure
+c. high concentration
+d. high temperature
+II. Fill in the blanks
+1. A reaction between an acid and a base is
+called _________________.
+2. When lithium metal is placed in
+hydrochloric
+acid, ________ gas is evolved.
+Our email id - Padasalai.net@gmail.Com
+
+===PAGEHALF===
+
+www.Padasalai.Net
+3. The equilibrium attained during the
+melting of ice is known as ___________.
+4. The pH of a fruit juice is 5.6. If you add
+slaked lime to this juice, its pH
+_____________
+(increse/decrese)
+5. The value of ionic product of water at
+250 C is _____________.
+6. The normal pH of human blood is
+_________
+7. Electrolysis is type of _______________
+reaction
+8. The number of products formed in a
+synthesis reaction is _________
+9. Chemical volcano is an example for
+_______________ type of reaction
+10. The ion formed by dissolution of H+ in
+water is called _______________
+III. Match the following
+1. Identify the types of reaction
+REACTION TYPE
+1. NH4OH(aq) + CH3COOH(aq) → Single
+CH3COONH4(aq) + H2O Displacement
+2. Zn(s) + CuSO4(aq) →
+ZnSO4(aq) + Cu(s) - Combustion
+3. ZnCO3(s) + Heat →
+ZnO(s) + CO2(g) - Neutralisation
+4. C2H4(g) + 4O2(g) →
+2CO2(g) + 2H2O(g) + Heat - Thermal
+Decomposition
+IV. True or False: (If false give the
+correct statement)
+1. Silver metal can displace hydrogen gas
+from nitric acid.
+2. The pH of rain water containing
+dissolved gases like SO3, CO2, NO2 will
+be less than 7.
+3. At the equilibrium of a reversible
+reaction,
+Kindly Send me Your Key Answer to O
+
+===PAGEHALF===
+
+www.Trb Tnpsc.Com
+the concentration of the reactants and the
+products will be equal.
+4. Periodical removal of one of the
+products
+of a reversible reaction increases the yield.
+5. On dipping a pH paper in a solution, it
+turns into yellow. Then the solution is
+basic.
+Unit 11
+I. Choose the best answer.
+1. The molecular formula of an open chain
+organic compound is C3H6. The class of
+thecompound is
+a. alkane b. alkene c. alkyne d. alcohol
+2. The IUPAC name of an organic
+compound is3-Methyl butan-1-ol. What
+type compound it is?
+a. Aldehyde b. Carboxylic acid
+c. Ketone d. Alcohol
+3. The secondary suffix used in IUPAC
+nomenclature of an aldehyde is ____
+a. - ol b. – oic acid c. - al d. – one
+4. Which of the following pairs can be the
+successive members of a homologous
+series?
+a. C H and C H
+3 8 4 10
+b. C H and C H
+2 2 2 4
+c. CH and C H
+4 3 6
+d. C H OH and C H OH
+2 5 4 8
+5. C H OH + 3O → 2CO + 3H O is a
+2 5 2 2 2
+a. Reduction of ethanol
+b. Combustion of ethanol
+c. Oxidation of ethanoic acid
+d. Oxidation of ethanal
+6. Rectified spirit is an aqueous solution
+which
+contains about _______ of ethanol
+a. 95.5 % b. 75.5 %
+c. 55.5 % d. 45.5 %
+Our email id - Padasalai.net@gmail.Com
+
+===PAGEHALF===
+
+www.Padasalai.Net
+7. Which of the following are used as
+anaesthetics?
+a. Carboxylic acids b. Ethers
+c. Esters d. Aldehydes
+8. TFM in soaps represents ___________
+content in soap
+a. mineral b. vitamin
+c. fatty acid d. carbohydrate
+9. Which of the following statements is
+wrong about detergents?
+a. It is a sodium salt of long chain fatty
+acids
+b. It is sodium salts of sulphonic acids
+c. The ionic part in a detergent is –SO
+3
+–Na+
+d. It is effective even in hard water.
+II. Fill in the blanks
+1. An atom or a group of atoms which is
+responsible for chemical characteristics of
+an
+organic compound is called ____________.
+2. The general molecular formula of
+alkynes is_____________
+3. In IUPAC name, the carbon skeleton of a
+compound is represented by _________
+(root word / prefix / suffix)
+4. (Saturated / Unsaturated) ___________
+compounds decolourize bromine water.
+5. Dehydration of ethanol by conc.
+Sulphuricacid forms _______ (ethene/
+ethane)
+6. 100 % pure ethanol is called --------
+7. Ethanoic acid turns _______ litmus to
+_________
+8. The alkaline hydrolysis of fatty acids is
+termed as _____________
+9. Biodegradable detergents are made of
+_________(branched / straight) chain
+hydrocarbons
+III. Match the following
+1. Functional group
+–OH - Benzene
+2. Heterocyclic - Potassium stearate
+Kindly Send me Your Key Answer to O
+
+===PAGEHALF===
+
+www.Trb Tnpsc.Com
+3. Unsaturated - Alcohol
+4. Soap - Furan
+5. Carbocyclic - Ethene
+Unit 19
+I Choose the correct answer
+1. Biogenetic law states that
+______________
+a. Ontogeny and phylogeny go together
+b. Ontogeny recapitulates phylogeny
+c. Phylogeny recapitulates ontogeny
+d. There is no relationship between
+phylogeny and ontogeny
+2. The ‘use and disuse theory’ was
+proposed
+by ______________.
+a. Charles Darwin
+b. Ernst Haeckel
+c. Jean Baptiste Lamarck
+d. Gregor Mendel
+3. Paleontologists deal with
+a. Embryological evidences
+b. Fossil evidences
+c. Vestigial organ evidences
+d. All the above
+4. The best way of direct dating fossils of
+recent origin is by
+a. Radio-carbon method
+b. Uranium lead method
+c. Potassium-argon method
+d. Both (a) and (c)
+5. The term Ethnobotany was coined by
+a. Khorana b. J.W. Harsbberger
+c. Ronald Ross d. Hugo de Vries
+II Fill in the blanks
+1. The characters developed by the animals
+during their life time, in response to
+the environmental changes are called
+______________.
+2. The degenerated and non-functional
+organs found in an organism are called
+______________.
+Our email id - Padasalai.net@gmail.Com
+
+===PAGEHALF===
+
+www.Padasalai.Net
+3. The forelimbs of bat and human are
+examples of ______________ organs.
+4. The theory of natural selection for
+evolution was proposed by ____________.
+III State true or false. Correct the false
+statements
+1. The use and disuse theory of organs’
+was
+postulated by Charles Darwin.
+2. The homologous organs look similar
+and perform similar functions but they
+have different origin and developmental
+pattern.
+3. Birds have evolved from reptiles.
+IV Match the following
+Column A Column B
+a) Atavism - caudal vertebrae and
+vermiform appendix
+b) Vestigial - a forelimb of a cat and
+organs bat’s wing
+c) Analogous - rudimentary tail and
+organs thick hair on the body
+d) Homologous - a wing of a bat and
+organ a wing of an insect
+e) Wood park - radiocarbon dating
+f) W.F. Libby - Thiruvakkarai
+Unit 20
+I Choose the correct answer
+1. Which method of crop improvement can
+bepractised by a farmer if he is
+inexperienced?
+a. clonal selection b. mass selection
+c. pureline selection d. hybridisation
+2. Pusa Komal is a disease resistant variety
+of_________.
+a. sugarcane b. rice
+c. cow pea d. maize
+3. Himgiri developed by hybridisation and
+selection for disease resistance against
+Kindly Send me Your Key Answer to O
+
+===PAGEHALF===
+
+www.Trb Tnpsc.Com
+rust pathogens is a variety of __________.
+a. chilli b. maize
+c. sugarcane d. wheat
+4. The miracle rice which saved millions of
+lives and celebrated its 50th birthday is
+_______
+a. IR 8 b. IR 24 c. Atomita 2 d. Ponni
+5. Which of the following is used to
+produce products useful to humans by
+biotechnology techniques?
+a. enzyme from organism
+b. live organism
+c. vitamins
+d. both (a) and (b)
+6. We can cut the DNA with the help of
+a. scissors b. restriction endonucleases
+c. knife d. RNAase
+7. rDNA is a
+a. vector DNA
+b. circular DNA
+c. recombinant of vector DNA and
+desired DNA
+d. satellite DNA
+8. DNA fingerprinting is based on the
+principle of identifying ---------------
+sequences of DNA
+a. single stranded b. mutated
+c. polymorphic d. repetitive
+9. Organisms with modified endogenous
+gene or a foregin gene are also known as
+(a) transgenic organsims
+(b) genetically modified
+(c) mutated
+(d) both a and b
+10. In a hexaploid wheat( 2n = 6 x = 42 )
+the
+haploid (n) and the basic(x) number of
+chromosomes respectively are
+a. n = 7 and x = 21 b. n = 21 and x = 21
+c. n = 7 and x = 7 d. n = 21 and x = 7
+II Fill in the blanks
+1. Economically important crop plants with
+superior quality are raised by_________.
+2. A protein rich wheat variety is ________.
+Our email id - Padasalai.net@gmail.Com
+
+===PAGEHALF===
+
+www.Padasalai.Net
+3. __________is the chemical used for
+doubling the chromosomes.
+4. The scientific process which produces
+crop
+plants enriched with desirable nutrients is
+called __________.
+5. Rice normally grows well in alluvial soil,
+but _________ is a rice variety produced
+by mutation breeding that grows well in
+saline soil.
+6. __________ technique made it possible
+to
+genetically engineer living organism.
+7. Restriction endonucleases cut the DNA
+molecule at specific positions known as
+__________.
+8. Similar DNA fingerprinting is obtained
+for __________.
+9. __________ cells are undifferentiated
+mass of cells.
+10. In gene cloning the DNA of interest is
+integrated in a __________.
+III State whether true or false. If
+false, write the correct statement
+1. Raphano brassica is a man-made
+tetraploid
+produced by colchicine treatment.
+2. The process of producing an organism
+with more than two sets of chromosome
+is called mutation.
+3. A group of plants produced from a single
+plant through vegetative or asexual
+reproduction are called a pureline.
+4. Iron fortified rice variety determines
+theprotein quality of the cultivated plant
+5. Golden rice is a hybrid.
+6. Bt gene from bacteria can kill insects.
+7. In vitro fertilisation means the
+fertilization done inside the body.
+8. DNA fingerprinting technique was
+developed by Alec Jeffrey.
+Kindly Send me Your Key Answer to O
+
+===PAGEHALF===
+
+www.Trb Tnpsc.Com
+9. Molecular scissors refers to DNA ligases.
+IV Match the following
+Column A Column B
+1. Sonalika - Phaseolus mungo
+2. IR 8 - Sugarcane
+3. Saccharum - Semi-dwarf wheat
+4. Mung No. 1 - Ground nut
+5. TMV – 2 - Semi-dwarf Rice
+6. Insulin - Bacillus thuringienesis
+7. Bt toxin - Beta carotene
+8. Golden rice - first hormone produced
+using rDNA technique
+Unit 21
+I. Choose the correct answer
+1. Tobacco consumption is known to
+stimulate
+secretion of adrenaline. The component
+causing this could be
+a) Nicotine b) Tannic acid
+c) Curcumin d) Leptin
+2. World 'No Tobacco Day' is observed on
+a) May 31 b) June 6
+c) April 22 d) October 2
+3. Cancer cells are more easily damaged by
+radiations than normal cells because they
+are
+a) Different in structure
+b) Non-dividing
+c) Mutated Cells
+d) Undergoing rapid division
+TEXTBOOK EVALUATION
+4. Which type of cancer affects lymph
+n o des and
+s pleen?
+a) Carcinoma b) Sarcoma
+c) Leukemia d) Lymphoma
+5. Excessive consumption of alcohol leads
+to
+a) Loss of memory
+b) Cirrhosis of liver
+c) State of hallucination
+Our email id - Padasalai.net@gmail.Com
+
+===PAGEHALF===
+
+www.Padasalai.Net
+d) Supression of brain function
+6. Coronary heart disease is due to
+a) Streptococci bacteria
+b) Inflammation of pericardium
+c) Weakening of heart valves
+d) Insufficient blood supply to heart
+muscles
+7. Cancer of the epithelial cells is called
+a) Leukemia b) Sarcoma
+c) Carcinoma d) Lipoma
+8. Metastasis is associated with
+a) Malignant tumour b) Benign tumour
+c) Both (a) and (b) d) Crown gall tumour
+9. Polyphagia is a condition seen in
+a) Obesity b) Diabetes mellitus
+c) Diabetes insipidus d) AIDS
+10. Where does alcohol effect immediately
+after
+drinking?
+a) Eyes b) Auditory region
+c) Liver d) Central nervous system
+II. State whether True or False, if false
+write the correct statement
+1. AIDS is an epidemic disease.
+2. Cancer causing genes are called
+Oncogenes.
+3. Obesity is characterized by tumour
+formation.
+4. In leukemia both WBCs and RBCs
+increase
+in number.
+5. Study of cause of disease is called
+etiology.
+6. AIDS is not transmitted by contact with
+a
+patient’s clothes.
+7. Type 2 diabetes mellitus results due to
+insulin deficiency.
+8. Carcinogens are cancer causing agents.
+9. Nicotine is a narcotic drug.
+10. Cirrhosis is associated with brain
+disorder.
+IV. Match the following
+Kindly Send me Your Key Answer to O
+
+===PAGEHALF===
+
+www.Trb Tnpsc.Com
+1. Sarcoma - Stomach cancer
+2. Carcinoma - Excessive thirst
+3. Polydipsia - Excessive hunger
+4. Polyphagia - Lack of blood flow to
+heart muscle
+5. Myocardial
+Infarction - Connective tissue
+cancer
+V. Fill in the blanks
+1. Cirrhosis is caused in liver due to
+excessive
+use of __________________
+2. A highly poisonous chemicals derived
+fromtobacco is _________________
+3. Blood cancer is called ___________.
+4. Less response of a drug to a specific dose
+with repeated use is called ________
+5. Insulin resistance is a condition in
+_____________diabetes mellitus.
+Unit 22
+I. Fill in the blanks
+1. Deforestation leads to ______________
+in
+rainfall.
+2. Removal of soil particles from the land is
+called ______________.
+3. Chipko movement is initiated against
+______________ .
+4. ______________ is a biosphere reserve
+in
+Tamilnadu.
+5. Tidal energy is ___________ type of
+energy.
+6. Coal, petroleum and natural gas are
+called
+______________ fuels.
+7. ______________ is the most commonly
+used fuel for the production of electricity.
+II. State whether True or False.
+Our email id - Padasalai.net@gmail.Com
+
+===PAGEHALF===
+
+www.Padasalai.Net
+Correct the statements which are
+false
+1. Biogas is a fossil fuel.
+2. Planting trees increases the
+groundwaterlevel.
+3. Habitat destruction cause loss of wild
+life.
+4. Nuclear energy is a renewable energy.
+5. Overgrazing prevents soil erosion.
+6. Poaching of wild animals is a legal act.
+7. National park is a protected park.
+8. Wild life protection act was established
+in 1972.
+III. Match the following
+1. Soil erosion - energy saving
+2. Bio gas - acid rain
+3. Natural gas - removal of vegetation
+4. Green house gas - renewable energy
+5. CFL bulbs - CO2
+6. Wind - non-renewable energy
+7. Solid waste - lead and heavy metals
+IV. Choose the correct answer
+1. Which of the following is / are a fossil
+fuel?
+i. Tar ii. Coal iii. Petroleum
+a) i only b) i and ii
+c) ii and iii d) i, ii and iii
+2. What are the steps will you adopt for
+better
+waste management?
+a) reduce the amount of waste formed
+b) reuse the waste
+c) recycle the waste
+d) all of the above
+3. The gas released from vehicles exhaust
+are
+i. carbon monoxide
+ii. Sulphur dioxide
+iii. Oxides of nitrogen
+a) i and ii b) i and iii
+c) ii and iii d) i, ii and iii
+4. Soil erosion can be prevented by
+a) deforestation b) afforestion
+Kindly Send me Your Key Answer to O
+
+===PAGEHALF===
+
+www.Trb Tnpsc.Com
+c) over growing d) removal of vegetation
+5. A renewable source of energy is
+a) petroleum b) coal
+c) nuclear fuel d) trees
+6. Soil erosion is more where there is
+a) no rain fall b) low rainfall
+c) rain fall is high d) none of these
+7. An inexhaustible resources is
+a) wind power b) soil fertility
+c) wild life d) all of the above
+8. Common energy source in village is
+a) electricity b) coal
+c) biogas d) wood and animal dung
+9. Green house effect refers to
+a) cooling of earth
+b) trapping of UV rays
+c) cultivation of plants
+d) warming of earth
+10. A cheap, conventional, commercial and
+inexhaustible source of energy is
+a) hydropower b) solar energy
+c) wind energy. d) thermal energy
+11. Global warming will cause
+a) raise in level of oceans
+b) melting of glaciers
+c) sinking of islands
+d) all of these
+12. Which of the following statement is
+wrong
+with respect to wind energy
+a) wind energy is a renewable energy
+b) the blades of wind mill are operated
+with
+the help of electric motor
+c) production of wind energy is pollution
+free
+d) usage of wind energy can reduce the
+consumption of fossil fuels
+Unit23
+I. Choose the best answer
+1. Which software is used to create
+animation ?
+a) Paint b) PDF
+Our email id - Padasalai.net@gmail.Com
+
+===PAGEHALF===
+
+www.Padasalai.Net
+c) MS Word d) Scratch
+2. All files are stored in the
+______________
+a) Folder b) box
+c) Pai d) scanner
+3. Which is used to build scripts?
+a) Script area b) Block palette
+c) stage d) sprite
+4. Which is used to edit programs?
+a) Inkscape b) script editor
+c) stage d) sprite
+5. Where you will create category of blocks?
+a) Block palette b) Block menu
+c) Script area d) sprite
+TEXTBOOK EVALUATION
+II. Match the Following
+1. Script Area - Type notes
+2. Folder - Animation software
+3. Scratch - Edit programs
+4. Costume editor - Store files
+5. Notepad - Build Scripts
+Kindly Send me Your Key Answer to O
+
+===PAGEHALF===
+
+www.Trb Tnpsc.Com
+MY BEST WISHES
+From……
+G. RAGUPATHI
+-
+SCIENCE TEACHER
+PACM H S S
+RAJAPALAYAM
+Our email id - Padasalai.net@gmail.Com

@@ -1,0 +1,1828 @@
+[
+ {
+  "lesson": 1,
+  "no": 1,
+  "q": "Inertia of a body depends on",
+  "opts": [
+   "weight of the object",
+   "acceleration due to gravity of the planet",
+   "mass of the object",
+   "Both a & b"
+  ]
+ },
+ {
+  "lesson": 1,
+  "no": 3,
+  "q": "Newton\u2019s III law is applicable",
+  "opts": [
+   "for a body is at rest",
+   "for a body in motion",
+   "both a & b",
+   "only for bodies with equal masses"
+  ]
+ },
+ {
+  "lesson": 1,
+  "no": 4,
+  "q": "Plotting a graph for momentum on the X-axis and time on Y-axis. slope of momentum-time graph gives",
+  "opts": [
+   "Impulsive force",
+   "Acceleration",
+   "Force",
+   "Rate of force"
+  ]
+ },
+ {
+  "lesson": 1,
+  "no": 5,
+  "q": "In which of the following sport the turning of effect of force used .",
+  "opts": [
+   "swimming",
+   "tennis",
+   "cycling",
+   "hockey"
+  ]
+ },
+ {
+  "lesson": 1,
+  "no": 6,
+  "q": "The unit of \u2018g\u2019 is m s-2. It can be also expressed as",
+  "opts": [
+   "cm s-1",
+   "N kg-1",
+   "N m2 kg-1",
+   "cm2 s-2"
+  ]
+ },
+ {
+  "lesson": 1,
+  "no": 7,
+  "q": "One kilogram force equals to",
+  "opts": [
+   "9.8 dyne",
+   "9.8 \u00d7 104 N",
+   "98 \u00d7 104 dyne",
+   "980 dyne"
+  ]
+ },
+ {
+  "lesson": 1,
+  "no": 9,
+  "q": "If the Earth shrinks to 50% of its real radius its mass remaining the same, the weight of a body on the Earth will",
+  "opts": [
+   "decrease by 50%",
+   "increase by 50%",
+   "decrease by 25%",
+   "increase by 300%"
+  ]
+ },
+ {
+  "lesson": 1,
+  "no": 10,
+  "q": "To project the rockets which of the following principle(s) is /(are) required?",
+  "opts": [
+   "Newton\u2019s third law of motion",
+   "Newton\u2019s law of gravitation",
+   "law of conservation of linear momentum",
+   "both a and c"
+  ]
+ },
+ {
+  "lesson": 2,
+  "no": 1,
+  "q": "33, 2.4 respectively. The speed of light is maximum in",
+  "opts": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ]
+ },
+ {
+  "lesson": 2,
+  "no": 2,
+  "q": "Where should an object be placed so that a real and inverted image of same size is obtained by a convex lens",
+  "opts": [
+   "f",
+   "2f",
+   "infinity",
+   "between f and 2f"
+  ]
+ },
+ {
+  "lesson": 2,
+  "no": 3,
+  "q": "A small bulb is placed at the principal focus of a convex lens. When the bulb is switched on, the lens will produce",
+  "opts": [
+   "a convergent beam of light",
+   "a divergent beam of light",
+   "a parallel beam of light",
+   "a coloured beam of light"
+  ]
+ },
+ {
+  "lesson": 2,
+  "no": 4,
+  "q": "Magnification of a convex lens is",
+  "opts": [
+   "Positive",
+   "negative",
+   "either positive or negative",
+   "zero"
+  ]
+ },
+ {
+  "lesson": 2,
+  "no": 5,
+  "q": "A convex lens forms a real, diminished point sized image at focus. Then the position of the object is at",
+  "opts": [
+   "focus",
+   "infinity",
+   "at 2f",
+   "between f and 2f"
+  ]
+ },
+ {
+  "lesson": 2,
+  "no": 6,
+  "q": "Power of a lens is \u20134D, then its focal length is",
+  "opts": [
+   "4m",
+   "\u201340m",
+   "\u20130.25 m",
+   "\u20132.5 m"
+  ]
+ },
+ {
+  "lesson": 2,
+  "no": 7,
+  "q": "In a myopic eye, the image of the object is formed",
+  "opts": [
+   "behind the retina",
+   "on the retina",
+   "in front of the retina",
+   "on the blind spot"
+  ]
+ },
+ {
+  "lesson": 2,
+  "no": 8,
+  "q": "The eye defect \u2018presbyopia\u2019 can be corrected by",
+  "opts": [
+   "convex lens",
+   "concave lens",
+   "convex mirror",
+   "Bi focal lenses"
+  ]
+ },
+ {
+  "lesson": 2,
+  "no": 9,
+  "q": "Which of the following lens would you prefer to use while reading small letters found in a dictionary?",
+  "opts": [
+   "A convex lens of focal length 5 cm",
+   "A concave lens of focal .                                              length 5 cm",
+   "A convex lens of focal length 10 cm",
+   "A concave lens of focal .       . .                                              length 10 cm"
+  ]
+ },
+ {
+  "lesson": 2,
+  "no": 10,
+  "q": "If VB, VG, VR be the velocity of blue, green and red light respectively in a glass prism, then which of the following statement gives the correct relation?",
+  "opts": [
+   "VB = VG = VR",
+   "VB > VG >VR",
+   "VB < VG < VR",
+   "VB < VG > VR"
+  ]
+ },
+ {
+  "lesson": 3,
+  "no": 1,
+  "q": "The value of universal gas constant",
+  "opts": [
+   "3.81 mol\u20131 K\u20131",
+   "8.03 mol\u20131 K\u20131",
+   "1.38 mol\u20131 K\u20131",
+   "8.31 mol\u20131 K\u20131"
+  ]
+ },
+ {
+  "lesson": 3,
+  "no": 2,
+  "q": "If a substance is heated or cooled, the change in mass of that substance is",
+  "opts": [
+   "positive",
+   "negative",
+   "zero",
+   "none of the above"
+  ]
+ },
+ {
+  "lesson": 3,
+  "no": 3,
+  "q": "If a substance is heated or cooled, the linear expansion occurs along the axis of",
+  "opts": [
+   "X or \u2013X",
+   "Y or \u2013Y",
+   "both (a) and (b)",
+   "(a) or (b)"
+  ]
+ },
+ {
+  "lesson": 4,
+  "no": 1,
+  "q": "Which of the following is correct?",
+  "opts": [
+   "Rate of change of charge is electrical power.",
+   "Rate of change of charge is current.",
+   "Rate of change of energy is current.",
+   "Rate of change of current is charge."
+  ]
+ },
+ {
+  "lesson": 4,
+  "no": 2,
+  "q": "SI unit of resistance is",
+  "opts": [
+   "mho",
+   "joule",
+   "ohm",
+   "ohm meter"
+  ]
+ },
+ {
+  "lesson": 4,
+  "no": 3,
+  "q": "In a simple circuit, why does the bulb glow when you close the switch?",
+  "opts": [
+   "The switch produces electricity.",
+   "Closing the switch completes the circuit.",
+   "Closing the switch breaks the circuit.",
+   "The bulb is getting charged."
+  ]
+ },
+ {
+  "lesson": 4,
+  "no": 4,
+  "q": "Kilowatt hour is the unit of",
+  "opts": [
+   "resistivity",
+   "conductivity",
+   "electrical energy",
+   "electrical power"
+  ]
+ },
+ {
+  "lesson": 5,
+  "no": 1,
+  "q": "When a sound wave travels through air, the air particles",
+  "opts": [
+   "vibrate along the direction of the wave motion",
+   "vibrate but not in any fixed direction",
+   "vibrate perpendicular to the direction of the wave motion",
+   "do not vibrate"
+  ]
+ },
+ {
+  "lesson": 5,
+  "no": 2,
+  "q": "Velocity of sound in a gaseous medium is 330 m s\u20131. If the pressure is increased by 4 times without causing a change in the temperature, the velocity of sound in the gas is",
+  "opts": [
+   "330 m s\u20131",
+   "660 m s1",
+   "156 m s\u20131",
+   "990 m s\u20131"
+  ]
+ },
+ {
+  "lesson": 5,
+  "no": 3,
+  "q": "The frequency, which is audible to the human ear is",
+  "opts": [
+   "50 kHz",
+   "20 kHz",
+   "15000 kHz",
+   "10000 kHz"
+  ]
+ },
+ {
+  "lesson": 5,
+  "no": 4,
+  "q": "The velocity of sound in air at a particular temperature is 330 m s\u20131. What will be its value when temperature is doubled and the pressure is halved?",
+  "opts": [
+   "330 m s\u20131",
+   "165 m s\u20131",
+   "330 \u00d7 \u221a2 m s\u20131",
+   "320 / \u221a 2 m s\u20131"
+  ]
+ },
+ {
+  "lesson": 5,
+  "no": 5,
+  "q": "If a sound wave travels with a frequency of 1.25 \u00d7 104 Hz at 344 m s\u20131, the wavelength will be",
+  "opts": [
+   "27.52 m",
+   "275.2 m",
+   "0.02752 m",
+   "2.752 m"
+  ]
+ },
+ {
+  "lesson": 5,
+  "no": 6,
+  "q": "The sound waves are reflected from an obstacle into the same medium from which they were incident. Which of the following changes?",
+  "opts": [
+   "speed",
+   "frequency",
+   "wavelength",
+   "none of these"
+  ]
+ },
+ {
+  "lesson": 5,
+  "no": 7,
+  "q": "Velocity of sound in the atmosphere of a planet is 500 m s\u20131. The minimum distance between the sources of sound and the obstacle to hear the echo, should be",
+  "opts": [
+   "17 m",
+   "20 m",
+   "25 m",
+   "50 m"
+  ]
+ },
+ {
+  "lesson": 6,
+  "no": 1,
+  "q": "Man-made radioactivity is also known as _____________",
+  "opts": [
+   "Induced radioactivity",
+   "Spontaneous radioactivity",
+   "Artificial radioactivity",
+   "a & c"
+  ]
+ },
+ {
+  "lesson": 6,
+  "no": 2,
+  "q": "Unit of radioactivity is _____________",
+  "opts": [
+   "roentgen",
+   "curie",
+   "becquerel",
+   "all the above"
+  ]
+ },
+ {
+  "lesson": 6,
+  "no": 3,
+  "q": "Artificial radioactivity was discovered by",
+  "opts": [
+   "Bequerel",
+   "Irene Curie",
+   "Roentgen",
+   "Neils Bohr"
+  ]
+ },
+ {
+  "lesson": 6,
+  "no": 5,
+  "q": "____________ isotope is used for the treatment of cancer.",
+  "opts": [
+   "Radio Iodine",
+   "Radio Cobalt",
+   "Radio Carbon",
+   "Radio Nickel"
+  ]
+ },
+ {
+  "lesson": 6,
+  "no": 6,
+  "q": "Gamma radiations are dangerous because",
+  "opts": [
+   "it affects eyes & bones",
+   "it affects tissues",
+   "it produces genetic disorder",
+   "it produces enormous amount .. .                                       of heat"
+  ]
+ },
+ {
+  "lesson": 6,
+  "no": 7,
+  "q": "_____________ aprons are used to protect us from gamma radiations",
+  "opts": [
+   "Lead oxide",
+   "Iron",
+   "Lead",
+   "Aluminium"
+  ]
+ },
+ {
+  "lesson": 6,
+  "no": 8,
+  "q": "Which of the following statements is/are correct? i. \u03b1 particles are photons ii. Penetrating power of \u03b3 radiation is very low iii. Ionization power is maximum for \u03b1 rays iv. Penetrating power of \u03b3 radiation is very high",
+  "opts": [
+   "(i) & (ii) are correct",
+   "(ii) & (iii) are correct",
+   "(iv) only correct",
+   "(iii) & (iv) are correct"
+  ]
+ },
+ {
+  "lesson": 6,
+  "no": 9,
+  "q": "Proton - Proton chain reaction is an example of __________________",
+  "opts": [
+   "Nuclear fission",
+   "\u03b1 - decay",
+   "Nuclear fusion",
+   "\u03b2 - decay"
+  ]
+ },
+ {
+  "lesson": 6,
+  "no": 10,
+  "q": "In the nuclear reaction 6X12 \u03b1 decay ZYA, the value of A & Z.",
+  "opts": [
+   "8, 6",
+   "8, 4",
+   "4, 8",
+   "cannot be determined with the given data"
+  ]
+ },
+ {
+  "lesson": 6,
+  "no": 11,
+  "q": "Kamini reactor is located at __________",
+  "opts": [
+   "Kalpakkam",
+   "Koodankulam",
+   "Mumbai",
+   "Rajasthan"
+  ]
+ },
+ {
+  "lesson": 6,
+  "no": 12,
+  "q": "Which of the following is/are correct? i. Chain reaction takes place in a nuclear reactor and an atomic bomb. ii. The chain reaction in a nuclear reactor is controlled iii. The chain reaction in a nuclear reactor is not controlled iv. No chain reaction takes place in an atom bomb",
+  "opts": [
+   "(i) only correct",
+   "(i) & (ii) are correct",
+   "(iv) only correct",
+   "(iii) & (iv) are correct II. Fill in the blanks"
+  ]
+ },
+ {
+  "lesson": 7,
+  "no": 1,
+  "q": "Which of the following has the smallest mass?",
+  "opts": [
+   "6.023 \u00d7 1023 atoms of He",
+   "1 atom of He",
+   "2 g of He",
+   "1 mole atoms of He"
+  ]
+ },
+ {
+  "lesson": 7,
+  "no": 4,
+  "q": "Mass of 1 mole of Nitrogen atom is",
+  "opts": [
+   "28 amu",
+   "14 amu",
+   "28 g",
+   "14 g"
+  ]
+ },
+ {
+  "lesson": 7,
+  "no": 5,
+  "q": "Which of the following represents 1 amu?",
+  "opts": [
+   "Mass of a C \u2013 12 atom",
+   "Mass of a hydrogen atom",
+   "1/12th of the mass of a C \u2013 12 atom",
+   "Mass of O \u2013 16 atom"
+  ]
+ },
+ {
+  "lesson": 7,
+  "no": 6,
+  "q": "Which of the following statement is incorrect?",
+  "opts": [
+   "One gram of C \u2013 12 contains Avogadro\u2019s number of atoms.",
+   "One mole of oxygen gas contains Avogadro\u2019s number of molecules.",
+   "One mole of hydrogen gas contains Avogadro\u2019s number of atoms.",
+   "One mole of electrons stands for 6.023 \u00d7 1023 electrons."
+  ]
+ },
+ {
+  "lesson": 7,
+  "no": 7,
+  "q": "The volume occupied by 1 mole of a diatomic gas at S.T.P is",
+  "opts": [
+   "11.2 litre",
+   "5.6 litre",
+   "22.4 litre",
+   "44.8 litre"
+  ]
+ },
+ {
+  "lesson": 7,
+  "no": 8,
+  "q": "In the nucleus of 20Ca40, there are",
+  "opts": [
+   "20 protons and 40 neutrons",
+   "20 protons and 20 neutrons",
+   "20 protons and 40 electrons",
+   "40 protons and 20 electrons"
+  ]
+ },
+ {
+  "lesson": 7,
+  "no": 9,
+  "q": "The gram molecular mass of oxygen molecule is",
+  "opts": [
+   "16 g",
+   "18 g",
+   "32 g",
+   "17 g"
+  ]
+ },
+ {
+  "lesson": 7,
+  "no": 10,
+  "q": "1 mole of any substance contains ____ molecules.",
+  "opts": [
+   "6.023 \u00d7 1023",
+   "6.023 \u00d7 10-23",
+   "3.0115 \u00d7 1023",
+   "12.046 \u00d7 1023"
+  ]
+ },
+ {
+  "lesson": 8,
+  "no": 2,
+  "q": "The basis of modern periodic law is______.",
+  "opts": [
+   "atomic number",
+   "atomic mass",
+   "isotopic mass",
+   "number of neutrons"
+  ]
+ },
+ {
+  "lesson": 8,
+  "no": 3,
+  "q": "_____ group contains the member of halogen family.",
+  "opts": [
+   "17th",
+   "15th",
+   "18th",
+   "16th"
+  ]
+ },
+ {
+  "lesson": 8,
+  "no": 4,
+  "q": "_____ is a relative periodic property",
+  "opts": [
+   "atomic radii",
+   "ionic radii",
+   "electron affinity",
+   "electronegativity"
+  ]
+ },
+ {
+  "lesson": 8,
+  "no": 6,
+  "q": "In the alumino thermic process the role of Al is _____.",
+  "opts": [
+   "oxidizing agent",
+   "reducing agent",
+   "hydrogenating agent",
+   "sulphurising agent"
+  ]
+ },
+ {
+  "lesson": 8,
+  "no": 7,
+  "q": "The process of coating the surface of metal with a thin layer of zinc is called______.",
+  "opts": [
+   "painting",
+   "thinning",
+   "galvanization",
+   "electroplating"
+  ]
+ },
+ {
+  "lesson": 8,
+  "no": 9,
+  "q": "Neon shows zero electron affinity due to _____.",
+  "opts": [
+   "stable arrangement of neutrons",
+   "stable configuration of electrons",
+   "reduced size",
+   "increased density"
+  ]
+ },
+ {
+  "lesson": 8,
+  "no": 10,
+  "q": "______ is an important metal to form amalgam",
+  "opts": [
+   "Ag",
+   "Hg",
+   "Mg",
+   "Al"
+  ]
+ },
+ {
+  "lesson": 9,
+  "no": 1,
+  "q": "A solution is a __________ mixture.",
+  "opts": [
+   "homogeneous",
+   "heterogeneous",
+   "homogeneous and heterogeneous",
+   "non homogeneous"
+  ]
+ },
+ {
+  "lesson": 9,
+  "no": 2,
+  "q": "The number of components in a binary solution is __________",
+  "opts": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ]
+ },
+ {
+  "lesson": 9,
+  "no": 3,
+  "q": "Which of the following is the universal solvent?",
+  "opts": [
+   "Acetone",
+   "Benzene",
+   "Water",
+   "Alcohol"
+  ]
+ },
+ {
+  "lesson": 9,
+  "no": 7,
+  "q": "Solubility of NaCl in 100 ml water is 36 g. If 25 g of salt is dissolved in 100 ml of water how much more salt is required for saturation _____________.",
+  "opts": [
+   "12g",
+   "11g",
+   "16g",
+   "20g"
+  ]
+ },
+ {
+  "lesson": 9,
+  "no": 8,
+  "q": "A 25% alcohol solution means",
+  "opts": [
+   "25 ml alcohol in 100 ml of water",
+   "25 ml alcohol in 25 ml of water",
+   "25 ml alcohol in 75 ml of water",
+   "75 ml alcohol in 25 ml of water"
+  ]
+ },
+ {
+  "lesson": 9,
+  "no": 9,
+  "q": "Deliquescence is due to __________",
+  "opts": [
+   "Strong affinity to water",
+   "Less affinity to water",
+   "Strong hatred to water",
+   "Inertness to water"
+  ]
+ },
+ {
+  "lesson": 9,
+  "no": 10,
+  "q": "Which of the following is hygroscopic in nature?",
+  "opts": [
+   "ferric chloride",
+   "copper sulphate penta hydrate",
+   "silica gel",
+   "none of the above"
+  ]
+ },
+ {
+  "lesson": 10,
+  "no": 1,
+  "q": "H2(g) + Cl29(g) \u2192 2HCl(g) is a",
+  "opts": [
+   "Decomposition Reaction",
+   "Combination Reaction",
+   "Single Displacement Reaction",
+   "Double Displacement Reaction"
+  ]
+ },
+ {
+  "lesson": 10,
+  "no": 3,
+  "q": "A reaction between carbon and oxygen is represented by C(s) + O2(g) \u2192 CO2(g) + Heat. In which of the type(s), the above reaction can be classified? (i)Combination Reaction (ii)Combustion Reaction (iii)Decomposition Reaction (iv)Irreversible Reaction",
+  "opts": [
+   "i and ii",
+   "i and iv",
+   "i, ii and iii",
+   "i, ii and iv"
+  ]
+ },
+ {
+  "lesson": 10,
+  "no": 4,
+  "q": "The chemical equation Na2SO4(aq) + BaCl2(aq) \u2192 BaSO4(s)\u2193 + 2NaCl(aq) represents which of the following types of reaction?",
+  "opts": [
+   "Neutralisation",
+   "Combustion",
+   " Precipitation",
+   "Single displacement"
+  ]
+ },
+ {
+  "lesson": 10,
+  "no": 6,
+  "q": "A single displacement reaction is represented by X(s) + 2HCl(aq) \u2192 XCl2(aq) + H2(g). Which of the following(s) could be X. (i)Zn (ii) Ag (iii) Cu (iv) Mg. Choose the best pair.",
+  "opts": [
+   "i and ii",
+   "ii and iii",
+   "iii and iv",
+   "i and iv"
+  ]
+ },
+ {
+  "lesson": 10,
+  "no": 9,
+  "q": "The pH of a solution is 3. Its [OH\u2013] concentration is a. 1 \u00d7 10\u20133 M b. 3 M c. 1 \u00d7 10\u201311 M d. 11 M 10. Powdered CaCO3 reacts more rapidly than flaky CaCO3 because of ___________.",
+  "opts": [
+   "large surface area",
+   "high pressure",
+   "high concentration",
+   "high temperature II. Fill in the blanks"
+  ]
+ },
+ {
+  "lesson": 11,
+  "no": 1,
+  "q": "The molecular formula of an open chain organic compound is C3H6. The class of the compound is",
+  "opts": [
+   "alkane",
+   "alkene",
+   "alkyne",
+   "alcohol"
+  ]
+ },
+ {
+  "lesson": 11,
+  "no": 3,
+  "q": "The secondary suffix used in IUPAC nomenclature of an aldehyde is ____",
+  "opts": [
+   "- ol",
+   "\u2013 oic acid",
+   "\u2013 al",
+   "\u2013 one"
+  ]
+ },
+ {
+  "lesson": 11,
+  "no": 4,
+  "q": "Which of the following pairs can be the successive members of a homologous series?",
+  "opts": [
+   "C3H8 and C4H10",
+   "C2H2 and C2H4",
+   "CH4 and C3H6",
+   "C2H5OH and C4H8OH"
+  ]
+ },
+ {
+  "lesson": 11,
+  "no": 5,
+  "q": "C2H5OH + 3O2 \u2192 2CO2 + 3H2O is a",
+  "opts": [
+   "Reduction of ethanol",
+   "Combustion of ethanol",
+   "Oxidation of ethanoic acid",
+   "Oxidation of ethanal"
+  ]
+ },
+ {
+  "lesson": 11,
+  "no": 6,
+  "q": "Rectified spirit is an aqueous solution which contains about _______ of ethanol",
+  "opts": [
+   "95.5 %",
+   "75.5 %",
+   "55.5 %",
+   "45.5 %"
+  ]
+ },
+ {
+  "lesson": 11,
+  "no": 7,
+  "q": "Which of the following are used as anaesthetics?",
+  "opts": [
+   "Carboxylic acids",
+   "Ethers",
+   "Esters",
+   "Aldehydes"
+  ]
+ },
+ {
+  "lesson": 11,
+  "no": 9,
+  "q": "Which of the following statements is wrong about detergents?",
+  "opts": [
+   "It is a sodium salt of long chain fatty acids",
+   "It is sodium salts of sulphonic acids",
+   "The ionic part in a detergent is \u2013SO3 \u2013Na+",
+   "It is effective even in hard water."
+  ]
+ },
+ {
+  "lesson": 12,
+  "no": 1,
+  "q": "Casparian strips are present in the _____________ of the root.",
+  "opts": [
+   "cortex",
+   "pith",
+   "pericycle",
+   "endodermis"
+  ]
+ },
+ {
+  "lesson": 12,
+  "no": 2,
+  "q": "The endarch condition is the characteristic feature of",
+  "opts": [
+   "root",
+   "stem",
+   "leaves",
+   "flower"
+  ]
+ },
+ {
+  "lesson": 12,
+  "no": 4,
+  "q": "Which is formed during anaerobic respiration",
+  "opts": [
+   "Carbohydrate",
+   "Ethyl alcohol",
+   "Acetyl CoA",
+   "Pyruvate"
+  ]
+ },
+ {
+  "lesson": 12,
+  "no": 5,
+  "q": "Kreb\u2019s cycle takes place in",
+  "opts": [
+   "chloroplast",
+   "mitochondrial matrix",
+   "stomata",
+   "inner mitochondrial membrane"
+  ]
+ },
+ {
+  "lesson": 12,
+  "no": 6,
+  "q": "Oxygen is produced at what point during photosynthesis ?",
+  "opts": [
+   "when ATP is converted to ADP",
+   "when CO2 is fixed",
+   "when H2O is splitted",
+   "All of these"
+  ]
+ },
+ {
+  "lesson": 13,
+  "no": 1,
+  "q": "In leech locomotion is performed by",
+  "opts": [
+   "Anterior sucker",
+   "Posterior sucker",
+   "Setae",
+   "None of the above"
+  ]
+ },
+ {
+  "lesson": 13,
+  "no": 2,
+  "q": "The segments of leech are known as",
+  "opts": [
+   "Metameres (somites)",
+   "Proglottids",
+   "Strobila",
+   "All the above"
+  ]
+ },
+ {
+  "lesson": 13,
+  "no": 3,
+  "q": "Pharyngeal ganglion in leech is a part of",
+  "opts": [
+   "Excretory system",
+   "Nervous system",
+   "Reproductive system",
+   "Respiratory system"
+  ]
+ },
+ {
+  "lesson": 13,
+  "no": 4,
+  "q": "The brain of leech lies above the",
+  "opts": [
+   "Mouth",
+   "Buccal Cavity",
+   "Pharynx",
+   "Crop"
+  ]
+ },
+ {
+  "lesson": 13,
+  "no": 5,
+  "q": "The body of leech has",
+  "opts": [
+   "23 segments",
+   "33 segments",
+   "38 segments",
+   "30 segments"
+  ]
+ },
+ {
+  "lesson": 13,
+  "no": 6,
+  "q": "Mammals are ______________ animals.",
+  "opts": [
+   "Cold blooded",
+   "Warm blooded",
+   "Poikilothermic",
+   "All the above"
+  ]
+ },
+ {
+  "lesson": 13,
+  "no": 7,
+  "q": "The animals which give birth to young ones are",
+  "opts": [
+   "Oviparous",
+   "Viviparous",
+   "Ovoviviparous",
+   "All the above"
+  ]
+ },
+ {
+  "lesson": 14,
+  "no": 1,
+  "q": "Active transport involves",
+  "opts": [
+   "movement of molecules from lower to higher concentration",
+   "expenditure of energy",
+   "it is an uphill task",
+   "all of the above"
+  ]
+ },
+ {
+  "lesson": 14,
+  "no": 2,
+  "q": "Water which is absorbed by roots is transported to aerial parts of the plant through",
+  "opts": [
+   "cortex",
+   "epidermis",
+   "phloem",
+   "xylem"
+  ]
+ },
+ {
+  "lesson": 14,
+  "no": 4,
+  "q": "Root hairs are",
+  "opts": [
+   "cortical cell",
+   "projection of epidermal cell",
+   "unicellular",
+   "both b and c"
+  ]
+ },
+ {
+  "lesson": 14,
+  "no": 5,
+  "q": "Which of the following process requires energy?",
+  "opts": [
+   "active transport",
+   "diffusion",
+   "osmosis",
+   "all of them"
+  ]
+ },
+ {
+  "lesson": 14,
+  "no": 6,
+  "q": "The wall of human heart is made of",
+  "opts": [
+   "Endocardium",
+   "Epicardium",
+   "Myocardium",
+   "All of the above"
+  ]
+ },
+ {
+  "lesson": 14,
+  "no": 7,
+  "q": "Which is the sequence of correct blood flow",
+  "opts": [
+   "ventricle - atrium - vein - arteries",
+   "atrium - ventricle - veins - arteries",
+   "atrium - ventricle - arteries \u2013 vein",
+   "ventricles - vein - atrium - arteries"
+  ]
+ },
+ {
+  "lesson": 14,
+  "no": 8,
+  "q": "A patient with blood group O was injured in an accident and has blood loss. Which blood group the doctor should effectively use for transfusion in this condition?",
+  "opts": [
+   "O group",
+   "AB group",
+   "A or B group",
+   "all blood group"
+  ]
+ },
+ {
+  "lesson": 14,
+  "no": 9,
+  "q": "\u2018Heart of heart\u2019 is called",
+  "opts": [
+   "SA node",
+   "AV node",
+   "Purkinje fibres",
+   "Bundle of His"
+  ]
+ },
+ {
+  "lesson": 14,
+  "no": 10,
+  "q": "Which one of the following regarding blood composition is correct",
+  "opts": [
+   "Plasma - Blood + Lymphocyte",
+   "Serum - Blood + Fibrinogen",
+   "Lymph - Plasma + RBC + WBC",
+   "Blood - Plasma + RBC+ WBC +Platelets"
+  ]
+ },
+ {
+  "lesson": 15,
+  "no": 1,
+  "q": "Bipolar neurons are found in",
+  "opts": [
+   "retina of eye",
+   "cerebral cortex",
+   "embryo",
+   "respiratory epithelium"
+  ]
+ },
+ {
+  "lesson": 15,
+  "no": 2,
+  "q": "Site for processing of vision, hearing, memory, speech, intelligence and thought is",
+  "opts": [
+   "kidney",
+   "ear",
+   "brain",
+   "lungs"
+  ]
+ },
+ {
+  "lesson": 15,
+  "no": 3,
+  "q": "In reflex action, the reflex arc is formed by",
+  "opts": [
+   "brain, spinal cord, muscle",
+   "receptor, muscle, spinal cord",
+   "muscle, receptor, brain",
+   "receptor, spinal cord, muscle"
+  ]
+ },
+ {
+  "lesson": 15,
+  "no": 4,
+  "q": "Dendrites transmit impulse cell body and axon transmit impulse cell body.",
+  "opts": [
+   "away from, away from",
+   "towards, away from",
+   "towards,towards",
+   "away from, towards"
+  ]
+ },
+ {
+  "lesson": 15,
+  "no": 5,
+  "q": "The outer most of the three cranial meninges is",
+  "opts": [
+   "arachnoid membrane",
+   "piamater",
+   "duramater",
+   "myelin sheath"
+  ]
+ },
+ {
+  "lesson": 15,
+  "no": 6,
+  "q": "There are pairs of cranial nerves and pairs of spinal nerves.",
+  "opts": [
+   "12, 31",
+   "31, 12",
+   "12, 13",
+   "12, 21"
+  ]
+ },
+ {
+  "lesson": 15,
+  "no": 7,
+  "q": "The neurons which carries impulse from the central nervous system to the muscle fibre.",
+  "opts": [
+   "afferent neurons",
+   "association neuron",
+   "efferent neuron",
+   "unipolar neuron"
+  ]
+ },
+ {
+  "lesson": 15,
+  "no": 8,
+  "q": "Which nervous band connects the two cerebral hemispheres of brain?",
+  "opts": [
+   "thalamus",
+   "hypothalamus",
+   "corpus callosum",
+   "pons"
+  ]
+ },
+ {
+  "lesson": 15,
+  "no": 9,
+  "q": "Node of Ranvier is found in",
+  "opts": [
+   "muscles",
+   "axons",
+   "dendrites",
+   "cyton"
+  ]
+ },
+ {
+  "lesson": 15,
+  "no": 10,
+  "q": "Vomiting centre is located in",
+  "opts": [
+   "medulla oblongata",
+   "stomach",
+   "cerebrum",
+   "hypothalamus"
+  ]
+ },
+ {
+  "lesson": 15,
+  "no": 11,
+  "q": "Nerve cells do not possess",
+  "opts": [
+   "neurilemma",
+   "sarcolemma",
+   "axon",
+   "dendrites"
+  ]
+ },
+ {
+  "lesson": 15,
+  "no": 12,
+  "q": "A person who met with an accident lost control of body temperature, water balance, and hunger. Which of the following part of brain is supposed to be damaged?",
+  "opts": [
+   "Medulla oblongata",
+   "cerebrum",
+   "pons",
+   "hypothalamus"
+  ]
+ },
+ {
+  "lesson": 16,
+  "no": 1,
+  "q": "Gibberellins cause:",
+  "opts": [
+   "Shortening of genetically tall plants",
+   "Elongation of dwarf plants",
+   "Promotion of rooting",
+   "Yellowing of young leaves"
+  ]
+ },
+ {
+  "lesson": 16,
+  "no": 2,
+  "q": "The hormone which has positive effect on apical dominance is:",
+  "opts": [
+   "Cytokinin",
+   "Auxin",
+   "Gibberellin",
+   "Ethylene"
+  ]
+ },
+ {
+  "lesson": 16,
+  "no": 3,
+  "q": "Which one of the following hormones is naturally not found in plants:",
+  "opts": [
+   "2, 4-D",
+   "GA3",
+   "Gibberellin",
+   "IAA"
+  ]
+ },
+ {
+  "lesson": 16,
+  "no": 4,
+  "q": "Avena coleoptile test was conducted by",
+  "opts": [
+   "Darwin",
+   "N. Smit",
+   "Paal",
+   "F.W. Went"
+  ]
+ },
+ {
+  "lesson": 16,
+  "no": 5,
+  "q": "To increase the sugar production in sugarcanes they are sprayed with _______",
+  "opts": [
+   "Auxin",
+   "Cytokinin",
+   "Gibberellins",
+   "Ethylene"
+  ]
+ },
+ {
+  "lesson": 16,
+  "no": 6,
+  "q": "LH is secreted by",
+  "opts": [
+   "Adrenal gland",
+   "Thyroid gland",
+   "Anterior pituitary",
+   "Hypothalamus."
+  ]
+ },
+ {
+  "lesson": 16,
+  "no": 7,
+  "q": "Identify the exocrine gland",
+  "opts": [
+   "Pituitary gland",
+   "Adrenal gland",
+   "Salivary gland",
+   "Thyroid gland"
+  ]
+ },
+ {
+  "lesson": 16,
+  "no": 8,
+  "q": "Which organ acts as both exocrine gland as well as endocrine gland",
+  "opts": [
+   "Pancreas",
+   "Kidney",
+   "Liver",
+   "Lungs"
+  ]
+ },
+ {
+  "lesson": 16,
+  "no": 9,
+  "q": "Which one is referred as \u201cMaster Gland\u201d?",
+  "opts": [
+   "Pineal gland",
+   "Pituitary gland",
+   "Thyroid gland",
+   "Adrenal gland"
+  ]
+ },
+ {
+  "lesson": 17,
+  "no": 2,
+  "q": "Asexual reproduction takes place through budding in ___________ .",
+  "opts": [
+   "Amoeba",
+   "Yeast",
+   "Plasmodium",
+   "Bacteria"
+  ]
+ },
+ {
+  "lesson": 17,
+  "no": 3,
+  "q": "Syngamy results in the formation of _________ .",
+  "opts": [
+   "Zoospores",
+   "Conidia",
+   "Zygote",
+   "Chlamydospores"
+  ]
+ },
+ {
+  "lesson": 17,
+  "no": 4,
+  "q": "The essential parts of a flower are ___________ .",
+  "opts": [
+   "Calyx and Corolla",
+   "Calyx and Androecium",
+   "Corolla and Gynoecium",
+   "Androecium and Gynoecium"
+  ]
+ },
+ {
+  "lesson": 17,
+  "no": 5,
+  "q": "Anemophilous flowers have __________ .",
+  "opts": [
+   "Sessile stigma",
+   "Small smooth stigma",
+   "Colored flower",
+   "Large feathery stigma"
+  ]
+ },
+ {
+  "lesson": 17,
+  "no": 6,
+  "q": "Male gametes in angiosperms are formed by the division of ___________ .",
+  "opts": [
+   "Generative cell",
+   "Vegetative cell",
+   "Microspore mother cell",
+   "Microspore"
+  ]
+ },
+ {
+  "lesson": 17,
+  "no": 7,
+  "q": "What is true of gametes?",
+  "opts": [
+   "They are diploid",
+   "They give rise to gonads",
+   "They produce hormones",
+   "They are formed from gonads"
+  ]
+ },
+ {
+  "lesson": 17,
+  "no": 8,
+  "q": "A single highly coiled tube where sperms are stored, get concentrated and mature is known as",
+  "opts": [
+   "Epididymis",
+   "Vasa efferentia",
+   "Vas deferens",
+   "Seminiferous tubules"
+  ]
+ },
+ {
+  "lesson": 17,
+  "no": 9,
+  "q": "The large elongated cells that provide nutrition to developing sperms are",
+  "opts": [
+   "Primary germ cells",
+   "Sertoli cells",
+   "Leydig cells",
+   "Spermatogonia"
+  ]
+ },
+ {
+  "lesson": 17,
+  "no": 10,
+  "q": "Estrogen is secreted by",
+  "opts": [
+   "Anterior pituitary",
+   "Primary follicle",
+   "Graffian follicle",
+   "Corpus luteum"
+  ]
+ },
+ {
+  "lesson": 17,
+  "no": 11,
+  "q": "Which one of the following is an IUCD?",
+  "opts": [
+   "Copper \u2013 T",
+   "Oral pills",
+   "Diaphragm",
+   "Tubectomy"
+  ]
+ },
+ {
+  "lesson": 18,
+  "no": 1,
+  "q": "According to Mendel alleles have the following character",
+  "opts": [
+   "Pair of genes",
+   "Responsible for character",
+   "Production of gametes",
+   "Recessive factors"
+  ]
+ },
+ {
+  "lesson": 18,
+  "no": 2,
+  "q": "9 : 3 : 3 : 1 ratio is due to",
+  "opts": [
+   "Segregation",
+   "Crossing over",
+   "Independent assortment",
+   "Recessiveness"
+  ]
+ },
+ {
+  "lesson": 18,
+  "no": 3,
+  "q": "The region of the chromosome where the spindle fibres get attached during cell division",
+  "opts": [
+   "Chromomere",
+   "Centrosome",
+   "Centromere",
+   "Chromonema"
+  ]
+ },
+ {
+  "lesson": 18,
+  "no": 4,
+  "q": "The centromere is found at the centre of the ________________ chromosome.",
+  "opts": [
+   "Telocentric",
+   "Metacentric",
+   "Sub-metacentric",
+   "Acrocentric"
+  ]
+ },
+ {
+  "lesson": 18,
+  "no": 5,
+  "q": "The _____________ units form the backbone of the DNA.",
+  "opts": [
+   "5 carbon sugar",
+   "Phosphate",
+   "Nitrogenous bases",
+   "Sugar phosphate"
+  ]
+ },
+ {
+  "lesson": 18,
+  "no": 6,
+  "q": "Okasaki fragments are joined together by ___________________.",
+  "opts": [
+   "Helicase",
+   "DNA polymerase",
+   "RNA primer",
+   "DNA ligase"
+  ]
+ },
+ {
+  "lesson": 18,
+  "no": 7,
+  "q": "The number of chromosomes found in human beings are __________________.",
+  "opts": [
+   "22 pairs of autosomes and 1 pair of allosomes.",
+   "22 autosomes and 1 allosome",
+   "46 autosomes",
+   "46 pairs autosomes and 1 pair of allosomes."
+  ]
+ },
+ {
+  "lesson": 18,
+  "no": 8,
+  "q": "The loss of one or more chromosome in a ploidy is called ___________.",
+  "opts": [
+   "Tetraploidy",
+   "Aneuploidy",
+   "Euploidy",
+   "polyploidy"
+  ]
+ },
+ {
+  "lesson": 19,
+  "no": 1,
+  "q": "Biogenetic law states that ______________",
+  "opts": [
+   "Ontogeny and phylogeny go together",
+   "Ontogeny recapitulates phylogeny",
+   "Phylogeny recapitulates ontogeny",
+   " There is no relationship between phylogeny and ontogeny"
+  ]
+ },
+ {
+  "lesson": 19,
+  "no": 2,
+  "q": "The \u2018use and disuse theory\u2019 was proposed by ______________.",
+  "opts": [
+   "Charles Darwin",
+   "Ernst Haeckel",
+   "Jean Baptiste Lamarck",
+   "Gregor Mendel"
+  ]
+ },
+ {
+  "lesson": 19,
+  "no": 3,
+  "q": "Paleontologists deal with",
+  "opts": [
+   "Embryological evidences",
+   "Fossil evidences",
+   "Vestigial organ evidences",
+   "All the above"
+  ]
+ },
+ {
+  "lesson": 19,
+  "no": 4,
+  "q": "The best way of direct dating fossils of recent origin is by",
+  "opts": [
+   "Radio-carbon method",
+   "Uranium lead method",
+   "Potassium-argon method",
+   "Both (a) and (c)"
+  ]
+ },
+ {
+  "lesson": 19,
+  "no": 5,
+  "q": "The term Ethnobotany was coined by",
+  "opts": [
+   "Khorana",
+   "J.W. Harsbberger",
+   "Ronald Ross",
+   "Hugo de Vries"
+  ]
+ },
+ {
+  "lesson": 20,
+  "no": 1,
+  "q": "Which method of crop improvement can be practised by a farmer if he is inexperienced?",
+  "opts": [
+   "clonal selection",
+   "mass selection",
+   "pureline selection",
+   "hybridization"
+  ]
+ },
+ {
+  "lesson": 20,
+  "no": 3,
+  "q": "Himgiri developed by hybridisation and selection for disease resistance against rust pathogens is a variety of __________.",
+  "opts": [
+   "chilli",
+   "maize",
+   "sugarcane",
+   "wheat"
+  ]
+ },
+ {
+  "lesson": 20,
+  "no": 4,
+  "q": "The miracle rice which saved millions of lives and celebrated its 50th birthday is _______",
+  "opts": [
+   "IR 8",
+   "IR 24",
+   "Atomita 2",
+   "Ponni"
+  ]
+ },
+ {
+  "lesson": 20,
+  "no": 5,
+  "q": "Which of the following is used to produce products useful to humans by biotechnology techniques?",
+  "opts": [
+   "enzyme from organism",
+   "live organism",
+   "vitamins",
+   "both (a) and (b)"
+  ]
+ },
+ {
+  "lesson": 20,
+  "no": 6,
+  "q": "We can cut the DNA with the help of",
+  "opts": [
+   "scissors",
+   "restriction endonucleases",
+   "knife",
+   "RNAase"
+  ]
+ },
+ {
+  "lesson": 20,
+  "no": 7,
+  "q": "rDNA is a",
+  "opts": [
+   "vector DNA",
+   "circular DNA",
+   "recombinant of vector DNA and desired DNA",
+   "satellite DNA"
+  ]
+ },
+ {
+  "lesson": 20,
+  "no": 9,
+  "q": "DNA fingerprinting is based on the principle of identifying --------------- sequences of DNA",
+  "opts": [
+   "single stranded",
+   "mutated",
+   "polymorphic",
+   "repetitive"
+  ]
+ },
+ {
+  "lesson": 20,
+  "no": 10,
+  "q": "Organisms with modified endogenous gene or a foregin gene are also known as",
+  "opts": [
+   "transgenic organsims",
+   "genetically modified",
+   "mutated",
+   "both a and b"
+  ]
+ },
+ {
+  "lesson": 20,
+  "no": 11,
+  "q": "In a hexaploid wheat( 2n = 6 x = 42 ) the haploid (n) and the basic(x) number of chromosomes are",
+  "opts": [
+   "n = 7 and x = 21",
+   "n = 21 and x = 21",
+   "n = 7 and x = 7",
+   "n = 21 and x = 7"
+  ]
+ },
+ {
+  "lesson": 21,
+  "no": 1,
+  "q": "Tobacco consumption is known to stimulate secretion of adrenaline. The component causing this could be",
+  "opts": [
+   "Nicotine",
+   "Tannic acid",
+   "Curcumin",
+   "heptin"
+  ]
+ },
+ {
+  "lesson": 21,
+  "no": 2,
+  "q": "World 'No Tobacco Day' is observed on",
+  "opts": [
+   "May 31",
+   "June 6",
+   "April 22",
+   "October 2"
+  ]
+ },
+ {
+  "lesson": 21,
+  "no": 3,
+  "q": "Cancer cells are more easily damaged by radiations than normal cells because they are",
+  "opts": [
+   "Different in structure",
+   "Non dividing",
+   "Starved mutation",
+   "Undergoing rapid division"
+  ]
+ },
+ {
+  "lesson": 21,
+  "no": 4,
+  "q": "Which type of cancer affects lymph nodes and spleen?",
+  "opts": [
+   "Carcinoma",
+   "Sarcoma",
+   "Leukemia",
+   "Lymphoma"
+  ]
+ },
+ {
+  "lesson": 21,
+  "no": 5,
+  "q": "Excessive consumption of alcohol leads to",
+  "opts": [
+   "Loss of memory",
+   "Cirrhosis of liver",
+   "State of hallucination",
+   "Supression of brain"
+  ]
+ },
+ {
+  "lesson": 21,
+  "no": 6,
+  "q": "Coronary heart disease is due to",
+  "opts": [
+   "Streptococci bacteria",
+   "Inflammation of pericardium",
+   "Weakening of heart valves",
+   "Insufficient blood supply to .                                       heart muscles"
+  ]
+ },
+ {
+  "lesson": 21,
+  "no": 7,
+  "q": "Cancer of the epithelial cells is called",
+  "opts": [
+   "Leukemia",
+   "Sarcoma",
+   "Carcinoma",
+   "Lipoma"
+  ]
+ },
+ {
+  "lesson": 21,
+  "no": 8,
+  "q": "Metastasis is associated with",
+  "opts": [
+   "Malignant tumour",
+   "Benign tumour",
+   "Both (a) and (b)",
+   "Crown gall tumour"
+  ]
+ },
+ {
+  "lesson": 21,
+  "no": 9,
+  "q": "Polyphagia is a condition seen in",
+  "opts": [
+   "Obesity",
+   "Diabetes mellitus",
+   "Diabetes insipidus",
+   "AIDS"
+  ]
+ },
+ {
+  "lesson": 21,
+  "no": 10,
+  "q": "Where does alcohol effect immediately after drinking?",
+  "opts": [
+   "eyes",
+   "auditory region",
+   "liver",
+   "central nervous system"
+  ]
+ },
+ {
+  "lesson": 23,
+  "no": 1,
+  "q": "Which software is used to create animation ?",
+  "opts": [
+   "Pain",
+   "PDF",
+   "MS Word",
+   "Scratch"
+  ]
+ },
+ {
+  "lesson": 23,
+  "no": 2,
+  "q": "All files are stored in the ______________",
+  "opts": [
+   "Folder",
+   "box",
+   "Pai",
+   "scanner"
+  ]
+ },
+ {
+  "lesson": 23,
+  "no": 3,
+  "q": "Which is used to build scripts?",
+  "opts": [
+   "Script area",
+   "Block palette",
+   "stage",
+   "sprite"
+  ]
+ },
+ {
+  "lesson": 23,
+  "no": 4,
+  "q": "Which is used to edit programs?",
+  "opts": [
+   "Inkscape",
+   "script editor",
+   "stage",
+   "sprite"
+  ]
+ },
+ {
+  "lesson": 23,
+  "no": 5,
+  "q": "Where you will create category of blocks?",
+  "opts": [
+   "Block palette",
+   "Block menu",
+   "Script area",
+   "sprite"
+  ]
+ }
+]

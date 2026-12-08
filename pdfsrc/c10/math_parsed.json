@@ -1,0 +1,809 @@
+{
+ "1": [
+  {
+   "q": "If n(A\u00d7 B) = 6 and A = {1, 3} then n(B) is",
+   "opts": [
+    "1",
+    "2",
+    "3",
+    "6"
+   ],
+   "a": 2
+  }
+ ],
+ "2": [
+  {
+   "q": "Euclid\u2019s division lemma states that for positive integers a and b, there exist unique integers q and r such that a = bq + r , where r must satisfy.",
+   "opts": [
+    "1 < r < b",
+    "0 < r < b",
+    "0 \u2264 r < b",
+    "0 < r \u2264 b"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Using Euclid\u2019s division lemma, if the cube of any positive integer is divided by 9 then the possible remainders are",
+   "opts": [
+    "0, 1, 8",
+    "1, 4, 8",
+    "0, 1, 3",
+    "1, 3, 5"
+   ],
+   "a": 0
+  },
+  {
+   "q": "If the HCF of 65 and 117 is expressible in the form of 65m -117 , then the value of m is",
+   "opts": [
+    "4",
+    "2",
+    "1",
+    "3"
+   ],
+   "a": 1
+  },
+  {
+   "q": "The sum of the exponents of the prime factors in the prime factorization of 1729 is",
+   "opts": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "a": 2
+  },
+  {
+   "q": "The least number that is divisible by all the numbers from 1 to 10 (both inclusive) is",
+   "opts": [
+    "2025",
+    "5220",
+    "5025",
+    "2520"
+   ],
+   "a": 3
+  },
+  {
+   "q": "74k \u2261 _____ (mod 100)",
+   "opts": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "a": 0
+  }
+ ],
+ "3": [
+  {
+   "q": "A system of three linear equations in three variables is inconsistent if their planes",
+   "opts": [
+    "intersect only at a point",
+    "intersect in a line",
+    "coincides with each other",
+    "do not intersect"
+   ],
+   "a": 3
+  },
+  {
+   "q": "The solution of the system x + y \u2212 3x = \u22126 , \u2212 7y + 7z = 7 , 3z = 9 is",
+   "opts": [
+    "x = 1, y = 2, z = 3",
+    "x = \u22121, y = 2, z = 3",
+    "x = \u2212 1, y = \u22122, z = 3",
+    "x = 1, y = 2, z = 3"
+   ],
+   "a": 0
+  },
+  {
+   "q": "If (x - 6) is the HCF of x2 - 2x - 24 and x2 - kx - 6 then the value of k is",
+   "opts": [
+    "3",
+    "5",
+    "6",
+    "8"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Which of the following should be added to make x4 + 64 a perfect square",
+   "opts": [
+    "4x2",
+    "16x2",
+    "8x2",
+    "-8x2"
+   ],
+   "a": 1
+  },
+  {
+   "q": "The solution of 2x \u2212 1 2 = 9 is equal to",
+   "opts": [
+    "-1",
+    "2",
+    "\u20131, 2",
+    "None of these"
+   ],
+   "a": 2
+  },
+  {
+   "q": "The values of a and b if 4x 4 \u2212 24x 3 + 76x 2 + ax +b is a perfect square are",
+   "opts": [
+    "100,120",
+    "10,12",
+    "-120 ,100",
+    "12,10"
+   ],
+   "a": 2
+  },
+  {
+   "q": "If the roots of the equation q2x2 + p2x + r2 = 0 are the squares of the roots of the equation qx2 + px + r = 0 , then q, p, r are in _____",
+   "opts": [
+    "A.P",
+    "G.P",
+    "Both A.P and G.P",
+    "none of these"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Graph of a linear polynomial is a",
+   "opts": [
+    "straight line",
+    "circle",
+    "parabola",
+    "hyperbola"
+   ],
+   "a": 0
+  },
+  {
+   "q": "The number of points of intersection of the quadratic polynomial x2 + 4x + 4 with the X axis is",
+   "opts": [
+    "0",
+    "1",
+    "0 or 1",
+    "2"
+   ],
+   "a": 1
+  },
+  {
+   "q": "For the given matrix A =  the order of the matrix AT is",
+   "opts": [
+    "2 \u00d73",
+    "3 \u00d72",
+    "3 \u00d74",
+    "4 \u00d73"
+   ],
+   "a": 3
+  },
+  {
+   "q": "If A is a 2 \u00d73 matrix and B is a 3 \u00d74 matrix, how many columns does AB have",
+   "opts": [
+    "3",
+    "4",
+    "2",
+    "5"
+   ],
+   "a": 1
+  },
+  {
+   "q": "If number of columns and rows are not equal in a matrix then it is said to be a",
+   "opts": [
+    "diagonal matrix",
+    "rectangular matrix",
+    "square matrix",
+    "identity matrix"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Transpose of a column matrix is",
+   "opts": [
+    "unit matrix",
+    "diagonal matrix",
+    "column matrix",
+    "row matrix"
+   ],
+   "a": 3
+  },
+  {
+   "q": "Which of the following can be calculated from the given matrices , (i) A2 (ii) B2 (iii) AB (iv) BA",
+   "opts": [
+    "(i) and (ii) only",
+    "(ii) and (iii) only",
+    "(ii) and (iv) only",
+    "all of these"
+   ],
+   "a": 1
+  }
+ ],
+ "4": [
+  {
+   "q": "If in triangles ABC and EDF,  then they will be similar, when",
+   "opts": [
+    "\u2220B = \u2220E",
+    "\u2220A = \u2220D",
+    "\u2220B = \u2220D",
+    "\u2220A = \u2220F"
+   ],
+   "a": 2
+  },
+  {
+   "q": "In \u0394LMN, \u2220L = 60\u00b0, \u2220M = 50\u00b0 . If \u0394LMN ~ \u0394PQR then the value of \u2220R is",
+   "opts": [
+    "40\u00b0",
+    "70\u00b0",
+    "30\u00b0",
+    "110\u00b0"
+   ],
+   "a": 1
+  },
+  {
+   "q": "If \u0394ABC is an isosceles triangle with \u2220C = 90\u00b0 and AC = 5 cm, then AB is",
+   "opts": [
+    "2.5 cm",
+    "5 cm",
+    "10 cm",
+    "5\u221a2 cm"
+   ],
+   "a": 3
+  },
+  {
+   "q": "In a given figure ST || QR, PS = 2 cm and SQ = 3 cm. Then the ratio of the area of \u0394PQR to the area of \u0394PST is",
+   "opts": [
+    "25: 4",
+    "25: 7",
+    "25: 11",
+    "25: 13"
+   ],
+   "a": 0
+  },
+  {
+   "q": "The perimeters of two similar triangles \u0394ABC and \u0394PQR are 36 cm and 24 cm respectively. If PQ = 10 cm, then the length of AB is",
+   "opts": [
+    "6(2/3) cm",
+    "10\u221a6 /3 cm",
+    "66(2/3) cm",
+    "15 cm"
+   ],
+   "a": 3
+  },
+  {
+   "q": "If in \u0394ABC , DE || BC . AB = 3.6 cm, AC = 2.4 cm and AD = 2.1 cm then the length of AE is",
+   "opts": [
+    "1.4 cm",
+    "1.8 cm",
+    "1.2 cm",
+    "1.05 cm"
+   ],
+   "a": 0
+  },
+  {
+   "q": "In a \u0394ABC , AD is the bisector of \u2220BAC . If AB = 8 cm, BD = 6 cm and DC = 3 cm. The length of the side AC is",
+   "opts": [
+    "6 cm",
+    "4 cm",
+    "3 cm",
+    "8 cm"
+   ],
+   "a": 1
+  },
+  {
+   "q": "In the adjacent figure \u2220BAC = 90\u00b0 and AD \u2534 BC then",
+   "opts": [
+    "BD \u22c5 CD = BC 2",
+    "AB .AC = BC 2",
+    "BD \u22c5 CD = AD2",
+    "AB \u22c5 AC = AD2"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Two poles of heights 6 m and 11 m stand vertically on a plane ground. If the distance between their feet is 12 m, what is the distance between their tops?",
+   "opts": [
+    "13 m",
+    "14 m",
+    "15 m",
+    "12.8 m"
+   ],
+   "a": 0
+  },
+  {
+   "q": "In the given figure, PR = 26\u2009cm, QR = 24 \u2009cm. \u2220PAQ = 90\u00b0 , PA=6 cm and QA = 8 cm. Find \u2220PQR",
+   "opts": [
+    "80\u00b0",
+    "85\u00b0",
+    "75\u00b0",
+    "90\u00b0"
+   ],
+   "a": 3
+  },
+  {
+   "q": "A tangent is perpendicular to the radius at the",
+   "opts": [
+    "Centre",
+    "point of contact",
+    "infinity",
+    "chord"
+   ],
+   "a": 1
+  },
+  {
+   "q": "How many tangents can be drawn to the circle from an exterior point?",
+   "opts": [
+    "One",
+    "Two",
+    "Infinite",
+    "Zero"
+   ],
+   "a": 1
+  },
+  {
+   "q": "The two tangents from an external points P to a circle with centre at O are PA and PB. If \u2220APB = 70\u00b0 then the value of \u2220AOB is",
+   "opts": [
+    "100\u00b0",
+    "110\u00b0",
+    "120\u00b0",
+    "130\u00b0"
+   ],
+   "a": 1
+  },
+  {
+   "q": "In figure CP and CQ are tangents to a circle with centre at O. ARB is another tangent touching the circle at R. If CP = 11 cm and BC = 7 cm, then the length of BR is",
+   "opts": [
+    "6 cm",
+    "5 cm",
+    "8 cm",
+    "4 cm"
+   ],
+   "a": 3
+  },
+  {
+   "q": "In figure if PR is tangent to the circle at P and O is the centre of the circle, then \u2220POQ is",
+   "opts": [
+    "120\u00b0",
+    "100\u00b0",
+    "110\u00b0",
+    "90\u00b0"
+   ],
+   "a": 0
+  }
+ ],
+ "5": [
+  {
+   "q": "The area of triangle formed by the points (\u22125,0) , (0,\u22125) and (5,0) is",
+   "opts": [
+    "0 sq.units",
+    "25 sq.units",
+    "5 sq.units",
+    "none of these"
+   ],
+   "a": 1
+  },
+  {
+   "q": "A man walks near a wall, such that the distance between him and the wall is 10 units. Consider the wall to be the Y axis. The path travelled by the man is",
+   "opts": [
+    "x = 10",
+    "y = 10",
+    "x = 0",
+    "y = 0"
+   ],
+   "a": 0
+  },
+  {
+   "q": "The straight line given by the equation x = 11 is",
+   "opts": [
+    "parallel to X axis",
+    "parallel to Y axis",
+    "passing through the origin",
+    "passing through the point (0,11)"
+   ],
+   "a": 1
+  },
+  {
+   "q": "If (5,7), (3,p) and (6,6) are collinear, then the value of p is",
+   "opts": [
+    "3",
+    "6",
+    "9",
+    "12"
+   ],
+   "a": 2
+  },
+  {
+   "q": "The point of intersection of 3x \u2212 y = 4 and x + y = 8 is",
+   "opts": [
+    "(5,3)",
+    "(2,4)",
+    "(3,5)",
+    "(4,4)"
+   ],
+   "a": 2
+  },
+  {
+   "q": "The slope of the line joining (12, 3) , (4,a) is 1/8. The value of \u2018a\u2019 is",
+   "opts": [
+    "1",
+    "4",
+    "-5",
+    "2"
+   ],
+   "a": 3
+  },
+  {
+   "q": "The slope of the line which is perpendicular to a line joining the points (0,0) and (\u20138,8) is",
+   "opts": [
+    "-1",
+    "1",
+    "1/3",
+    "-8"
+   ],
+   "a": 1
+  },
+  {
+   "q": "If slope of the line PQ is 1/\u221a3 then slope of the perpendicular bisector of PQ is",
+   "opts": [
+    "\u221a3",
+    "-\u221a3",
+    "1/\u221a3",
+    "0"
+   ],
+   "a": 1
+  },
+  {
+   "q": "If A is a point on the Y axis whose ordinate is 8 and B is a point on the X axis whose abscissae is 5 then the equation of the line AB is",
+   "opts": [
+    "8x + 5y = 40",
+    "8x \u2212 5y = 40",
+    "x = 8",
+    "y = 5"
+   ],
+   "a": 0
+  },
+  {
+   "q": "The equation of a line passing through the origin and perpendicular to the line 7x \u2212 3y + 4 = 0 is",
+   "opts": [
+    "7x \u2212 3y + 4 = 0",
+    "3x \u2212 7y + 4 = 0",
+    "3x + 7y = 0",
+    "7x \u2212 3y = 0"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Consider four straight lines (i) l1 : 3y = 4x + 5 (ii) l 2 : 4y = 3x \u22121 (iii) l3: 4y + 3x = 7 (iv) l 4 : 4x + 3y = 2 Which of the following statement is true ?",
+   "opts": [
+    "l1 and l2 are perpendicular",
+    "l1 and l4 are parallel",
+    "l2 and l4 are perpendicular",
+    "l2 and l3 are parallel"
+   ],
+   "a": 2
+  },
+  {
+   "q": "A straight line has equation 8y = 4x + 21 . Which of the following is true",
+   "opts": [
+    "The slope is 0.5 and the y intercept is 2.6",
+    "The slope is 5 and the y intercept is 1.6",
+    "The slope is 0.5 and the y intercept is 1.6",
+    "The slope is 5 and the y intercept is 2.6"
+   ],
+   "a": 0
+  },
+  {
+   "q": "When proving that a quadrilateral is a trapezium, it is necessary to show",
+   "opts": [
+    "Two sides are parallel.",
+    "Two parallel and two non-parallel sides.",
+    "Opposite sides are parallel.",
+    "All sides are of equal length."
+   ],
+   "a": 1
+  },
+  {
+   "q": "When proving that a quadrilateral is a parallelogram by using slopes you must find",
+   "opts": [
+    "The slopes of two sides",
+    "The slopes of two pair of opposite sides",
+    "The lengths of all sides",
+    "Both the lengths and slopes of two sides"
+   ],
+   "a": 0
+  }
+ ],
+ "6": [
+  {
+   "q": "The value of sin2\u03b8 +  is equal to",
+   "opts": [
+    "tan2 \u03b8",
+    "1",
+    "cot2 \u03b8",
+    "0"
+   ],
+   "a": 1
+  },
+  {
+   "q": "tan\u03b8 cosec2\u03b8 - tan \u03b8 is equal to",
+   "opts": [
+    "sec \u03b8",
+    "cot2\u03b8",
+    "sin \u03b8",
+    "cot\u03b8"
+   ],
+   "a": 3
+  },
+  {
+   "q": "If (sin a + coseca)2 +(cos a + sec a)2 = k + tan2a + cot2a , then the value of k is equal to",
+   "opts": [
+    "9",
+    "7",
+    "5",
+    "3"
+   ],
+   "a": 1
+  },
+  {
+   "q": "If sin \u03b8 + cos \u03b8 = a and sec \u03b8 + cosec\u03b8 = b , then the value of b(a 2 -1) is equal to",
+   "opts": [
+    "2a",
+    "3a",
+    "0",
+    "2ab"
+   ],
+   "a": 0
+  },
+  {
+   "q": "If 5x = sec \u03b8 and 5/x = tan \u03b8, then x2 \u2013 (1/ x2) is equal to",
+   "opts": [
+    "25",
+    "1/25",
+    "5",
+    "1"
+   ],
+   "a": 1
+  },
+  {
+   "q": "If sin \u03b8 = cos \u03b8 , then 2 tan2\u03b8 + sin2\u03b8 \u22121 is equal to",
+   "opts": [
+    "-3/2",
+    "3/2",
+    "2/3",
+    "-2/3"
+   ],
+   "a": 1
+  },
+  {
+   "q": "(1 + tan \u03b8 + sec \u03b8)(1 + cot \u03b8 \u2212 cosec\u03b8) is equal to",
+   "opts": [
+    "0",
+    "1",
+    "2",
+    "-1"
+   ],
+   "a": 2
+  },
+  {
+   "q": "a cot \u03b8 + b cosec\u03b8 = p and b cot \u03b8 +a cosec \u03b8 = q then p 2 -q2 is equal to",
+   "opts": [
+    "a 2 -b2",
+    "b 2 -a2",
+    "a 2 +b2",
+    "b \u2013a"
+   ],
+   "a": 1
+  },
+  {
+   "q": "If the ratio of the height of a tower and the length of its shadow is \u221a3 : 1 then the angle of elevation of the sun has measure",
+   "opts": [
+    "45\u00b0",
+    "30\u00b0",
+    "90\u00b0",
+    "60\u00b0"
+   ],
+   "a": 3
+  },
+  {
+   "q": "The electric pole subtends an angle of 30\u00b0 at a point on the same level as its foot. At a second point \u2018b\u2019 metres above the first, the depression of the foot of the tower is 60\u00b0 . The height of the tower (in metres) is equal to",
+   "opts": [
+    "\u221a3b",
+    "b/3",
+    "b/2",
+    "b/\u221a3"
+   ],
+   "a": 1
+  },
+  {
+   "q": "A tower is 60 m height. Its shadow is x metres shorter when the sun\u2019s altitude is 45\u00b0 than when it has been 30\u00b0 , then x is equal to",
+   "opts": [
+    "41.92 m",
+    "43.92 m",
+    "43 m",
+    "45.6 m"
+   ],
+   "a": 1
+  },
+  {
+   "q": "The angle of depression of the top and bottom of 20 m tall building from the top of a multistoried building are 30\u00b0 and 60\u00b0 respectively. The height of the multistoried building and the distance between two buildings (in metres) is",
+   "opts": [
+    "20, 10\u221a3",
+    "30, 5\u221a3",
+    "20, 10",
+    "30, 10\u221a3"
+   ],
+   "a": 3
+  },
+  {
+   "q": "Two persons are standing \u2018x\u2019 metres apart from each other and the height of the first person is double that of the other. If from the middle point of the line joining their feet an observer finds the angular elevations of their tops to be complementary, then the height of the shorter person (in metres) is",
+   "opts": [
+    "\u221a2 x",
+    "x / 2\u221a2",
+    "x / \u221a2",
+    "2x"
+   ],
+   "a": 1
+  }
+ ],
+ "7": [
+  {
+   "q": "The curved surface area of a right circular cone of height 15 cm and base diameter 16 cm is",
+   "opts": [
+    "60\u03c0 cm2",
+    "68\u03c0 cm2",
+    "120\u03c0 cm2",
+    "136\u03c0 cm2"
+   ],
+   "a": 3
+  },
+  {
+   "q": "If two solid hemispheres of same base radius r units are joined together along their bases, then curved surface area of this new solid is",
+   "opts": [
+    "4\u03c0r2 sq. units",
+    "6\u03c0r2 sq. units",
+    "3\u03c0r2 sq. units",
+    "8\u03c0r2 sq. units"
+   ],
+   "a": 0
+  },
+  {
+   "q": "The height of a right circular cone whose radius is 5 cm and slant height is 13 cm will be",
+   "opts": [
+    "12 cm",
+    "10 cm",
+    "13 cm",
+    "5 cm"
+   ],
+   "a": 0
+  },
+  {
+   "q": "If the radius of the base of a right circular cylinder is halved keeping the same height, then the ratio of the volume of the cylinder thus obtained to the volume of original cylinder is",
+   "opts": [
+    "1:2",
+    "1:4",
+    "1:6",
+    "1:8"
+   ],
+   "a": 1
+  },
+  {
+   "q": "In a hollow cylinder, the sum of the external and internal radii is 14 cm and the width is 4 cm. If its height is 20 cm, the volume of the material in it is",
+   "opts": [
+    "5600\u03c0 cm3",
+    "11200\u03c0 cm3",
+    "56\u03c0 cm3",
+    "3600\u03c0 cm3"
+   ],
+   "a": 1
+  },
+  {
+   "q": "If the radius of the base of a cone is tripled and the height is doubled then the volume is",
+   "opts": [
+    "made 6 times",
+    "made 18 times",
+    "made 12 times",
+    "unchanged"
+   ],
+   "a": 1
+  },
+  {
+   "q": "The total surface area of a hemi-sphere is how much times the square of its radius.",
+   "opts": [
+    "\u03c0",
+    "4\u03c0",
+    "3\u03c0",
+    "2\u03c0"
+   ],
+   "a": 2
+  },
+  {
+   "q": "A solid sphere of radius x cm is melted and cast into a shape of a solid cone of same radius. The height of the cone is",
+   "opts": [
+    "3x cm",
+    "x cm",
+    "4x cm",
+    "2x cm"
+   ],
+   "a": 2
+  },
+  {
+   "q": "A frustum of a right circular cone is of height 16cm with radii of its ends as 8cm and 20cm. Then, the volume of the frustum is",
+   "opts": [
+    "3328\u03c0 cm3",
+    "3228\u03c0 cm3",
+    "3240\u03c0 cm3",
+    "3340\u03c0 cm3"
+   ],
+   "a": 0
+  },
+  {
+   "q": "A shuttle cock used for playing badminton has the shape of the combination of",
+   "opts": [
+    "a cylinder and a sphere",
+    "a hemisphere and a cone",
+    "a sphere and a cone",
+    "frustum of a cone and a hemisphere"
+   ],
+   "a": 3
+  },
+  {
+   "q": "A spherical ball of radius r1 units is melted to make 8 new identical balls each of radius r2 units. Then r1 : r2 is",
+   "opts": [
+    "2:1",
+    "1:2",
+    "4:1",
+    "1:4"
+   ],
+   "a": 0
+  },
+  {
+   "q": "The volume (in cm3) of the greatest sphere that can be cut off from a cylindrical log of wood of base radius 1 cm and height 5 cm is",
+   "opts": [
+    "4/3 \u03c0",
+    "10/3 \u03c0",
+    "5 \u03c0",
+    "20/3 \u03c0"
+   ],
+   "a": 0
+  },
+  {
+   "q": "The height and radius of the cone of which the frustum is a part are h1 units and r1 units respectively. Height of the frustum is h2 units and radius of the smaller base is r2 units. If h2 : h1 = 1 : 2 then r2 : r1 is",
+   "opts": [
+    "1 : 3",
+    "1 : 2",
+    "2 : 1",
+    "3 : 1"
+   ],
+   "a": 1
+  },
+  {
+   "q": "The ratio of the volumes of a cylinder, a cone and a sphere, if each has the same diameter and same height is",
+   "opts": [
+    "1:2:3",
+    "2:1:3",
+    "1:3:2",
+    "3:1:2 Answers:"
+   ],
+   "a": 3
+  }
+ ],
+ "8": [
+  {
+   "q": "Which of the following is not a measure of dispersion?",
+   "opts": [
+    "Range",
+    "Standard deviation",
+    "Arithmetic mean",
+    "Variance"
+   ],
+   "a": 2
+  },
+  {
+   "q": "The range of the data 8, 8, 8, 8, 8 . . . 8 is",
+   "opts": [
+    "0",
+    "1",
+    "8",
+    "3"
+   ],
+   "a": 0
+  }
+ ],
+ "null": []
+}

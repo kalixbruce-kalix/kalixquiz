@@ -1,0 +1,831 @@
+          www.Padasalai.Net                                                        www.Trb Tnpsc.Com
+
+
+ 10th Std - Mathematics
+                                                         58
+                                                                                            1
+      1 MARK QUESTIONS                                        10. If f (x) = 2x2 and g(x) =
+                                                                                            3x
+                                                                                               , then f o g is
+                                                                        3                         2
+                                                                   A) 2                     B) 2
+     1. Relations and Functions                                        2x                       3x
+                                                                        2
+ 1. If n (A×B) = 6 and A = {1, 3} then n (B) is                    C) 2                     D) 1 2
+    A) 1                   B) 2                                        9x                       6x
+                                                              11.	If f : A → B is a bijective function and if
+
+
+
+
+                     et
+    C) 3                   D) 6
+                                                                   n(B) = 7, then n (A) is equal to
+ 2.	A = {a, b, p}, B = {2, 3}, C = {p, q, r, s} then              A) 7                     B) 49
+     n[(A C) × B] is
+                                                                   C) 1                     D) 14
+     A) 8                     B) 20
+
+
+
+
+                 i.N
+     C) 12                    D) 16                           12.	Let f and g be two functions given by
+                                                                   f = {(0, 1), (2, 0), (3, −4), (4, 2), (5, 7)},
+ 3.	If A = {1, 2}, B = {1, 2, 3, 4}, C = {5, 6} and D             g = {(0, 2), (1, 0), (2, 4), (−4, 2), (7, 0)} then
+     = {5, 6, 7, 8} then state which of the following              the range of f o g is
+     statement is true.                                            A) {0, 2, 3, 4, 5}           B) {–4, 1, 0, 2, 7}
+     A) (A×C) (B×D)             B) (B×D) (A×C)                     C) {1, 2, 3, 4, 5}           D) {0, 1, 2}
+
+
+
+
+              la
+     C) (A×B) (A×D)             D) (D×A) (B×A)
+                                                              13. Let f (x) = 1 + x 2 then
+ 4.	If there are 1024 relations from a set A =
+     {1, 2, 3, 4, 5} to a set B, then the number of               A) f(xy) = f(x).f(y)    B) f(xy)³ ≥ f(x).f(y)
+            sa
+     elements in B is                                             C) f(xy) ≤ f(x).f(y)    D) None of these
+     A) 3                      B) 2                           14.	If g = {(1, 1), (2, 3), (3, 5), (4, 7)} is a function
+     C) 4                      D) 8                                given by g (x) = αx + β then the values of a
+                                                                   and b are
+ 5.	The range of the relation R = {(x, x2) | x is a
+     prime number less than 13} is                                 A) (–1, 2)                   B) (2, –1)
+         da
+     A) {2,3,5,7}           B) {2,3,5,7,11}                        C) (–1, –2)                  D) (1, 2)
+     C) {4,9,25,49,121}     D) {1,4,9,25,49,121}              15.	f (x) = (x + 1)3 − (x − 1)3 represents a function
+ 6.	If the ordered pairs (a+2, 4) and (5, 2a+b)                  which is
+     are equal then (a, b) is                                      A) linear                   B) cubic
+                                                                   C) reciprocal               D) quadratic
+      Pa
+
+
+     A) (2, –2)               B) (5, 1)
+     C) (2, 3)                D) (3, –2)
+                                                                 2. Numbers and Sequences
+ 7.	Let n(A) = m and n(B) = n then the total
+     number of non-empty relations that can be                1.	
+                                                                 Euclid’s division lemma states that for
+     defined from A to B is                                      positive integers a and b, there exist unique
+                                                                 integers q and r such that a = bq + r, where r
+   w.
+
+
+
+     A) mn                  B) nm
+                                                                 must satisfy.
+     C) 2mn – 1             D) 2mn                               A) 1 < r < b            B) 0 > r > b
+ 8.	
+    If {(a, 8), (6, b)} represents an identity                   C) 0 ≤ r < b            D) 0 < r ≤ b
+    function, then the value of a and b are
+                                                              2.	Using Euclid’s division lemma, if the cube of
+    respectively
+ww
+
+
+
+
+                                                                  any positive integer is divided by 9 then the
+    A) (8, 6)             B) (8, 8)                               possible remainders are
+    C) (6, 8)             D) (6, 6)                               A) 0, 1, 8              B) 1, 4, 8
+ 9.	Let A = {1, 2, 3, 4} and B = {4, 8, 9, 10}.                  C) 0, 1, 3              D) 1, 3, 5
+     A function f : A → B given by f = {(1, 4),
+                                                              3.	If the HCF of 65 and 117 is expressible in the
+     (2, 8), (3, 9), (4, 10)} is a
+                                                                  form of 65m – 117, then the value of m is
+     A) Many-one function B) Identity function
+                                                                  A) 4                   B) 2
+     C) One-to-one function D) Into function
+                                                                  C) 1                   D) 3
+
+ A. SIVAMOORTHY, BT. Asst. GHS, Perumpakkam, Villupuram Dt.
+
+            Kindly Send Me Your Key Answer to Our email id - Padasalai.net@gmail.com
+          www.Padasalai.Net                                                          www.Trb Tnpsc.Com
+
+
+                                                                                                                       1 Marks
+                                                          59
+ 4.	
+    The sum of the exponents of the prime                      13. The next term of the sequence 3
+    factors in the prime factorization of 1729 is                  A) 124                 B) 127
+    A) 1                    B) 2                                   C) 23                  D) 181
+    C) 3                    D) 4                               14.	If the sequence t1, t2, t3, ......... are in A.P. then
+ 5.	The least number that is divisible by all the                  the sequence t6, t12, t18, ......... is
+     numbers from 1 to 10 (both inclusive) is                       A) a Geometric Progression
+
+
+
+
+                     et
+     A) 2025               B) 5220                                  B) an Arithmetic Progression
+     C) 5025               D) 2520                                  C) neither an Arithmetic Progression nor a
+ 6. 74k ≡ _____ (mod 100)                                               Geometric Progression
+                                                                    D) a constant sequence
+
+
+
+
+                 i.N
+    A) 1                  B) 2
+    C) 3                  D) 4                                 15.	The value of (13 + 23 + 33 + ........ + 153)
+                                                                    − (1 + 2 + 3 + ........ + 15) is
+ 7.	Given F1 = 1, F2 = 3 and Fn = Fn–1 + Fn–2 then
+                                                                    A) 14400                    B) 14200
+     F5 is
+                                                                    C) 14280                    D) 14520
+     A) 3                    B) 5
+
+
+
+
+              la
+     C) 8                    D) 11
+                                                                                    3. Algebra
+ 8.	The first term of an arithmetic progression is            1.	A system of three linear equations in three
+     unity and the common difference is 4. Which                   variables is inconsistent if their planes
+     of the following will be a term of this A.P.
+            sa                                                     A) intersect only at a point
+     A) 4551                  B) 10091                             B) intersect in a line
+     C) 7881                  D) 13531                             C) coincides with each other
+ 9.	If 6 times of 6th term of an A.P. is equal to 7               D) do not intersect
+     times the 7th term, then the 13th term of the             2.	The solution of the system x + y − 3z = −6,
+         da
+     A.P. is                                                       −7y + 7z = 7, 3z = 9 is
+     A) 0                    B) 6                                  A) x = 1, y = 2, z = 3 B) x = −1, y = 2, z = 3
+     C) 7                    D) 13                                 C) x = −1, y = −2, z = 3 D) x = 1, y = −2, z = 3
+ 10.	An A.P. consists of 31 terms. If its 16th term           3.	If (x – 6) is the HCF of x2 – 2x – 24 and
+      Pa
+
+
+      is m, then the sum of all the terms of this A.P.             x2 – kx – 6 then the value of k is
+      is                                                           A) 3                     B) 5
+      A) 16 m                   B) 62 m                            C) 6                     D) 8
+                                    31
+      C) 31 m                   D)      m
+                                     2                              3y – 3 7y – 7
+                                                               4.          ÷      is
+ 11.	In an A.P., the first term is 1 and the common                   y     3y2
+   w.
+
+
+
+      difference is 4. How many terms of the A.P.                       9y                              9 y3
+                                                                    A)                          B)
+      must be taken for their sum to be equal to                         7                           (21y - 21)
+      120?
+                                                                    C)
+                                                                       21y 2 - 42 y + 21
+                                                                                                D)
+                                                                                                      (
+                                                                                                     7 y2 - 2 y + 1      )
+      A) 6                      B) 7                                          3 y3                             2
+                                                                                                           y
+ww
+
+
+
+
+      C) 8                      D) 9
+                                                                         1
+ 12.	If A = 265 and B = 264 + 263 + 262 + ........ +20        5. y2 +      is not equal to
+                                                                         y2
+      which of the following is true?                                                                          2
+                                                                       y4 + 1                      æ    1ö
+      A) B is 264 more than A                                       A)                          B) ç y + ÷
+                                                                        y2                         è    yø
+      B) A and B are equal
+                                                                                2                                  2
+      C) B is larger than A by 1                                                                   æ    1ö
+                                                                    C) æ y - 1 ö + 2            D) ç y + ÷ – 2
+      D) A is larger than B by 1                                       çè    y ÷ø                  è    yø
+
+
+
+
+            Kindly Send Me Your Key Answer to Our email id - Padasalai.net@gmail.com
+               www.Padasalai.Net                                                           www.Trb Tnpsc.Com
+
+
+ 10th Std - Mathematics
+                                                                   60
+        x        8                                                      15.	If A is a 2×3 matrix and B is a 3×4 matrix,
+ 6.         – 2         gives
+      x – 25 x – 6x + 5
+       2                                                                     how many columns does AB have
+            x 2 - 7 x + 40                   x 2 + 7 x + 40                  A) 3                   B) 4
+      A)                           B)                                        C) 2                   D) 5
+           ( x - 5)( x + 5)             ( x - 5)( x + 5)( x + 1)
+                x 2 - 7 x + 40                  x 2 + 10                16.	If number of columns and rows are not equal
+      C)                           D)                                        in a matrix then it is said to be a
+           (           )
+               x 2 - 25 ( x + 1)        (           )
+                                            x 2 - 25 ( x + 1)
+
+
+
+
+                     et
+                                                                             A) diagonal matrix       B) rectangular matrix
+                                   256x8y4z10                                C) square matrix         D) identity matrix
+ 7.	The square root of is                    equal to
+                                    25x6y6z6                            17. Transpose of a column matrix is
+         16 x 2 z 4                        y2                               A) unit matrix        B) diagonal matrix
+
+
+
+
+                 i.N
+      A)                            B) 16 2 4
+          5 y2                            x z                               C) column matrix      D) row matrix
+                                        16 xz 2
+      C) 16 y2                     D)                                                                 æ 1 3ö
+                                                                        18. Find the matrix X if 2X + ç
+                                                                                                              æ 5 7ö
+                                                                                                             =ç
+          5 xz                           5 y                                                               ÷
+                                                                                                      è 5 7ø  è 9 5÷ø
+ 8.	Which of the following should be added to                                 æ -2 -2ö                 æ2 2 ö
+                                                                            A) ç                     B) ç
+                                                                                                        è 2 -1÷ø
+
+
+
+
+              la
+     make x4 + 64 a perfect square                                             è 2 -1÷ø
+     A) 4x2                 B) 16x2                                            æ 1 2ö                      2 1ö
+                                                                            C) ç                     D) æç
+     C) 8x2                 D) –8x2                                            è 2 2÷ø                   è 2 2÷ø
+
+
+    A) –1
+    C) –1, 2
+            sa
+ 9. The solution of (2x − 1)2 = 9 is equal to
+                            B) 2
+                            D) None of these
+                                                                        19.	
+                                                                            Which of the following can be calculated
+                                                                                                        æ 1 2ö
+                                                                            from the given matrices A = ç 3 4÷ ,
+                                                                                                        ç    ÷
+ 10.	The values of a and b if 4x4 − 24x3 + 76x2 + ax                           æ 1 2   3ö              è 5 6ø
+         da
+      + b is a perfect square are                                           B = ç 4 5 6÷
+                                                                                ç        ÷
+      A) 100, 120              B) 10, 12                                        è 7 8 9ø
+      C) –120, 100             D) 12, 10
+                                                                            (i) A2                   (ii) B2
+ 11.	If the roots of the equation q2x2 + p2x + r2 =                        (iii) AB                 (iv) BA
+      0 are the squares of the roots of the equation                        A) (i) and (ii) only     B) (ii) and (iii) only
+      Pa
+
+
+      qx2 + px + r = 0, then q, p, r are in _______                         C) (ii) and (iv) only    D) all of these
+      A) A.P                   B) G.P
+                                                                                                         æ1 0 ö
+      C) Both A.P and G.P D) none of these                                            æ 1 2 3ö
+                                                                        20. If A =A = ç           , B = ç 2 -1÷ and
+ 12. Graph of a linear equation is a _______.                                         è 3 2 1÷ø          ç     ÷
+                                                                                                         è0 2 ø
+     A) straight line      B) circle                                             æ 0 1ö
+                                                                            C= ç          . Which of the following
+   w.
+
+
+
+     C) parabola           D) hyperbola                                          è -2 5÷ø
+                                                                            statements are correct?
+ 13.	The number of points of intersection of the
+                                                                                                               æ 0 1ö
+      quadratic polynomial x2 + 4x + 4 with the                                           æ 5 5ö
+      X-axis is                                                             (i) AB + C = ç           (ii) BC = ç 2 -3÷
+                                                                                          è 5 5÷ø              ç       ÷
+ww
+
+
+
+
+      A) 0                 B) 1                                                                                è -4 10 ø
+      C) 0 or 1            D) 2                                                            æ 2 5ö               æ -8 20ö
+                                                                            (iii) BA + C = ç    ÷ (iv) (AB)C = ç
+                                                                                           è 3 0ø               è -8 13÷ø
+                              æ1 3 5 7 ö
+ 14. For the given matrix A = ç 2 4 6 8 ÷                                   A) (i) and (ii) only     B) (ii) and (iii) only
+                              ç           ÷
+                              è 9 11 13 15ø                                 C) (iii) and (iv) only   D) all of these
+      the order of the matrix AT is
+      A) 2×3                 B) 3×2
+      C) 3×4                 D) 4×3
+ A. SIVAMOORTHY, BT. Asst. GHS, Perumpakkam, Villupuram Dt.
+
+                 Kindly Send Me Your Key Answer to Our email id - Padasalai.net@gmail.com
+         www.Padasalai.Net                                                  www.Trb Tnpsc.Com
+
+
+                                                                                                   1 Marks
+                                                     61
+                                                          9.	Two poles of heights 6 m and 11 m stand
+               4. Geometry                                    vertically on a plane ground. If the distance
+                                  AB BC                       between their feet is 12 m, what is the
+ 1.	If in triangles ABC and EDF,   =   then
+                                  DE FD
+     they will be similar, when                               distance between their tops?
+     A) B = E                B) A = D                         A) 13 m                  B) 14 m
+     C) B = D                D) A = F                         C) 15 m                  D) 12.8 m
+
+
+
+
+                     et
+ 2.	In ΔLMN, L = 60°, M = 50°.                           10.	In the given figure, PR = 26 cm, QR = 24
+     If ΔLMN ~ ΔPQR then the value of R is
+                                                               cm, PAQ = 90° , PA = 6 cm and
+     A) 40°              B) 70°
+                                                               QA = 8 cm. Find PQR
+     C) 30°              D) 110°
+
+
+
+
+                 i.N
+                                                              A) 80°          B) 85°
+ 3.	If ΔABC is an isosceles triangle with
+       C = 90° and AC = 5 cm, then AB is                      C) 75°          D) 90°
+     A) 2.5 cm               B) 5 cm                      11.	A tangent is perpendicular to the radius at
+     C) 10 cm                D) 5 2 cm                         the
+
+
+
+
+              la
+ 4.	In a given figure ST || QR, PS
+                                  10= 62 cm and SQ            A) centre                B) point of contact
+     = 3 cm. Then the ratio of the area
+                                    3 of ΔPQR to              C) infinity              D) chord
+     the area of ΔPST is          1 1
+     A) 25 : 4                                            12.	How many tangents can be drawn to the
+            sa                      3 3
+     B) 25 : 7                                                circle from an exterior point?
+     C) 25 : 11                                               A) one                   B) two
+     D) 25 : 13                                               C) infinite              D) zero
+ 5.	The perimeters of two similar triangles              13.	The two tangents from an external points P
+         da
+     ΔABC and ΔPQR are 36 cm and 24 cm
+                                                               to a circle with centre at O are PA and PB. If
+     respectively. If PQ = 10 cm, then the length
+     of AB is                    2                               APB = 70° then the value of AOB is
+            2                  10 6                           A) 100°                  B) 110°
+     A) 6 cm                B)       cm
+            3                     3                           C) 120°                  D) 130°
+             2
+      Pa
+
+
+     C) 66 cm               D) 151 cm1                    14.	In figure CP and CQ are tangents to a circle
+             3
+                                  3 3
+                                                               with centre at O. ARB is another tangent
+ 6.	If in ΔABC , DE || BC. AB = 3.6 cm, AC = 2.4
+     cm and AD = 2.1 cm then the length of AE is               touching the circle at R. If CP = 11 cm and
+     A) 1.4 cm              B) 1.8 cm                          BC = 7 cm, then the length of BR is
+     C) 1.2 cm              D) 1.05 cm                        A) 6 cm
+   w.
+
+
+
+ 7.	In a ΔABC, AD is the bisector of BAC. If                 B) 5 cm
+     AB = 8 cm, BD = 6 cm and DC = 3 cm. The                  C) 8 cm
+     length of the side AC is                                 D) 4 cm
+     A) 6 cm                  B) 4 cm
+ww
+
+
+
+
+     C) 3 cm                  D) 8 cm                     15.	In figure if PR is tangent to the circle at P
+                                                               and O is the centre of the circle, then POQ
+ 8.	In the adjacent figure BAC = 90° and
+     AD BC then                                               is
+     A) BD . CD = BC2                                         A) 120°
+     B) AB . AC = BC2                                         B) 100°
+     C) BD . CD = AD2                                         C) 110°
+     D) AB . AC = AD2                                         D) 90°
+
+
+
+
+           Kindly Send Me Your Key Answer to Our email id - Padasalai.net@gmail.com
+          www.Padasalai.Net                                                       www.Trb Tnpsc.Com
+
+
+ 10th Std - Mathematics
+                                                          62
+                                                               9.	If A is a point on the Y axis whose ordinate
+       5. Coordinate Geometry                                      is 8 and B is a point on the X axis whose
+ 1.	The area of triangle formed by the points                     abscissae is 5 then the equation of the line
+     (−5, 0), (0, −5) and (5, 0) is                                AB is
+     A) 0 sq.units             B) 25 sq.units                      A) 8x + 5y = 40         B) 8x − 5y = 40
+     C) 5 sq.units             D) none of these                    C) x = 8                D) y = 5
+
+
+
+
+                     et
+                                                               10.	The equation of a line passing through the
+ 2.	
+    A man walks near a wall, such that the
+                                                                    origin and perpendicular to the line
+    distance between him and the wall is 10
+                                                                    7x − 3y + 4 = 0 is
+    units. Consider the wall to be the Y axis. The
+                                                                    A) 7x − 3y + 4 = 0      B) 3x − 7y + 4 = 0
+    path travelled by the man is
+
+
+
+
+                 i.N
+                                                                    C) 3x + 7y = 0          D) 7x − 3y = 0
+    A) x = 10              B) y = 10
+    C) x = 0               D) y = 0                            11. Consider four straight lines
+                                                                   (i) l1 : 3y = 4x + 5;  (ii) l2: 4y = 3x − 1
+ 3.	The straight line given by the equation                       (iii) l3 : 4y + 3x = 7 (iv) l4 : 4x + 3y = 2
+     x = 11 is
+                                                               	Which of the following statement is true?
+
+
+
+
+              la
+     A) parallel to X axis
+                                                                 A) l1 and l2 are perpendicular
+     B) parallel to Y axis                                       B) l1 and l4 are parallel
+     C) passing through the origin                               C) l2 and l4 are perpendicular
+            sa
+     D) passing through the point (0, 11)
+ 4.	If (5, 7), (3, p) and (6, 6) are collinear, then
+                                                                 D) l2 and l3 are parallel
+                                                               12.	A straight line has equation 8y = 4x + 21.
+     the value of p is                                             Which of the following is true?
+     A) 3                      B) 6                                A) The slope is 0.5 and the y intercept is 2.6
+         da
+     C) 9                      D) 12                               B) The slope is 5 and the y intercept is 1.6
+                                                                   C) The slope is 0.5 and the y intercept is 1.6
+ 5.	The point of intersection of 3x − y = 4 and
+                                                                   D) The slope is 5 and the y intercept is 2.6
+     x + y = 8 is
+     A) (5, 3)               B) (2, 4)                         13.	
+                                                                   When proving that a quadrilateral is a
+                                                                   trapezium, it is necessary to show
+      Pa
+
+
+     C) (3, 5)               D) (4, 4)
+                                                                   A) Two sides are parallel
+ 6.	The slope of the line joining (12, 3), (4, a) is          . B) Two parallel and two non-parallel sides
+     1
+       . The value of ‘a’ is                                       C) Opposite sides are parallel
+     8
+     A) 1                    B) 4                              . D) All sides are of equal length
+     C) –5                   D) 2                              14.	
+                                                                   When proving that a quadrilateral is a
+   w.
+
+
+
+ 7.	The slope of the line which is perpendicular                  parallelogram by using slopes you must find
+     to a line joining the points (0, 0) and (–8, 8) is            A) The slopes of two sides
+                                                                   B) The slopes of two pair of opposite sides
+     A) –1                     B) 1
+     C)
+         1
+                               D) –8                               C) The lengths of all sides
+ww
+
+
+
+
+         3                                                         D) Both the lengths and slopes of two sides
+ 8.	If slope of the line PQ is 1 then slope of the            15.	(2, 1) is the point of intersection of two lines.
+                                  3
+                                                                    A) x − y − 3 = 0; 3x − y − 7 = 0
+     perpendicular bisector of PQ is
+                                                                    B) x + y = 3; 3x + y = 7
+     A)  3                     B) –   3
+                                                                    C) 3x + y = 3; x + y = 7
+     C) 1                      D) 0                                 D) x + 3y − 3 = 0; x − y − 7 = 0
+         3
+
+
+
+ A. SIVAMOORTHY, BT. Asst. GHS, Perumpakkam, Villupuram Dt.
+
+             Kindly Send Me Your Key Answer to Our email id - Padasalai.net@gmail.com
+          www.Padasalai.Net                                                        www.Trb Tnpsc.Com
+
+
+                                                                                                       1 Marks
+                                                        63
+                                                                 A) 45°                   B) 30°
+                6. Trigonometry                                  C) 90°                   D) 60°
+                                1
+ 1.	The value of sin2θ +             is equal to            11.	The electric pole subtends an angle of 30°
+                            1 + tan2q                             at a point on the same level as its foot. At a
+     A) tan2θ                  B) 1                               second point ‘b’ metres above the first, the
+     C) cot2θ                  D) 0                               depression of the foot of the pole is 60°. The
+                                                                  height of the pole (in metres) is equal to
+
+
+
+
+                     et
+ 2. tanθcosec2θ – tanθ is equal to
+    A) secθ                 B) cot2θ                             A)       3b              B)
+    C) sinθ                 D) cotθ                                   b                        b
+                                                                 C)                       D)
+
+
+
+
+                 i.N
+ 3.	If (sinα + cosecα)2 + (cosα + secα)2 = k + tan2α                 2                         3
+     + cot2α, then the value of k is equal to                12.	A tower is 60 m heigh. Its shadow is x metres
+     A) 9                     B) 7                                shorter when the sun’s altitude is 45° than
+     C) 5                     D) 3                                when it has been 30°, then x is equal to
+ 4.	If sinθ + cosθ = a and secθ + cosecθ = b, then               A) 41.92 m              B) 43.92 m
+                                                                  C) 43 m                 D) 45.6 m
+
+
+
+
+              la
+     the value of b(a2 – 1) is equal to
+     A) 2a                     B) 3a                         13.	
+                                                                 The angle of depression of the top and
+     C) 0                      D) 2ab                            bottom of 20 m tall building from the top
+            sa          5                     1                  of a multistoried building are 30° and 60°
+ 5.	If 5x = secθ and      = tanθ , then x2 – 2 is               respectively. The height of the multistoried
+                        x                     x
+     equal to                                                    building and the distance between two
+                                   1                             buildings (in metres) is
+     A) 25                     B)
+                                  25
+                                                                 A) 20, 10     3          B) 30, 5 3
+     C) 5                      D) 1
+                                                                 C) 20, 10                D) 30, 10 3
+         da
+ 6.	If sinθ = cosθ, then 2tan2θ + sin2θ − 1 is equal        14.	Two persons are standing ‘x’ metres apart
+     to                                                           from each other and the height of the first
+          -3                     3                                person is double that of the other. If from the
+     A)                       B)
+           2                      2                               middle point of the line joining their feet an
+          2
+                              D) -2                               observer finds the angular elevations of their
+      Pa
+
+
+     C)
+          3                        3                              tops to be complementary, then the height of
+ 7. If x = atanθ and y = bsecθ then                               the shorter person (in metres) is
+            2   2                   2    2                                                       x
+     A) y2 - x 2 = 1          B) x 2 - y2 = 1                     A) 2 x                   B)
+          b   a                   a    b                                                       2 2
+            2   2                                                 C)   x                   D) 2x
+          x   y                   x 2
+                                       y2
+   w.
+
+
+
+     C) 2 + 2 = 1             D) 2 - 2 = 0                              2
+          a   b                   a    b
+                                                             15.	The angle of elevation of a cloud from a
+ 8.	(1 + tanθ + secθ) (1 + cotθ − cosecθ) is equal               point h metres above a lake is b. The angle of
+     to                                                           depression of its reflection in the lake is 45°.
+     A) 0                    B) 1                                 The height of location of the cloud from the
+ww
+
+
+
+
+     C) 2                    D) –1                                lake is
+ 9.	
+    acotθ + bcosecθ = p and bcotθ + acosecθ = q                       h (1 + tan b )           h (1 - tan b )
+                                                                  A)                       B)
+    then p2 – q2 is equal to                                            1 - tan b               1 + tan b
+    A) a2 – b2               B) b2 – a2                           C) h tan(45° − β)        D) none of these
+    C) a2 + b2               D) b – a
+ 10.	If the ratio of the height of a tower and the
+      length of its shadow is 3 : 1 , then the angle
+      of elevation of the sun has measure
+
+
+           Kindly Send Me Your Key Answer to Our email id - Padasalai.net@gmail.com
+          www.Padasalai.Net                                                    www.Trb Tnpsc.Com
+
+
+ 10th Std - Mathematics
+                                                       64
+                                                            9.	A solid sphere of radius x cm is melted and
+              7. Mensuration                                    cast into a shape of a solid cone of same
+ 1.	The curved surface area of a right circular                radius. The height of the cone is
+     cone of height 15 cm and base diameter                     A) 3x cm                B) x cm
+     16 cm is
+                                                                C) 4x cm                D) 2x cm
+     A) 60π cm2           B) 68π cm2
+     C) 120π cm2          D) 136π cm2                       10.	A frustum of a right circular cone is of height
+
+
+
+
+                     et
+                                                                 16 cm with radii of its ends as 8 cm and 20
+ 2.	If two solid hemispheres of same base radius
+                                                                 cm. Then, the volume of the frustum is
+     r units are joined together along their bases,
+     then curved surface area of this new solid is               A) 3328π cm3            B) 3228π cm3
+
+
+
+
+                 i.N
+     A) 4πr2 sq. units       B) 6πr2 sq. units                   C) 3240π cm3            D) 3340π cm3
+     C) 3πr2 sq. units       D) 8πr2 sq. units              11.	A shuttle cock used for playing badminton
+ 3.	The height of a right circular cone whose                   has the shape of the combination of
+     radius is 5 cm and slant height is 13 cm will               A) a cylinder and a sphere
+     be                                                          B) a hemisphere and a cone
+
+
+
+
+              la
+     A) 12 cm               B) 10 cm                             C) a sphere and a cone
+     C) 13 cm               D) 5 cm                              D) frustum of a cone and a hemisphere
+ 4.	If the radius of the base of a right circular
+            sa                                              12.	A spherical ball of radius r1 units is melted
+     cylinder is halved keeping the same height,
+                                                                 to make 8 new identical balls each of radius
+     then the ratio of the volume of the cylinder
+     thus obtained to the volume of original                     r2 units. Then r1 : r2 is
+     cylinder is                                                 A) 2:1                    B) 1:2
+     A) 1:2                  B) 1:4                              C) 4:1                    D) 1:4
+         da
+     C) 1:6                  D) 1:8
+                                                            13.	The volume (in cm3) of the greatest sphere
+ 5.	The total surface area of a cylinder whose                  that can be cut off from a cylindrical log of
+                1
+     radius is of its height is                                  wood of base radius 1 cm and height 5 cm is
+                3
+                                                                     4
+                                                                 A) π                   B) 10 π
+     A) 9p h sq.units
+             2
+                               B) 24πh2 sq.units                     3                      3
+      Pa
+
+
+           8
+                                                                                            20
+                                                                 C) 5π                  D)     π
+     C) 8p h sq.units          D) 56p h sq.units
+             2                          2
+                                                                                            3
+          9                          9
+                                                            14.	The height and radius of the cone of which
+ 6.	In a hollow cylinder, the sum of the external
+     and internal radii is 14 cm and the width is                the frustum is a part are h1 units and r1 units
+                                                                 respectively. Height of the frustum is h2 units
+   w.
+
+
+
+     4 cm. If its height is 20 cm, the volume of the
+     material in it is                                           and radius of the smaller base is r2 units. If
+     A) 5600π cm3              B) 11200π cm3                     h2 : h1 : = 1 : 2 then r2 : r1 is
+     C) 56π cm3                D) 3600π cm3                     A) 1 : 3                 B) 1 : 2
+ww
+
+
+
+
+ 7.	If the radius of the base of a cone is tripled             C) 2 : 1                 D) 3 : 1
+     and the height is doubled then the volume is
+                                                            15.	The ratio of the volumes of a cylinder, a cone
+     A) made 6 times         B) made 18 times
+                                                                 and a sphere, if each has the same diameter
+     C) made 12 times        D) unchanged
+                                                                 and same height is
+ 8.	The total surface area of a hemi-sphere is
+     how much times the square of its radius.                   A) 1 : 2 : 3             B) 2 : 1 : 3
+     A) π                  B) 4π                                C) 1 : 3 : 2             D) 3 : 1 : 2
+     C) 3π                 D) 2π
+
+
+ A. SIVAMOORTHY, BT. Asst. GHS, Perumpakkam, Villupuram Dt.
+
+            Kindly Send Me Your Key Answer to Our email id - Padasalai.net@gmail.com
+          www.Padasalai.Net                                                       www.Trb Tnpsc.Com
+
+
+                                                                                                        1 Marks
+                                                          65
+                                                               10.	
+                                                                   The probability a red marble selected at
+    8. Statistics and Probability                                  random from a jar containing p red, q blue
+ 1.	Which of the following is not a measure of                    and r green marbles is
+     dispersion?                                                          q                    p
+                                                                   A)                     B)
+     A) Range              B) Standard deviation                      p+q+r                  p+q+r
+     C) Arithmetic mean    D) Variance                                  p+q                   p+r
+                                                                   C)                     D)
+
+
+
+
+                     et
+                                                                      p+q+r                  p+q+r
+ 2. The range of the data 8, 8, 8, 8, 8, ........, 8 is
+                                                               11.	A page is selected at random from a book.
+    A) 0                   B) 1
+                                                                    The probability that the digit at units place
+    C) 8                   D) 3                                     of the page number chosen is less than 7 is
+
+
+
+
+                 i.N
+ 3.	The sum of all deviations of the data from its                      3
+                                                                    A)                     B) 7
+     mean is                                                            10                    10
+     A) Always positive     B) always negative                          3                     7
+                                                                    C)                     D)
+     C) zero                D) non-zero integer                         9                     9
+
+ 4.	The mean of 100 observations is 40 and their              12.	The probability of getting a job for a person
+
+
+
+
+              la
+                                                                      x
+     standard deviation is 3. The sum of squares                    is . If the probability of not getting the job
+                                                                      3
+     of all deviations is                                             2
+     A) 40000               B) 160900                               is then the value of x is
+            sa                                                        3
+     C) 160000              D) 30000                                A) 2                    B) 1
+                                                                    C) 3                    D) 1.5
+ 5. Variance of first 20 natural numbers is
+    A) 32.25                B) 44.25                           13.	Kamalam went to play a lucky draw contest.
+                                                                    135 tickets of the lucky draw were sold. If the
+    C) 33.25                D) 30                                                                         1
+         da
+                                                                    probability of Kamalam winning is , then
+ 6.	The standard deviation of a data is 3. If                                                            9
+     each value is multiplied by 5 then the new                     the number of tickets bought by Kamalam is
+     variance is                                                   A) 5                      B) 10
+     A) 3                   B) 15                                  C) 15                     D) 20
+      Pa
+
+
+     C) 5                   D) 225                             14.	
+                                                                   If a letter is chosen at random from the
+                                                                   English alphabets {a, b, ......., z}, then the
+ 7.	If the standard deviation of x, y, z is p then                probability that the letter chosen precedes x
+     the standard deviation of 3x + 5, 3y + 5,                        12                        1
+     3z + 5 is                                                     A)                       B)
+                                                                      13                       13
+     A) 3p + 5              B) 3p                                      23                       3
+   w.
+
+
+
+     C) p + 5               D) 9p +15                              C)                       D)
+                                                                      26                        26
+ 8.	If the mean and coefficient of variation of               15.	A purse contains 10 notes of ` 2000, 15 notes
+     a data are 4 and 87.5% then the standard                       of ` 500, and 25 notes of ` 200. One note is
+     deviation is                                                   drawn at random. What is the probability
+ww
+
+
+
+
+     A) 3.5                B) 3                                     that the note is either a ` 500 note or ` 200
+     C) 4.5                D) 2.5                                   note?
+                                                                        1                        3
+                                                                    A)                      B)
+ 9. Which of the following is incorrect?                                5                       10
+                                                                        2
+    A) P(A) > 1            B) 0 ≤ P(A) ≤ 1                          C)                      D) 4
+    C) P(φ) = 0            D) P(A) + P(A) = 1                           3                       5
+
+
+                                                                                       ***
+
+
+
+            Kindly Send Me Your Key Answer to Our email id - Padasalai.net@gmail.com
+
