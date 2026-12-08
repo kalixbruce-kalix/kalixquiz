@@ -1,0 +1,2006 @@
+{
+ "1": {
+  "questions": [
+   {
+    "q": "Inertia of a body depends on",
+    "opts": [
+     "weight of the object",
+     "acceleration due to gravity of the planet",
+     "mass of the object",
+     "Both a & b"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Impulse is equals to",
+    "opts": [
+     "rate of change of momentum",
+     "rate of force and time",
+     "change of momentum",
+     "rate of change of mass"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Newton\u2019s III law is applicable",
+    "opts": [
+     "for a body is at rest",
+     "for a body in motion",
+     "both a & b",
+     "only for bodies with equal masses"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Plotting a graph for momentum on the X-axis and time on Y-axis. slope of momen-tum-time graph gives",
+    "opts": [
+     "Impulsive force",
+     "Acceleration",
+     "Force",
+     "Rate of force"
+    ],
+    "a": 2
+   },
+   {
+    "q": "In which of the following sport the turning of effect of force used",
+    "opts": [
+     "swimming",
+     "tennis",
+     "cycling",
+     "hockey"
+    ],
+    "a": 2
+   },
+   {
+    "q": "The unit of \u2018g\u2019 is m s-2. It can be also expressed as",
+    "opts": [
+     "cm s-1",
+     "N kg-1",
+     "N m2 kg-1",
+     "cm2 s-2"
+    ],
+    "a": 1
+   },
+   {
+    "q": "One kilogram force equals to",
+    "opts": [
+     "9.8 dyne",
+     "9.8 \u00d7 104 N",
+     "98 \u00d7 104 dyne",
+     "980 dyne"
+    ],
+    "a": 2
+   },
+   {
+    "q": "The mass of a body is measured on planet Earth as M kg. When it is taken to a planet of radius half that of the Earth then its value will be____kg",
+    "opts": [
+     "4 M",
+     "2M",
+     "M/4",
+     "M"
+    ],
+    "a": 3
+   },
+   {
+    "q": "To project the rockets which of the follow-ing principle(s) is /(are) required?",
+    "opts": [
+     "Newton\u2019s third law of motion",
+     "Newton\u2019s law of gravitation",
+     "law of conservation of linear momentum",
+     "both a and c"
+    ],
+    "a": 3
+   }
+  ],
+  "raw": 10
+ },
+ "2": {
+  "questions": [
+   {
+    "q": "The refractive index of four substances A, B, C and D are 1.31, 1.43, 1.33, 2.4 respectively. The speed of light is maximum in",
+    "opts": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Where should an object be placed so that a real and inverted image of same size is obtained by a convex lens",
+    "opts": [
+     "f",
+     "2f",
+     "infinity",
+     "between f and 2f"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A small bulb is placed at the principal focus of a convex lens. When the bulb is switched on, the lens will produce",
+    "opts": [
+     "a convergent beam of light",
+     "a divergent beam of light",
+     "a parallel beam of light",
+     "a coloured beam of light"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Magnification of a convex lens is",
+    "opts": [
+     "Positive",
+     "negative",
+     "either positive or negative",
+     "zero"
+    ],
+    "a": 2
+   },
+   {
+    "q": "A convex lens forms a real, diminished point sized image at focus. Then the position of the object is at",
+    "opts": [
+     "focus",
+     "infinity",
+     "at 2f",
+     "between f and 2f"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Power of a lens is \u20134D, then its focal length is",
+    "opts": [
+     "4m",
+     "\u201340m",
+     "\u20130.25 m",
+     "\u20132.5 m"
+    ],
+    "a": 2
+   },
+   {
+    "q": "In a myopic eye, the image of the object is formed",
+    "opts": [
+     "behind the retina",
+     "on the retina",
+     "in front of the retina",
+     "on the blind spot"
+    ],
+    "a": 2
+   },
+   {
+    "q": "The eye defect \u2018presbyopia\u2019 can be corrected by",
+    "opts": [
+     "convex lens",
+     "concave lens",
+     "convex mirror",
+     "Bi focal lenses"
+    ],
+    "a": 3
+   },
+   {
+    "q": "Which of the following lens would you prefer to use while reading small letters found in a dictionary?",
+    "opts": [
+     "A convex lens of focal length 5\u2009cm",
+     "A concave lens of focal length 5\u2009cm",
+     "A convex lens of focal length 10\u2009cm",
+     "A concave lens of focal length 10\u2009cm"
+    ],
+    "a": 0
+   },
+   {
+    "q": "If VB, VG, VR be the velocity of blue, green and red light respectively in a glass prism, then which of the following statement gives the correct relation?",
+    "opts": [
+     "VB = VG = VR",
+     "VB > VG >VR",
+     "VB < VG < VR",
+     "VB < VG > VR"
+    ],
+    "a": 2
+   }
+  ],
+  "raw": 10
+ },
+ "3": {
+  "questions": [
+   {
+    "q": "The value of universal gas constant",
+    "opts": [
+     "3.81 mol\u20131 K\u20131",
+     "8.03 mol\u20131 K\u20131",
+     "1.38 mol\u20131 K\u20131",
+     "8.31 mol\u20131 K\u20131"
+    ],
+    "a": 3
+   },
+   {
+    "q": "If a substance is heated or cooled, the change in mass of that substance is",
+    "opts": [
+     "positive",
+     "negative",
+     "zero",
+     "none of the above"
+    ],
+    "a": 2
+   },
+   {
+    "q": "If a substance is heated or cooled, the linear expansion occurs along the axis of",
+    "opts": [
+     "X or \u2013X",
+     "Y or \u2013Y",
+     "both (a) and (b)",
+     "(a) or (b)"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Temperature is the average ___________ of the molecules of a substance",
+    "opts": [
+     "difference in K.E and P.E",
+     "sum of P.E and K.E",
+     "difference in T.E and P.E",
+     "difference in K.E and T.E"
+    ],
+    "a": 2
+   },
+   {
+    "q": "In the Given diagram, the possible direction of heat energy transformation is",
+    "opts": [
+     "A \u2190 B,A \u2190 C,B \u2190 C",
+     "A \u2192 B,A \u2192 C,B \u2192 C",
+     "A \u2192 B,A \u2190 C,B \u2192 C",
+     "A \u2190 B,A \u2192 C,B \u2190 C"
+    ],
+    "a": 0
+   }
+  ],
+  "raw": 5
+ },
+ "4": {
+  "questions": [
+   {
+    "q": "Which of the following is correct?",
+    "opts": [
+     "Rate of change of charge is electrical power.",
+     "Rate of change of charge is current.",
+     "Rate of change of energy is current.",
+     "Rate of change of current is charge."
+    ],
+    "a": 1
+   },
+   {
+    "q": "SI unit of resistance is",
+    "opts": [
+     "mho",
+     "joule",
+     "ohm",
+     "ohm meter"
+    ],
+    "a": 2
+   },
+   {
+    "q": "In a simple circuit, why does the bulb glow when you close the switch?",
+    "opts": [
+     "The switch produces electricity.",
+     "Closing the switch completes the circuit.",
+     "Closing the switch breaks the circuit.",
+     "The bulb is getting charged."
+    ],
+    "a": 1
+   },
+   {
+    "q": "Kilowatt hour is the unit of",
+    "opts": [
+     "resistivity",
+     "conductivity",
+     "electrical energy",
+     "electrical power"
+    ],
+    "a": 2
+   }
+  ],
+  "raw": 4
+ },
+ "5": {
+  "questions": [
+   {
+    "q": "When a sound wave travels through air, the air particles",
+    "opts": [
+     "vibrate along the direction of the wave motion",
+     "vibrate but not in any fixed direction",
+     "vibrate perpendicular to the direction of the wave motion",
+     "do not vibrate"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Velocity of sound in a gaseous medium is 330 m s\u20131. If the pressure is increased by 4 times without causing a change in the temperature, the velocity of sound in the gas is",
+    "opts": [
+     "330 m s\u20131",
+     "660 m s1",
+     "156 m s\u20131",
+     "990 m s\u20131"
+    ],
+    "a": 2
+   },
+   {
+    "q": "The frequency, which is audible to the human ear is",
+    "opts": [
+     "50 kHz",
+     "20 kHz",
+     "15000 kHz",
+     "10000 kHz"
+    ],
+    "a": 1
+   },
+   {
+    "q": "The velocity of sound in air at a particular temperature is 330 m s\u20131. What will be its value when temperature is doubled and the pressure is halved?",
+    "opts": [
+     "330 m s\u20131",
+     "165 m s\u20131",
+     "330 \u00d7 \u221a2 m s\u20131",
+     "320 / \u221a 2 m s\u20131"
+    ],
+    "a": 2
+   },
+   {
+    "q": "If a sound wave travels with a frequency of 1.25 \u00d7 104 Hz at 344 m s\u20131, the wavelength will be",
+    "opts": [
+     "27.52 m",
+     "275.2 m",
+     "0.02752 m",
+     "2.752 m"
+    ],
+    "a": 2
+   },
+   {
+    "q": "The sound waves are reflected from an obstacle into the same medium from which they were incident. Which of the following changes?",
+    "opts": [
+     "speed",
+     "frequency",
+     "wavelength",
+     "none of these"
+    ],
+    "a": 3
+   },
+   {
+    "q": "Velocity of sound in the atmosphere of a planet is 500 m s\u20131. The minimum distance between the sources of sound and the obstacle to hear the echo, should be",
+    "opts": [
+     "17 m",
+     "20 m",
+     "25 m",
+     "50 m"
+    ],
+    "a": 2
+   }
+  ],
+  "raw": 7
+ },
+ "6": {
+  "questions": [
+   {
+    "q": "Man-made radioactivity is also known as _____________",
+    "opts": [
+     "Induced radioactivity",
+     "Spontaneous radioactivity",
+     "Artificial radioactivity",
+     "a & c"
+    ],
+    "a": 3
+   },
+   {
+    "q": "Unit of radioactivity is _____________",
+    "opts": [
+     "roentgen",
+     "curie",
+     "becquerel",
+     "all the above"
+    ],
+    "a": 3
+   },
+   {
+    "q": "Artificial radioactivity was discovered by ___________",
+    "opts": [
+     "Bequerel",
+     "Irene Curie",
+     "Roentgen",
+     "Neils Bohr"
+    ],
+    "a": 1
+   },
+   {
+    "q": "In which of the following, no change in mass number of the daughter nuclei takes place i) \u03b1 decay ii) \u03b2 decay iii) \u03b3 decay iv) neutron decay",
+    "opts": [
+     "(i) is correct",
+     "(ii) and (iii) are correct",
+     "(i) & ( iv) are correct",
+     "(ii) & (iv) are correct"
+    ],
+    "a": 1
+   },
+   {
+    "q": "____________ isotope is used for the treatment of cancer.",
+    "opts": [
+     "Radio Iodine",
+     "Radio Cobalt",
+     "Radio Carbon",
+     "Radio Nickel"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Gamma radiations are dangerous because",
+    "opts": [
+     "it affects eyes & bones",
+     "it affects tissues",
+     "it produces genetic disorder",
+     "it produces enormous amount of heat"
+    ],
+    "a": 2
+   },
+   {
+    "q": "_____________ aprons are used to protect us from gamma radiations",
+    "opts": [
+     "Lead oxide",
+     "Iron",
+     "Lead",
+     "Aluminium"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Which of the following statements is/are correct? i. \u03b1 particles are photons ii. Penetrating power of \u03b3 radiation is very low iii. Ionization power is maximum for \u03b1 rays iv. Penetrating power of \u03b3 radiation is very high",
+    "opts": [
+     "(i) & (ii) are correct",
+     "(ii) & (iii) are correct",
+     "(iv) only correct",
+     "(iii) & (iv) are correct"
+    ],
+    "a": 3
+   },
+   {
+    "q": "Proton - Proton chain reaction is an example of __________________",
+    "opts": [
+     "Nuclear fission",
+     "\u03b1 - decay",
+     "Nuclear fusion",
+     "\u03b2 - decay"
+    ],
+    "a": 2
+   },
+   {
+    "q": "In the nuclear reaction , the value of A & Z.",
+    "opts": [
+     "8, 6",
+     "8, 4",
+     "4, 8",
+     "cannot be determined with the given data"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Kamini reactor is located at __________",
+    "opts": [
+     "Kalpakkam",
+     "Koodankulam",
+     "Mumbai",
+     "Rajasthan"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which of the following is/are correct? i. Chain reaction takes place in a nuclear reactor and an atomic bomb. ii. The chain reaction in a nuclear reactor is controlled iii. The chain reaction in a nuclear reactor is not controlled iv. No chain reaction takes place in an atom bomb",
+    "opts": [
+     "(i) only correct",
+     "(i) & (ii) are correct",
+     "(iv) only correct",
+     "(iii) & (iv) are correct"
+    ],
+    "a": 1
+   }
+  ],
+  "raw": 12
+ },
+ "7": {
+  "questions": [
+   {
+    "q": "Which of the following has the smallest mass?",
+    "opts": [
+     "6.023 \u00d7 1023 atoms of He",
+     "1 atom of He",
+     "2 g of He",
+     "1 mole atoms of He"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which of the following is a triatomic molecule?",
+    "opts": [
+     "Glucose",
+     "Helium",
+     "Carbon dioxide",
+     "Hydrogen"
+    ],
+    "a": 2
+   },
+   {
+    "q": "The volume occupied by 4.4 g of CO2 at S.T.P",
+    "opts": [
+     "22.4 litre",
+     "2.24 litre",
+     "0.24 litre",
+     "0.1 litre"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Mass of 1 mole of Nitrogen atom is",
+    "opts": [
+     "28 amu",
+     "14 amu",
+     "28 g",
+     "14 g"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Which of the following represents 1 amu?",
+    "opts": [
+     "Mass of a C \u2013 12 atom",
+     "Mass of a hydrogen atom",
+     "1/12th of the mass of a C \u2013 12 atom",
+     "Mass of O \u2013 16 atom"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Which of the following statement is incorrect?",
+    "opts": [
+     "One gram of C \u2013 12 contains Avogadro\u2019s number of atoms.",
+     "One mole of oxygen gas contains Avogadro\u2019s number of molecules.",
+     "One mole of hydrogen gas contains Avogadro\u2019s number of atoms.",
+     "One mole of electrons stands for 6.023 \u00d7 1023 electrons."
+    ],
+    "a": 2
+   },
+   {
+    "q": "The volume occupied by 1 mole of a diatomic gas at S.T.P is",
+    "opts": [
+     "11.2 litre",
+     "5.6 litre",
+     "22.4 litre",
+     "44.8 litre"
+    ],
+    "a": 2
+   },
+   {
+    "q": "In the nucleus of 20Ca40, there are",
+    "opts": [
+     "20 protons and 40 neutrons",
+     "20 protons and 20 neutrons",
+     "20 protons and 40 electrons",
+     "40 protons and 20 electrons"
+    ],
+    "a": 1
+   },
+   {
+    "q": "The gram molecular mass of oxygen molecule is",
+    "opts": [
+     "16\u2009g",
+     "18\u2009g",
+     "32\u2009g",
+     "17\u2009g"
+    ],
+    "a": 2
+   },
+   {
+    "q": "1 mole of any substance contains ____ molecules.",
+    "opts": [
+     "6.023 \u00d7 1023",
+     "6.023 \u00d7 10-23",
+     "3.0115 \u00d7 1023",
+     "12.046 \u00d7 1023"
+    ],
+    "a": 0
+   }
+  ],
+  "raw": 10
+ },
+ "8": {
+  "questions": [
+   {
+    "q": "The number of periods and groups in the periodic table are______.",
+    "opts": [
+     "6,16",
+     "7,17",
+     "8,18",
+     "7,18"
+    ],
+    "a": 3
+   },
+   {
+    "q": "The basis of modern periodic law is______.",
+    "opts": [
+     "atomic number",
+     "atomic mass",
+     "isotopic mass",
+     "number of neutrons"
+    ],
+    "a": 0
+   },
+   {
+    "q": "_____ group contains the member of halogen family.",
+    "opts": [
+     "17th",
+     "15th",
+     "18th",
+     "16th"
+    ],
+    "a": 0
+   },
+   {
+    "q": "_____ is a relative periodic property",
+    "opts": [
+     "atomic radii",
+     "ionic radii",
+     "electron affinity",
+     "electronegativity"
+    ],
+    "a": 3
+   },
+   {
+    "q": "In the alumino thermic process the role of Al is _____.",
+    "opts": [
+     "oxidizing agent",
+     "reducing agent",
+     "hydrogenating agent",
+     "sulphurising agent"
+    ],
+    "a": 1
+   },
+   {
+    "q": "The process of coating the surface of metal with a thin layer of zinc is called______.",
+    "opts": [
+     "painting",
+     "thinning",
+     "galvanization",
+     "electroplating"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Which of the following have inert gases 2 electrons in the outermost shell.",
+    "opts": [
+     "He",
+     "Ne",
+     "Ar",
+     "Kr"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Neon shows zero electron affinity due to _____.",
+    "opts": [
+     "stable arrangement of neutrons",
+     "stable configuration of electrons",
+     "reduced size",
+     "increased density"
+    ],
+    "a": 1
+   },
+   {
+    "q": "______ is an important metal to form amalgam.",
+    "opts": [
+     "Ag",
+     "Hg",
+     "Mg",
+     "Al"
+    ],
+    "a": 1
+   }
+  ],
+  "raw": 10
+ },
+ "9": {
+  "questions": [
+   {
+    "q": "A solution is a __________ mixture.",
+    "opts": [
+     "homogeneous",
+     "heterogeneous",
+     "homogeneous and heterogeneous",
+     "non homogeneous"
+    ],
+    "a": 0
+   },
+   {
+    "q": "The number of components in a binary solution is __________",
+    "opts": [
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which of the following is the universal solvent?",
+    "opts": [
+     "Acetone",
+     "Benzene",
+     "Water",
+     "Alcohol"
+    ],
+    "a": 2
+   },
+   {
+    "q": "A solution in which no more solute can be dissolved in a definite amount of solvent at a given temperature is called _______",
+    "opts": [
+     "Saturated solution",
+     "Un saturated solution",
+     "Super saturated solution",
+     "Dilute solution"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Identify the non aqueous solution.",
+    "opts": [
+     "sodium chloride in water",
+     "glucose in water",
+     "copper sulphate in water",
+     "sulphur in carbon-di-sulphide"
+    ],
+    "a": 3
+   },
+   {
+    "q": "When pressure is increased at constant temperature the solubility of gases in liquid ___________.",
+    "opts": [
+     "No change",
+     "increases",
+     "decreases",
+     "no reaction"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Solubility of NaCl in 100 ml water is 36 g. If 25 g of salt is dissolved in 100 ml of water how much more salt is required for saturation _____________.",
+    "opts": [
+     "12g",
+     "11g",
+     "16g",
+     "20g"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A 25% alcohol solution means",
+    "opts": [
+     "25 ml alcohol in 100 ml of water",
+     "25 ml alcohol in 25 ml of water",
+     "25 ml alcohol in 75 ml of water",
+     "75 ml alcohol in 25 ml of water"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Deliquescence is due to __________",
+    "opts": [
+     "Strong affinity to water",
+     "Less affinity to water",
+     "Strong hatred to water",
+     "Inertness to water"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which of the following is hygroscopic in nature?",
+    "opts": [
+     "ferric chloride",
+     "copper sulphate penta hydrate",
+     "silica gel",
+     "none of the above"
+    ],
+    "a": 2
+   }
+  ],
+  "raw": 10
+ },
+ "10": {
+  "questions": [
+   {
+    "q": "H2(g) + Cl29(g) \u2192 2HCl(g) is a",
+    "opts": [
+     "Decomposition Reaction",
+     "Combination Reaction",
+     "Single Displacement Reaction",
+     "Double Displacement Reaction"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Photolysis is a decomposition reaction caused by ___________",
+    "opts": [
+     "heat",
+     "electricity",
+     "light",
+     "mechanical energy"
+    ],
+    "a": 2
+   },
+   {
+    "q": "A reaction between carbon and oxygen is represented by C(s) + O2(g) \u2192 CO2(g) + Heat. In which of the type(s), the above reaction can be classified? (i) Combination Reaction (ii) Combustion Reaction (iii) Decomposition Reaction (iv) Irreversible Reaction",
+    "opts": [
+     "i and ii",
+     "i and iv",
+     "i, ii and iii",
+     "i, ii and iv"
+    ],
+    "a": 3
+   },
+   {
+    "q": "The chemical equation Na2SO4(aq) + BaCl2(aq) \u2192 BaSO4(s)\u2193 + 2NaCl(aq) represents which of the following types of reaction?",
+    "opts": [
+     "Neutralisation",
+     "Combustion",
+     "Precipitation",
+     "Single displacement"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Which of the following statements are correct about a chemical equilibrium? (i) It is dynamic in nature (ii) The rate of the forward and backward reactions are equal at equilibrium (iii) Irreversible reactions do not attain chemical equilibrium (iv) The concentration of reactants and products may be different",
+    "opts": [
+     "i, ii and iii",
+     "i, ii and iv",
+     "ii, iii and iv",
+     "i, iii and iv"
+    ],
+    "a": 0
+   },
+   {
+    "q": "A single displacement reaction is represented by X(s) + 2HCl(aq) \u2192 XCl2(aq) + H2(g). Which of the following(s) could be X. (i) Zn (ii) Ag (iii) Cu (iv) Mg. Choose the best pair.",
+    "opts": [
+     "i and ii",
+     "ii and iii",
+     "iii and iv",
+     "i and iv"
+    ],
+    "a": 3
+   },
+   {
+    "q": "Which of the following is not an \u201celement + element \u2192 compound\u201d type reaction?",
+    "opts": [
+     "C(s) + O2(g) \u2192 CO2(g)",
+     "2K(s) + Br2(l) \u2192 2KBr(s)",
+     "2CO(g) + O2(g) \u2192 2CO2(g)",
+     "4Fe(s) + 3O2(g) \u2192 2Fe2O3(s)"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Which of the following represents a precipitation reaction?",
+    "opts": [
+     "A(s) + B(s) \u2192 C(s) + D(s)",
+     "A(s) + B(aq) \u2192 C(aq) + D(l)",
+     "A(aq) + B(aq) \u2192 C(s) + D(aq)",
+     "A(aq) + B(s) \u2192 C(aq) + D(l)"
+    ],
+    "a": 2
+   },
+   {
+    "q": "The pH of a solution is 3. Its [OH\u2013] concentration is",
+    "opts": [
+     "1 \u00d7 10\u20133 M",
+     "3 M",
+     "1 \u00d7 10\u201311 M",
+     "11 M"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Powdered CaCO3 reacts more rapidly than flaky CaCO3 because of ___________.",
+    "opts": [
+     "large surface area",
+     "high pressure",
+     "high concentration",
+     "high temperature"
+    ],
+    "a": 0
+   }
+  ],
+  "raw": 10
+ },
+ "11": {
+  "questions": [
+   {
+    "q": "The molecular formula of an open chain organic compound is C3H6. The class of the compound is",
+    "opts": [
+     "alkane",
+     "alkene",
+     "alkyne",
+     "alcohol"
+    ],
+    "a": 1
+   },
+   {
+    "q": "The IUPAC name of an organic compound is 3-Methyl butan-1-ol. What type compound it is?",
+    "opts": [
+     "Aldehyde",
+     "Carboxylic acid",
+     "Ketone",
+     "Alcohol"
+    ],
+    "a": 3
+   },
+   {
+    "q": "The secondary suffix used in IUPAC nomenclature of an aldehyde is ____",
+    "opts": [
+     "- ol",
+     "\u2013 oic acid",
+     "- al",
+     "- one"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Which of the following pairs can be the successive members of a homologous series?",
+    "opts": [
+     "C3H8 and C4H10",
+     "C2H2 and C2H4",
+     "CH4 and C3H6",
+     "C2H5OH and C4H8OH"
+    ],
+    "a": 0
+   },
+   {
+    "q": "C2H5OH + 3O2 \u2192 2CO2 + 3H2O is a",
+    "opts": [
+     "Reduction of ethanol",
+     "Combustion of ethanol",
+     "Oxidation of ethanoic acid",
+     "Oxidation of ethanol"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Rectified spirit is an aqueous solution which contains about _______ of ethanol",
+    "opts": [
+     "95.5 %",
+     "75.5 %",
+     "55.5 %",
+     "45.5 %"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which of the following are used as anaesthetics?",
+    "opts": [
+     "Carboxylic acids",
+     "Ethers",
+     "Esters",
+     "Aldehydes"
+    ],
+    "a": 1
+   },
+   {
+    "q": "TFM in soaps represents ___________ content in soap",
+    "opts": [
+     "mineral",
+     "vitamin",
+     "fatty acid",
+     "carbohydrate"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Which of the following statements is wrong about detergents?",
+    "opts": [
+     "It is a sodium salt of long chain fatty acids",
+     "It is sodium salts of sulphonic acids",
+     "The ionic part in a detergent is \u2013SO3\u2013Na+",
+     "It is effective even in hard water."
+    ],
+    "a": 0
+   }
+  ],
+  "raw": 9
+ },
+ "12": {
+  "questions": [
+   {
+    "q": "Casparian strips are present in the _____________ of the root.",
+    "opts": [
+     "cortex",
+     "pith",
+     "pericycle",
+     "endodermis"
+    ],
+    "a": 3
+   },
+   {
+    "q": "The endarch condition is the characteristic feature of",
+    "opts": [
+     "root",
+     "stem",
+     "leaves",
+     "flower"
+    ],
+    "a": 1
+   },
+   {
+    "q": "The xylem and phloem arranged side by side on same radius is called _________",
+    "opts": [
+     "radial",
+     "amphivasal",
+     "conjoint",
+     "None of these"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Which is formed during anaerobic respiration",
+    "opts": [
+     "Carbohydrate",
+     "Ethyl alcohol",
+     "Acetyl CoA",
+     "Pyruvate"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Kreb\u2019s cycle takes place in",
+    "opts": [
+     "chloroplast",
+     "mitochondrial matrix",
+     "stomata",
+     "inner mitochondrial membrane"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Oxygen is produced at what point during photosynthesis ?",
+    "opts": [
+     "when ATP is converted to ADP",
+     "when CO2 is fixed",
+     "when H2O is splitted",
+     "All of these"
+    ],
+    "a": 2
+   }
+  ],
+  "raw": 6
+ },
+ "13": {
+  "questions": [
+   {
+    "q": "In leech locomotion is performed by",
+    "opts": [
+     "Anterior sucker",
+     "Posterior sucker",
+     "Setae",
+     "None of the above"
+    ],
+    "a": 3
+   },
+   {
+    "q": "The segments of leech are known as",
+    "opts": [
+     "Metameres (somites)",
+     "Proglottids",
+     "Strobila",
+     "All the above"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Pharyngeal ganglion in leech is a part of",
+    "opts": [
+     "Excretory system",
+     "Nervous system",
+     "Reproductive system",
+     "Respiratory system"
+    ],
+    "a": 1
+   },
+   {
+    "q": "The brain of leech lies above the",
+    "opts": [
+     "Mouth",
+     "Buccal Cavity",
+     "Pharynx",
+     "Crop"
+    ],
+    "a": 2
+   },
+   {
+    "q": "The body of leech has",
+    "opts": [
+     "23 segments",
+     "33 segments",
+     "38 segments",
+     "30 segments"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Mammals are ______________ animals.",
+    "opts": [
+     "Cold blooded",
+     "Warm blooded",
+     "Poikilothermic",
+     "All the above"
+    ],
+    "a": 1
+   },
+   {
+    "q": "The animals which give birth to young ones are",
+    "opts": [
+     "Oviparous",
+     "Viviparous",
+     "Ovoviviparous",
+     "All the above"
+    ],
+    "a": 1
+   }
+  ],
+  "raw": 7
+ },
+ "14": {
+  "questions": [
+   {
+    "q": "Active transport involves",
+    "opts": [
+     "movement of molecules from lower to higher concentration",
+     "expenditure of energy",
+     "it is an uphill task",
+     "all of the above"
+    ],
+    "a": 3
+   },
+   {
+    "q": "Water which is absorbed by roots is transported to aerial parts of the plant through",
+    "opts": [
+     "cortex",
+     "epidermis",
+     "phloem",
+     "xylem"
+    ],
+    "a": 3
+   },
+   {
+    "q": "During transpiration there is loss of",
+    "opts": [
+     "carbon dioxide",
+     "oxygen",
+     "water",
+     "none of the above"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Root hairs are",
+    "opts": [
+     "cortical cell",
+     "projection of epidermal cell",
+     "unicellular",
+     "both b and c"
+    ],
+    "a": 3
+   },
+   {
+    "q": "Which of the following process requires energy?",
+    "opts": [
+     "active transport",
+     "diffusion",
+     "osmosis",
+     "all of them"
+    ],
+    "a": 0
+   },
+   {
+    "q": "The wall of human heart is made of",
+    "opts": [
+     "Endocardium",
+     "Epicardium",
+     "Myocardium",
+     "All of the above"
+    ],
+    "a": 3
+   },
+   {
+    "q": "Which is the sequence of correct blood flow",
+    "opts": [
+     "ventricle - atrium - vein - arteries",
+     "atrium - ventricle - veins - arteries",
+     "atrium - ventricle - arteries - vein",
+     "ventricles - vein - atrium - arteries"
+    ],
+    "a": 2
+   },
+   {
+    "q": "A patient with blood group O was injured in an accident and has blood loss. Which blood group the doctor should effectively use for transfusion in this condition?",
+    "opts": [
+     "O group",
+     "AB group",
+     "A or B group",
+     "all blood group"
+    ],
+    "a": 0
+   },
+   {
+    "q": "\u2018Heart of heart\u2019 is called",
+    "opts": [
+     "SA node",
+     "AV node",
+     "Purkinje fibres",
+     "Bundle of His"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which one of the following regarding blood composition is correct",
+    "opts": [
+     "Plasma - Blood + Lymphocyte",
+     "Serum - Blood + Fibrinogen",
+     "Lymph - Plasma + RBC + WBC",
+     "Blood - Plasma + RBC+ WBC +Platelets"
+    ],
+    "a": 3
+   }
+  ],
+  "raw": 10
+ },
+ "15": {
+  "questions": [
+   {
+    "q": "Bipolar neurons are found in",
+    "opts": [
+     "retina of eye",
+     "cerebral cortex",
+     "embryo",
+     "respiratory epithelium"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Site for processing of vision, hearing, memory, speech, intelligence and thought is",
+    "opts": [
+     "kidney",
+     "ear",
+     "brain",
+     "lungs"
+    ],
+    "a": 2
+   },
+   {
+    "q": "In reflex action, the reflex arc is formed by",
+    "opts": [
+     "brain, spinal cord, muscle",
+     "receptor, muscle, spinal cord",
+     "muscle, receptor, brain",
+     "receptor, spinal cord, muscle"
+    ],
+    "a": 3
+   },
+   {
+    "q": "Dendrites transmit impulse ________ cell body and axon transmit impulse ________ cell body.",
+    "opts": [
+     "away from, away from",
+     "towards, away from",
+     "towards,towards",
+     "away from, towards"
+    ],
+    "a": 1
+   },
+   {
+    "q": "The outer most of the three cranial meninges is",
+    "opts": [
+     "arachnoid membrane",
+     "piamater",
+     "duramater",
+     "myelin sheath"
+    ],
+    "a": 2
+   },
+   {
+    "q": "There are ________ pairs of cranial nerves and ________ pairs of spinal nerves.",
+    "opts": [
+     "12, 31",
+     "31, 12",
+     "12, 13",
+     "12, 21"
+    ],
+    "a": 0
+   },
+   {
+    "q": "The neurons which carries impulse from the central nervous system to the muscle fibre.",
+    "opts": [
+     "afferent neurons",
+     "association neuron",
+     "efferent neuron",
+     "unipolar neuron"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Which nervous band connects the two cerebral hemispheres of brain?",
+    "opts": [
+     "thalamus",
+     "hypothalamus",
+     "corpus callosum",
+     "pons"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Node of Ranvier is found in",
+    "opts": [
+     "muscles",
+     "axons",
+     "dendrites",
+     "cyton"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Vomiting centre is located in",
+    "opts": [
+     "medulla oblongata",
+     "stomach",
+     "cerebrum",
+     "hypothalamus"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Nerve cells do not possess",
+    "opts": [
+     "neurilemma",
+     "sarcolemma",
+     "axon",
+     "dendrites"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A person who met with an accident lost control of body temperature, water balance, and hunger. Which of the following part of brain is supposed to be damaged?",
+    "opts": [
+     "Medulla oblongata",
+     "cerebrum",
+     "pons",
+     "hypothalamus"
+    ],
+    "a": 3
+   }
+  ],
+  "raw": 12
+ },
+ "16": {
+  "questions": [
+   {
+    "q": "Gibberellins cause:",
+    "opts": [
+     "Shortening of genetically tall plants",
+     "Elongation of dwarf plants",
+     "Promotion of rooting",
+     "Yellowing of young leaves"
+    ],
+    "a": 1
+   },
+   {
+    "q": "The hormone which has positive effect on apical dominance is:",
+    "opts": [
+     "Cytokinin",
+     "Auxin",
+     "Gibberellin",
+     "Ethylene"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which one of the following hormones is naturally not found in plants:",
+    "opts": [
+     "2, 4-D",
+     "GA3",
+     "Gibberellin",
+     "IAA"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Avena coleoptile test was conducted by",
+    "opts": [
+     "Darwin",
+     "N. Smit",
+     "Paal",
+     "F.W. Went"
+    ],
+    "a": 3
+   },
+   {
+    "q": "To increase the sugar production in sugarcanes they are sprayed with _______",
+    "opts": [
+     "Auxin",
+     "Cytokinin",
+     "Gibberellins",
+     "Ethylene"
+    ],
+    "a": 3
+   },
+   {
+    "q": "LH is secreted by",
+    "opts": [
+     "Adrenal gland",
+     "Thyroid gland",
+     "Anterior pituitary",
+     "Hypothalamus."
+    ],
+    "a": 2
+   },
+   {
+    "q": "Identify the exocrine gland",
+    "opts": [
+     "Pituitary gland",
+     "Adrenal gland",
+     "Salivary gland",
+     "Thyroid gland"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Which organ acts as both exocrine gland as well as endocrine gland",
+    "opts": [
+     "Pancreas",
+     "Kidney",
+     "Liver",
+     "Lungs"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which one is referred as \u201cMaster Gland\u201d?",
+    "opts": [
+     "Pineal gland",
+     "Pituitary gland",
+     "Thyroid gland",
+     "Adrenal gland"
+    ],
+    "a": 1
+   }
+  ],
+  "raw": 9
+ },
+ "17": {
+  "questions": [
+   {
+    "q": "The plant which propagates with the help of its leaves is ___________ .",
+    "opts": [
+     "Onion",
+     "Neem",
+     "Ginger",
+     "Bryophyllum"
+    ],
+    "a": 3
+   },
+   {
+    "q": "Asexual reproduction takes place through budding in ___________ .",
+    "opts": [
+     "Amoeba",
+     "Yeast",
+     "Plasmodium",
+     "Bacteria"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Syngamy results in the formation of _________ .",
+    "opts": [
+     "Zoospores",
+     "Conidia",
+     "Zygote",
+     "Chlamydospores"
+    ],
+    "a": 2
+   },
+   {
+    "q": "The essential parts of a flower are ___________ .",
+    "opts": [
+     "Calyx and Corolla",
+     "Calyx and Androecium",
+     "Corolla and Gynoecium",
+     "Androecium and Gynoecium"
+    ],
+    "a": 3
+   },
+   {
+    "q": "Anemophilous flowers have __________ .",
+    "opts": [
+     "Sessile stigma",
+     "Small smooth stigma",
+     "Colored flower",
+     "Large feathery stigma"
+    ],
+    "a": 3
+   },
+   {
+    "q": "Male gametes in angiosperms are formed by the division of ___________ .",
+    "opts": [
+     "Generative cell",
+     "Vegetative cell",
+     "Microspore mother cell",
+     "Microspore"
+    ],
+    "a": 0
+   },
+   {
+    "q": "What is true of gametes?",
+    "opts": [
+     "They are diploid",
+     "They give rise to gonads",
+     "They produce hormones",
+     "They are formed from gonads"
+    ],
+    "a": 3
+   },
+   {
+    "q": "A single highly coiled tube where sperms are stored, get concentrated and mature is known as",
+    "opts": [
+     "Epididymis",
+     "Vasa efferentia",
+     "Vas deferens",
+     "Seminiferous tubules"
+    ],
+    "a": 0
+   },
+   {
+    "q": "The large elongated cells that provide nutrition to developing sperms are",
+    "opts": [
+     "Primary germ cells",
+     "Sertoli cells",
+     "Leydig cells",
+     "Spermatogonia"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Which one of the following is an IUCD?",
+    "opts": [
+     "Copper \u2013 T",
+     "Oral pills",
+     "Diaphragm",
+     "Tubectomy"
+    ],
+    "a": 0
+   }
+  ],
+  "raw": 11
+ },
+ "18": {
+  "questions": [
+   {
+    "q": "According to Mendel alleles have the following character",
+    "opts": [
+     "Pair of genes",
+     "Responsible for character",
+     "Production of gametes",
+     "Recessive factors"
+    ],
+    "a": 1
+   },
+   {
+    "q": "9 : 3 : 3 : 1 ratio is due to",
+    "opts": [
+     "Segregation",
+     "Crossing over",
+     "Independent assortment",
+     "Recessiveness"
+    ],
+    "a": 2
+   },
+   {
+    "q": "The region of the chromosome where the spindle fibres get attached during cell division",
+    "opts": [
+     "Chromomere",
+     "Centrosome",
+     "Centromere",
+     "Chromonema"
+    ],
+    "a": 2
+   },
+   {
+    "q": "The centromere is found at the centre of the ________________ chromosome.",
+    "opts": [
+     "Telocentric",
+     "Metacentric",
+     "Sub-metacentric",
+     "Acrocentric"
+    ],
+    "a": 1
+   },
+   {
+    "q": "The _____________ units form the backbone of the DNA.",
+    "opts": [
+     "5 carbon sugar",
+     "Phosphate",
+     "Nitrogenous bases",
+     "Sugar phosphate"
+    ],
+    "a": 3
+   },
+   {
+    "q": "Okasaki fragments are joined together by ___________________.",
+    "opts": [
+     "Helicase",
+     "DNA polymerase",
+     "RNA primer",
+     "DNA ligase"
+    ],
+    "a": 3
+   },
+   {
+    "q": "The number of chromosomes found in human beings are __________________.",
+    "opts": [
+     "22 pairs of autosomes and 1 pair of allosomes.",
+     "22 autosomes and 1 allosome",
+     "46 autosomes",
+     "46 pairs autosomes and 1 pair of allosomes."
+    ],
+    "a": 0
+   },
+   {
+    "q": "The loss of one or more chromosome in a ploidy is called ___________.",
+    "opts": [
+     "Tetraploidy",
+     "Aneuploidy",
+     "Euploidy",
+     "polyploidy"
+    ],
+    "a": 1
+   }
+  ],
+  "raw": 8
+ },
+ "19": {
+  "questions": [
+   {
+    "q": "Biogenetic law states that ______________",
+    "opts": [
+     "Ontogeny and phylogeny go together",
+     "Ontogeny recapitulates phylogeny",
+     "Phylogeny recapitulates ontogeny",
+     "There is no relationship between phylogeny and ontogeny"
+    ],
+    "a": 1
+   },
+   {
+    "q": "The \u2018use and disuse theory\u2019 was proposed by ______________.",
+    "opts": [
+     "Charles Darwin",
+     "Ernst Haeckel",
+     "Jean Baptiste Lamarck",
+     "Gregor Mendel"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Paleontologists deal with",
+    "opts": [
+     "Embryological evidences",
+     "Fossil evidences",
+     "Vestigial organ evidences",
+     "All the above"
+    ],
+    "a": 1
+   },
+   {
+    "q": "The best way of direct dating fossils of recent origin is by",
+    "opts": [
+     "Radio-carbon method",
+     "Uranium lead method",
+     "Potassium-argon method",
+     "Both (a) and (c)"
+    ],
+    "a": 0
+   },
+   {
+    "q": "The term Ethnobotany was coined by",
+    "opts": [
+     "Khorana",
+     "J.W. Harsbberger",
+     "Ronald Ross",
+     "Hugo de Vries"
+    ],
+    "a": 1
+   }
+  ],
+  "raw": 5
+ },
+ "20": {
+  "questions": [],
+  "raw": 0
+ },
+ "21": {
+  "questions": [
+   {
+    "q": "Tobacco consumption is known to stimulate secretion of adrenaline. The component causing this could be",
+    "opts": [
+     "Nicotine",
+     "Tannic acid",
+     "Curcumin",
+     "Leptin"
+    ],
+    "a": 0
+   },
+   {
+    "q": "World 'No Tobacco Day' is observed on",
+    "opts": [
+     "May 31",
+     "June 6",
+     "April 22",
+     "October 2"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Cancer cells are more easily damaged by radiations than normal cells because they are",
+    "opts": [
+     "Different in structure",
+     "Non-dividing",
+     "Mutated Cells",
+     "Undergoing rapid division"
+    ],
+    "a": 3
+   },
+   {
+    "q": "Which type of cancer affects lymph nodes and spleen?",
+    "opts": [
+     "Carcinoma",
+     "Sarcoma",
+     "Leukemia",
+     "Lymphoma"
+    ],
+    "a": 3
+   },
+   {
+    "q": "Excessive consumption of alcohol leads to",
+    "opts": [
+     "Loss of memory",
+     "Cirrhosis of liver",
+     "State of hallucination",
+     "Supression of brain function"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Coronary heart disease is due to",
+    "opts": [
+     "Streptococci bacteria",
+     "Inflammation of pericardium",
+     "Weakening of heart valves",
+     "Insufficient blood supply to heart muscles"
+    ],
+    "a": 3
+   },
+   {
+    "q": "Cancer of the epithelial cells is called",
+    "opts": [
+     "Leukemia",
+     "Sarcoma",
+     "Carcinoma",
+     "Lipoma"
+    ],
+    "a": 2
+   },
+   {
+    "q": "Metastasis is associated with",
+    "opts": [
+     "Malignant tumour",
+     "Benign tumour",
+     "Both (a) and (b)",
+     "Crown gall tumour"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Polyphagia is a condition seen in",
+    "opts": [
+     "Obesity",
+     "Diabetes mellitus",
+     "Diabetes insipidus",
+     "AIDS"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Where does alcohol effect immediately after drinking?",
+    "opts": [
+     "Eyes",
+     "Auditory region",
+     "Liver",
+     "Central nervous system"
+    ],
+    "a": 3
+   }
+  ],
+  "raw": 10
+ },
+ "22": {
+  "questions": [
+   {
+    "q": "Which of the following is / are a fossil fuel? i. Tar ii. Coal iii. Petroleum",
+    "opts": [
+     "i only",
+     "i and ii",
+     "ii and iii",
+     "i, ii and iii"
+    ],
+    "a": 2
+   },
+   {
+    "q": "What are the steps will you adopt for better waste management?",
+    "opts": [
+     "reduce the amount of waste formed",
+     "reuse the waste",
+     "recycle the waste",
+     "all of the above"
+    ],
+    "a": 3
+   },
+   {
+    "q": "The gas released from vehicles exhaust are i. carbon monoxide ii. Sulphur dioxide iii. Oxides of nitrogen",
+    "opts": [
+     "i and ii",
+     "i and iii",
+     "ii and iii",
+     "i, ii and iii"
+    ],
+    "a": 3
+   },
+   {
+    "q": "Soil erosion can be prevented by",
+    "opts": [
+     "deforestation",
+     "afforestion",
+     "over growing",
+     "removal of vegetation"
+    ],
+    "a": 1
+   },
+   {
+    "q": "A renewable source of energy is",
+    "opts": [
+     "petroleum",
+     "coal",
+     "nuclear fuel",
+     "trees"
+    ],
+    "a": 3
+   },
+   {
+    "q": "Soil erosion is more where there is",
+    "opts": [
+     "no rain fall",
+     "low rainfall",
+     "rain fall is high",
+     "none of these"
+    ],
+    "a": 2
+   },
+   {
+    "q": "An inexhaustible resources is",
+    "opts": [
+     "wind power",
+     "soil fertility",
+     "wild life",
+     "all of the above"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Common energy source in village is",
+    "opts": [
+     "electricity",
+     "coal",
+     "biogas",
+     "wood and animal dung"
+    ],
+    "a": 3
+   },
+   {
+    "q": "Green house effect refers to",
+    "opts": [
+     "cooling of earth",
+     "trapping of UV rays",
+     "cultivation of plants",
+     "warming of earth"
+    ],
+    "a": 3
+   },
+   {
+    "q": "A cheap, conventional, commercial and inexhaustible source of energy is",
+    "opts": [
+     "hydropower",
+     "solar energy",
+     "wind energy.",
+     "thermal energy"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Global warming will cause",
+    "opts": [
+     "raise in level of oceans",
+     "melting of glaciers",
+     "sinking of islands",
+     "all of these"
+    ],
+    "a": 3
+   },
+   {
+    "q": "Which of the following statement is wrong with respect to wind energy",
+    "opts": [
+     "wind energy is a renewable energy",
+     "the blades of wind mill are operated with the help of electric motor",
+     "production of wind energy is pollution free",
+     "usage of wind energy can reduce the consumption of fossil fuels"
+    ],
+    "a": 1
+   }
+  ],
+  "raw": 12
+ },
+ "23": {
+  "questions": [
+   {
+    "q": "Which software is used to create animation ?",
+    "opts": [
+     "Paint",
+     "PDF",
+     "MS Word",
+     "Scratch"
+    ],
+    "a": 3
+   },
+   {
+    "q": "All files are stored in the ______________",
+    "opts": [
+     "Folder",
+     "box",
+     "Pai",
+     "scanner"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which is used to build scripts?",
+    "opts": [
+     "Script area",
+     "Block palette",
+     "stage",
+     "sprite"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Which is used to edit programs?",
+    "opts": [
+     "Inkscape",
+     "script editor",
+     "stage",
+     "sprite"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Where you will create category of blocks?",
+    "opts": [
+     "Block palette",
+     "Block menu",
+     "Script area",
+     "sprite"
+    ],
+    "a": 1
+   }
+  ],
+  "raw": 5
+ }
+}

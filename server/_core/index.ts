@@ -1,0 +1,15 @@
+import "dotenv/config"; // load .env into process.env before env.ts reads it.
+// No-op when .env is absent (platform injects real env) and never overrides
+// already-set vars — so it's safe in prod. MUST stay the first import.
+import { serve } from "@hono/node-server";
+import { app } from "./app";
+import { mountClient } from "./serve";
+import { env } from "./env";
+
+// Client: prod serves built SPA here; dev is served by Vite (which proxies API).
+mountClient(app);
+
+const port = env.isProd ? env.port : env.apiPort;
+serve({ fetch: app.fetch, port });
+// eslint-disable-next-line no-console
+console.log(`[server] listening on :${port} (${env.isProd ? "prod" : "dev-api"})`);

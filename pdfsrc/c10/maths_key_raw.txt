@@ -1,0 +1,3156 @@
+www.kalvkural.com
+
+10th MATHS: ONE MARK - Bookpack
+Prepared by: M.PALANIYAPPAN, SGHSS, NERKUPPAI. Mobile: 9942904874
+
+Unit-1: RELATIONS & FUNCTIONS
+1. If
+
+= 6 and
+(1) 1
+
+= {1, 3} then
+(2) 2
+
+is
+
+2.
+(1) 8
+
+(2) 20
+
+3. If
+
+(3) 3
+
+(4) 6
+
+then
+(3) 12
+
+is
+(4) 16
+
+and
+statement is true.
+(1)
+(3)
+
+then state which of the following
+
+(2)
+(4)
+
+4. If there are 1024 relations from a set
+in
+is
+(1) 3
+(2) 2
+
+to a set
+(3) 4
+
+then the number of elements
+(4) 8
+
+5. The range of the relation
+(1)
+(2)
+
+is a prime number less than 13} is
+(3)
+(4)
+
+6. If the ordered pairs
+(1) (2, –2)
+
+are equal then
+is
+(3) (2,3)
+(4) (3, –2)
+
+and
+(2) (5,1)
+
+7. Let
+and
+defined from to is
+8. If
+
+represents an identity function, then the value of and are respectively
+(2) (8, 8)
+(3) (6, 8)
+(4) (6, 6)
+
+(1) (8, 6)
+9.
+
+then the total number of non-empty relations that can be
+(1)
+(2)
+(3)
+
+Let
+
+and
+
+(1) Many-one function
+(3) One-to-one function
+10. If
+
+and
+
+(1)
+
+, then
+
+given
+
+by
+
+is
+(3)
+
+is a bijective function and if
+(2) 49
+(3) 1
+and
+
+function
+
+is a
+(2) Identity function
+(4) Into function
+
+(2)
+
+11. If
+(1) 7
+12. Let
+
+A
+
+(4)
+= 7 , then
+(4) 14
+
+is equal to
+
+be two functions given by
+
+(1) {0,2,3,4,5}
+
+(2) {–4,1,0,2,7}
+
+then the range of
+is
+(3) {1,2,3,4,5}
+
+(4) {0,1,2}
+
+M. PALANIYAPPAN, MSc, MPhil, BEd,, B.T.Asst,, SGHSS, NERKUPPAI, SIVAGANGAI Dist. Mob.: 9942904874.
+
+www.kalvikural.com
+
+Page 1
+
+www.kalvkural.com
+13. Let
+(1
+(3
+
+√
+
+then
+(2)
+(4) None of these
+
+14. If
+nd
+
+are
+
+15.
+(1) linear
+
+(1) (–1, 2)
+
+is a function given by
+(2) (2, –1)
+(3) (–1, –2)
+
+represents a function which is
+(2) cubic
+(3) reciprocal
+
+then the values of
+(4) (1, 2)
+
+(4) quadratic
+
+Unit-2: NUMBERS & SEQUENCES
+Euclid’s division lemm st tes th t for positive integers
+and such that
+, where must satisfy
+
+and
+
+, there exist unique integers
+
+Using Euclid’s division lemm if the cube of ny positive integer is divided by 9 then the
+possible remainders are
+(1) 0, 1, 8
+(2) 1, 4, 8
+(3) 0, 1, 3
+(4) 1, 3, 5
+3. If the HCF of 65 and 117 is expressible in the form of
+(1) 4
+(2) 2
+(3) 1
+
+, then the value of
+(4) 3
+
+4. The sum of the exponents of the prime factors in the prime factorization of
+(1) 1
+(2) 2
+(3) 3
+(4) 4
+
+is
+
+1729 is
+
+5. The least number that is divisible by all the numbers from 1 to 10 (both inclusive) is
+(1) 2025
+(2) 5220
+(3) 5025
+(4) 2520
+6.
+
+___________ (mod 100)
+
+7. Given
+(1)3
+
+and
+(2)5
+
+(1) 1
+
+(2) 2
+then
+(3)8
+
+(3) 3
+
+(4) 4
+
+is
+(4)11
+
+8. The first term of an arithmetic progression is unity and the common difference is 4. Which of
+the following will be a term of this A.P. (1) 4551
+(2) 10091
+(3) 7881
+(4) 13531
+9. If 6 times of 6th term of an A.P. is equal to 7 times the 7 th term, then the 13th term of the A.P. is
+(1) 0
+(2) 6
+(3) 7
+(4) 13
+10. An A.P. consists of 31 terms. If its 16th term is
+(1)
+
+(2)
+
+, then the sum of all the terms of this A.P. is
+
+(3)
+
+(4)
+
+11. In an A.P., the first term is 1 and the common difference is 4. How many terms of the A.P.
+must be taken for their sum to be equal to 120?
+(1) 6
+(2) 7
+(3) 8
+(4) 9
+
+M. PALANIYAPPAN, MSc, MPhil, BEd,, B.T.Asst,, SGHSS, NERKUPPAI, SIVAGANGAI Dist. Mob.: 9942904874.
+
+www.kalvikural.com
+
+Page 2
+
+12. If
+(1)
+(3)
+
+and B =
+is
+more than
+is larger than by 1
+
+www.kalvkural.com
++
+
+,
+
+13. The next term of the sequence
+(1)
+
+…
+(2)
+(4)
+
+which of the following is true?
+and are equal
+is larger than by 1
+
+… is
+
+(2)
+
+(3)
+
+(4)
+
+14. If the sequence
+… are in A.P. then the sequence
+… is
+(1) a Geometric Progression
+(2) an Arithmetic Progression
+(3) neither an A.P. nor a G.P.
+(4) a constant sequence
+15. The value of (
+(1) 14400
+
+)
+(2) 14200
+
+… +15) is
+(3) 14280
+
+(4) 14520
+
+Unit-3: ALGEBRA
+1. A system of three linear equations in three variables is inconsistent if their planes
+(1) intersect only at a point
+(2) intersect in a line
+(3) coincides with each other
+(4) do not intersect
+2. The solution of the system
+(1
+(3
+3. If
+
+is
+(2)
+(4)
+
+is the HCF of
+(2) 5
+
+(1) 3
+4.
+
+and
+(3) 6
+
+then the value of
+(4) 8
+
+is
+
+is
+(1)
+
+5.
+
+(2)
+
+(3)
+
+(4)
+
+is not equal to
+(2) *
+
+(1)
+6.
+
++
+
+(3) *
+
+gives
+
+7. The square root of
+(1)
+
+|
+
+|
+
+(4) *
+
++ +2
+
+(1)
+
+(2)
+
+(3)
+
+(4)
+
++
+
+2
+
+is equal to
+(2)
+
+|
+
+|
+
+(3)
+
+|
+
+|
+
+(4)
+
+|
+
+|
+
+M. PALANIYAPPAN, MSc, MPhil, BEd,, B.T.Asst,, SGHSS, NERKUPPAI, SIVAGANGAI Dist. Mob.: 9942904874.
+
+www.kalvikural.com
+
+Page 3
+
+www.kalvkural.com
+
+8. Which of the following should be added to make
+(1)
+(2)
+(3)
+9. The solution of
+(1)
+
+a perfect square
+(4)
+
+is equal to
+(2) 2
+
+10. The values of
+(1) 100,120
+
+and
+
+(3) –
+
+if
+(2) 10,12
+
+(4) None of these
+is a perfect square are
+(4) 12,10
+
+(3)
+
+11. If the roots of the equation
+, then
+(1) A.P
+(2) G.P
+
+are the squares of the roots of the equation
+are in _____________
+(3) Both A.P and G.P
+(4) none of these
+
+12. Graph of a linear polynomial is a
+(1) straight line
+(2) circle
+
+(3) parabola
+
+(4) hyperbola
+
+13. The number of points of intersection of the quadratic polynomial
+axis is
+(1) 0
+(2) 1
+(3) 0 or 1
+=[
+
+14. For the given matrix
+(1) 2
+
+3
+
+15. If is a 2
+(1) 3
+
+(2) 3
+
+3
+
+3 matrix and is a 3
+(2) 4
+
+with the
+(4) 2
+
+] the order of the matrix
+
+is
+
+(3) 3
+
+3
+
+4
+
+(4) 4
+
+4 matrix, how many columns does
+(3) 2
+(4) 5
+
+have
+
+16. If number of columns and rows are not equal in a matrix then it is said to be a
+(1) diagonal matrix
+(2) rectangular matrix
+(3) square matrix
+(4) identity matrix
+17. Transpose of a column matrix is
+(1) unit matrix
+(2) diagonal matrix
+18. Find the matrix
+(1) (
+
+if
+
+(
+
+)
+
+(2) (
+
+)
+
+(
+)
+
+(3) column matrix
+
+(4) row matrix
+
+)
+(3) (
+
+)
+
+(4) (
+
+)
+
+19. Which of the following can be calculated from the given matrices A = (
+B= (
+
+)
+
+(i)
+
+(1) (i) and (ii) only
+(3) (ii) and (iv) only
+
+(ii)
+
+(iii)
+
+) and
+
+(iv)
+
+(2) (ii) and (iii) only
+(4) all of these
+
+M. PALANIYAPPAN, MSc, MPhil, BEd,, B.T.Asst,, SGHSS, NERKUPPAI, SIVAGANGAI Dist. Mob.: 9942904874.
+
+www.kalvikural.com
+
+Page 4
+
+www.kalvkural.com
+20. If
+
+(
+
+(
+
+),
+
+) and
+(
+
+)
+
+(ii)
+
+(iii)
+
+(
+
+)
+
+(iv)
+
+(3) 1
+
+and
+
+(1)
+2. In
+
+= 60°,
+
+(1) 40°
+
+(
+
+)
+
+Unit-4: GEOMETRY
+,
+
+, then they will be similar, when
+
+(2)
+,
+
+)
+
+(2) (ii) and (iii) only
+(4) all of these
+
+10° (4) 90°
+
+1. If in triangles
+
+). Which of the following statements
+(
+
+are correct? (i)
+
+(1) (i) and (ii) only
+(3) (iii) and (iv) only
+
+3. If
+
+(
+
+(3)
+
+= 50° . If
+(2) 70°
+
+(4
+
+(3) 30°
+
+then the value of
+is
+(4) 110°
+
+is an isosceles triangle with C = 90° and
+(1) 2.5
+(2) 5
+(3) 10
+
+= 5 cm, then
+is
+(4) 5 √
+
+4. In a given figure
+,
+= 2 cm and
+= 3 cm. Then the ratio
+of the area of
+to the area of
+is
+(1) 25 : 4
+(2) 25 : 7
+(3) 25 : 11
+(4) 25 : 13
+5. The perimeters of two similar triangles
+If
+= 10
+, then the length of
+is
+(1) 6
+6. If in
+, DE
+(1) 1.4 cm
+7. In a
+,
+of the side
+
+(2)
+
+√
+
+BC
+(2) 1.8 cm
+is the bisector of
+is
+(1) 6 cm
+
+8. In the adjacent figure
+(1)
+=
+(3)
+=
+
+. If
+
+= 90° and
+(2)
+(4)
+
+and
+
+are 36 cm and 24 cm respectively.
+
+(3) 66
+
+(4) 15
+
+and
+(3) 1.2 cm
+
+then the length of
+(4) 1.05 cm
+
+= 8 cm,
+(2) 4 cm
+
+= 6 cm and
+= 3 cm. The length
+(3) 3 cm
+(4) 8 cm
+
+is
+
+th en
+=
+=
+
+9. Two poles of heights 6 m and 11 m stand vertically on a plane ground. If the distance between
+their feet is 12 m, what is the distance between their tops?
+(1) 13 m
+(2) 14 m
+(3) 15 m
+(4) 12.8 m
+
+M. PALANIYAPPAN, MSc, MPhil, BEd,, B.T.Asst,, SGHSS, NERKUPPAI, SIVAGANGAI Dist. Mob.: 9942904874.
+
+www.kalvikural.com
+
+Page 5
+
+10. In the given figure,
+6 cm and
+(1) 80°
+(2) 85°
+
+www.kalvkural.com
+cm,
+. Find
+(3) 75°
+
+= 90°,
+
+(4) 90°
+
+11. A tangent is perpendicular to the radius at the
+(1) centre
+(2) point of contact
+
+(3) infinity
+
+(4) chord
+
+12. How many tangents can be drawn to the circle from an exterior point?
+(1) one
+(2) two
+(3) infinite
+(4) zero
+13. The two tangents from an external points
+to a circle with centre at
+are
+If
+= 70° then the value of
+is
+(1) 100°
+(2) 110°
+(3) 120°
+(4) 130°
+
+and
+
+.
+
+14. In figure
+and
+are tangents to a circle with centre at .
+is another tangent touching the circle at . If
+= 11 cm and
+= 7 cm, then the length of
+is
+(1) 6 cm
+(2) 5 cm
+(3) 8 cm
+(4) 4 cm
+
+15. In figure if R is tangent to the circle at and
+of the circle, then POQ is
+(1) 120°
+(3) 110°
+
+is the centre
+(2) 100°
+(4) 90°
+
+Unit-5: COORDINATE GEOMETRY
+The re of tri ngle formed by the points
+(1) 0 sq.units
+(2) 25 sq.units
+
+nd
+is
+(3) 5 sq.units
+
+(4) none of these
+
+2. A man walks near a wall, such that the distance between him and the wall is 10 units. Consider
+the wall to be the axis. The path travelled by the man is
+(1)
+(2)
+(3)
+(4)
+3. The straight line given by the equation
+1 is
+(1) parallel to axis
+(2) parallel to axis
+(3) passing through the origin
+(4) passing through the point (0,11)
+4. If
+(1) 3
+
+and (6,6) are collinear, then the value of
+(2) 6
+(3) 9
+
+5. The point of intersection of
+(1) (5, 3)
+(2) (2, 4)
+
+and
+is
+(3) (3, 5)
+
+6. The slope of the line joining
+
+is
+
+(1) 1
+
+(2) 4
+
+is
+
+. The value of
+(3
+
+(4) 12
+(4) (4, 4)
+’ is
+(4) 2
+
+M. PALANIYAPPAN, MSc, MPhil, BEd,, B.T.Asst,, SGHSS, NERKUPPAI, SIVAGANGAI Dist. Mob.: 9942904874.
+
+www.kalvikural.com
+
+Page 6
+
+www.kalvkural.com
+7. The slope of the line which is perpendicular to line joining the points (0, 0) and
+(1) –1
+8. If slope of the line
+(1) √
+9. If
+
+(2) 1
+is
+
+√
+
+(2)
+
+(3)
+
+(3)
+
+is
+
+(4)
+
+then the slope of the perpendicular bisector of
+√
+
+–
+
+is
+
+(4) 0
+
+√
+
+is a point on the axis whose ordinate is 8 and
+is 5 then the equation of the line
+is
+(1)
+(2)
+
+is a point on the
+
+axis whose abscissae
+
+(3)
+
+(4)
+
+10. The equation of a line passing through the origin and perpendicular to the line
+is
+(1)
+(2)
+(3)
+(4)
+11. Consider four straight lines
+(i)
+(ii)
+Which of the following statement is true ?
+(1) and
+are perpendicular
+(2)
+(3)
+and are perpendicular
+(4)
+
+(iii)
+and
+and
+
+(iv)
+are parallel
+are parallel
+
+12. A straight line has equation
+1. Which of the following is true
+(1) The slope is 0.5 and the intercept is 2.6
+(2) The slope is 5 and the intercept is 1.6
+(3) The slope is 0.5 and the intercept is 1.6
+(4) The slope is 5 and the intercept is 2.6
+13. When proving that a quadrilateral is a trapezium, it is necessary to show
+(1) Two sides are parallel.
+(2) Two parallel and two non-parallel sides.
+(3) Opposite sides are parallel.
+(4) All sides are of equal length.
+14. When proving that a quadrilateral is a parallelogram by using slopes you must find
+(1) The slopes of two sides
+(2) The slopes of two pair of opposite sides
+(3) The lengths of all sides
+(4) Both the lengths and slopes of two sides
+15.
+
+) is the point of intersection of two lines.
+(1
+(2)
+(3)
+(4
+
+Unit-6: TRIGONOMETRY
+1. The value of
+(1)
+2.
+(1)
+
+is equal to
+(2) 1
+is equal to
+(2)
+
+(3)
+(3)
+
+(4) 0
+(4)
+
+M. PALANIYAPPAN, MSc, MPhil, BEd,, B.T.Asst,, SGHSS, NERKUPPAI, SIVAGANGAI Dist. Mob.: 9942904874.
+
+www.kalvikural.com
+
+Page 7
+
+www.kalvkural.com
+
+3. If
+(1) 9
+
+(2) 7
+
+4. If
+
+5. If
+
+and
+(1) 25
+
+6. If
+
+(3) 5
+
+and
+(2)
+
+(1)
+
+, then the value of
+(3) 0
+, then
+
+(3) 5
+
+, then
+
+7. If
+
+(2)
+
+(4)
+
+(4) 1
+
+(3)
+
+(4)
+
+then
+
+=1
+
+(2)
+
+8.
+
+=1
+
+(3)
+
+is equal to
+(3) 2
+
+(1) 0
+
+(2) 1
+
+(1)
+
+and
+(2)
+
+9.
+
+is equal to
+
+is equal to
+
+and
+(1)
+
+is equal to
+
+is equal to
+
+(2)
+
+(1)
+
+, then the value of
+(4) 3
+
+then
+(3)
+
+=1
+
+(4)
+
+=0
+
+(4)
+is equal to
+(4)
+
+10. If the ratio of the height of a tower and the length of its shadow is √ : 1 , then the angle of
+elevation of the sun has measure
+(1) 45°
+(2) 30°
+(3) 90°
+(4) 60°
+11. The electric pole subtends an angle of 30° at a point on the same level as its foot. At a second
+point b’ metres bove the first the depression of the foot of the pole is 60°. The height of
+the pole (in metres) is equal to
+1) √
+
+(2)
+
+(3)
+
+(4)
+
+√
+
+12. A tower is 60 m high. Its shadow is x metres shorter when the sun’s ltitude is
+it has been 30°, then is equal to
+(1) 41.92
+(2) 43.92
+(3) 43
+(4) 45.6
+
+° th n when
+
+13. The angle of depression of the top and bottom of 20
+tall building from the top of a
+multistoried building are 30° and 60° respectively. The height of the multistoried building
+and the distance between two buildings (in metres) is
+(1) 20, 10 √
+(2) 30, 5√
+(3) 20, 10
+(4) 30, 10 √
+14. Two persons are standing ’ metres apart from each other and the height of the first person
+is double that of the other. If from the middle point of the line joining their feet an observer
+finds the angular elevations of their tops to be complementary, then the height of the shorter
+person (in metres) is
+(1) √
+
+(2)
+
+√
+
+(3)
+
+√
+
+(4)
+
+M. PALANIYAPPAN, MSc, MPhil, BEd,, B.T.Asst,, SGHSS, NERKUPPAI, SIVAGANGAI Dist. Mob.: 9942904874.
+
+www.kalvikural.com
+
+Page 8
+
+www.kalvkural.com
+
+15. The angle of elevation of a cloud from a point
+metres above a lake is . The angle of
+depression of its reflection in the lake is 45°. The height of location of the cloud from the
+lake is
+
+(1)
+
+(2)
+
+(3)
+
+°
+
+(4) none of these
+
+Unit-7: MENSURATION
+1. The curved surface area of a right circular cone of height
+(1)
+(2)
+(3)
+
+and base diameter
+(4)
+
+is
+
+2. If two solid hemispheres of same base radius units are joined together along their bases, then
+curved surface area of this new solid is
+(1)
+sq. units (2)
+sq. units
+(3)
+sq. units
+(4)
+sq. units
+3. The height of a right circular cone whose radius is 5
+(1) 12
+(2) 10
+(3) 13
+
+and slant height is 13
+(4) 5
+
+will be
+
+4. If the radius of the base of a right circular cylinder is halved keeping the same height, then the
+ratio of the volume of the cylinder thus obtained to the volume of original cylinder is
+(1) 1:2
+(2) 1:4
+(3) 1:6
+(4) 1:8
+5. The total surface area of a cylinder whose radius is
+(1)
+
+sq. units
+
+(2)
+
+sq. units
+
+of its height is
+(3)
+
+sq. units
+
+6. In a hollow cylinder, the sum of the external and internal radii is 14
+If its height is 20
+, the volume of the material in it is
+(1) 5
+(2)
+(3) 5
+
+(4)
+
+sq. units
+
+and the width is 4
+
+.
+
+(4) 3
+
+7. If the radius of the base of a cone is tripled and the height is doubled then the volume is
+(1) made 6 times
+(2) made 18 times
+(3) made 12 times (4) unchanged
+8. The total surface area of a hemi-sphere is how much times the square of its radius.
+(1)
+(2)
+(3)3
+(4)
+9. A solid sphere of radius
+The height of the cone is
+(1)
+(2)
+
+is melted and cast into a shape of a solid cone of same radius.
+(3)
+
+10. A frustum of a right circular cone is of height 16
+Then, the volume of the frustum is
+(1) 3328
+(2) 3228
+(3) 3
+
+(4)
+with radii of its ends as 8
+
+and 20
+
+.
+
+(4) 3340
+
+11. A shuttle cock used for playing badminton has the shape of the combination of
+(1) a cylinder and a sphere
+(2) a hemisphere and a cone
+(3) a sphere and a cone
+(4) frustum of a cone and a hemisphere
+
+M. PALANIYAPPAN, MSc, MPhil, BEd,, B.T.Asst,, SGHSS, NERKUPPAI, SIVAGANGAI Dist. Mob.: 9942904874.
+
+www.kalvikural.com
+
+Page 9
+
+12. A spherical ball of radius
+units. Then
+is
+13. The volume (in
+of base radius 1
+
+www.kalvkural.com
+
+units is melted to make 8 new identical balls each of radius
+(1) 2 : 1
+(2) 1 : 2
+(3) 4 : 1
+(4) 1 : 4
+
+) of the greatest sphere that can be cut off from a cylindrical log of wood
+and height 5
+is
+
+(1)
+
+(2)
+
+(3) 5
+
+(4)
+
+14. The height and radius of the cone of which the frustum is a part are
+units and
+respectively. Height of the frustum is
+units and radius of the smaller base is
+If
+= 1 : 2 then
+is
+(1) 1 : 3
+(2) 1 : 2
+(3) 2 : 1
+(4) 3 : 1
+
+units
+units.
+
+15. The ratio of the volumes of a cylinder, a cone and a sphere, if each has the same diameter and
+same height is
+(1) 1:2:3
+(2) 2:1:3
+(3) 1:3:2
+(4) 3:1:2
+
+Unit-8: STATISTICS & PROBABILITY
+1. Which of the following is not a measure of dispersion?
+(1) Range
+(2) Standard deviation
+(3) Arithmetic mean
+2. The range of the data 8, 8, 8, 8, 8. . . 8 is
+(1) 0
+(2) 1
+
+(3) 8
+
+(4) Variance
+
+(4) 3
+
+3. The sum of all deviations of the data from its mean is
+(1) Always positive
+(2) always negative
+(3) zero
+
+(4) non-zero integer
+
+4. The mean of 100 observations is 40 and their standard deviation is 3. The sum of squares of all
+deviations is
+(1) 40000
+(2) 160900
+(3) 160000
+(4) 30000
+5. Variance of first 20 natural numbers is
+
+(1) 32.25
+
+(2) 44.25
+
+(3) 33.25
+
+(4) 30
+
+6. The standard deviation of a data is 3. If each value is multiplied by 5 then the new variance is
+(1) 3
+(2) 15
+(3) 5
+(4) 225
+7. If the standard deviation of
+is
+(1)
+
+is
+(2)
+
+then the standard deviation of
+(3)
+
+(4)
+
+8. If the mean and coefficient of variation of a data are 4 and 87.5% then the standard deviation is
+(1) 3.5
+(2) 3
+(3) 4.5
+(4) 2.5
+9. Which of the following is incorrect?
+(1) P (A) > 1
+(2) 0 P(A)
+
+1
+
+(3) P( ) = 0
+
+(4) P(A)+P( ̅ ) = 1
+
+10. The probability of a red marble selected at random from a jar containing
+green marbles is
+
+(1)
+
+(2)
+
+red,
+
+(3)
+
+M. PALANIYAPPAN, MSc, MPhil, BEd,, B.T.Asst,, SGHSS, NERKUPPAI, SIVAGANGAI Dist. Mob.: 9942904874.
+
+www.kalvikural.com
+
+blue and
+(4)
+
+Page 10
+
+www.kalvkural.com
+
+11. A page is selected at random from a book. The probability that the digit at units place of the
+page number chosen is less than 7 is
+
+(1)
+
+12. The probability of getting a job for a person is
+then the value of
+
+is
+
+(1) 2
+
+(2)
+
+(3)
+
+(4)
+
+. If the probability of not getting the job is
+(2) 1
+
+(3) 3
+
+(4) 1.5
+
+13. Kamalam went to play a lucky draw contest. 135 tickets of the lucky draw were sold. If the
+probability of Kamalam winning is
+(1) 5
+
+, then the number of tickets bought by Kamalam is
+
+(2) 10
+
+(3) 15
+
+(4) 20
+
+14. If a letter is chosen at random from the English alphabets
+that the letter chosen precedes
+
+(1)
+
+, then the probability
+
+(2)
+
+(3)
+
+(4)
+
+15. A purse contains 10 notes of Rs.2000, 15 notes of Rs.500, and 25 notes of Rs.200. One note
+is drawn at random. What is the probability that the note is either a Rs.500 note or Rs.200
+note?
+
+(1)
+
+(2)
+
+(3)
+
+(4)
+
+M. PALANIYAPPAN, MSc, MPhil, BEd,, B.T.Asst,, SGHSS, NERKUPPAI, SIVAGANGAI Dist. Mob.: 9942904874.
+
+www.kalvikural.com
+
+Page 11
+
+www.kalvkural.com
+
+Answers – Bookback
+Unit – 1: Relations and Functions
+
+Unit –2: Numbers and Sequences
+
+Unit – 3: Algebra
+
+Unit – 4: Geometry
+
+Unit – 5: Coordinate Geometry
+
+Unit –6: Trigonometry
+
+Unit – 7: Mensuration
+
+Unit – 8: Statistics and Probability
+
+M. PALANIYAPPAN, MSc, MPhil, BEd,, B.T.Asst,, SGHSS, NERKUPPAI, SIVAGANGAI Dist. Mob.: 9942904874.
+
+www.kalvikural.com
+
+Page 12
+
+www.kalvkural.com
+SSLC – MATHS – CREATIVE QUESTIONS
+UNIT-I : RELATIONS AND FUNCTIONS
+1) If :  ⟶  is defined by  =  + 2 , then the pre images of 27 are
+(1) 5, −5
+
+
+
+
+
+(2) √5, −√5
+
+(3) 5, 0
+
+2) If   +  =  +  , then the value of  is
+
+
+
+
+(1)  + 2
+
+(2)  − 2
+
+(4) 0, 5
+
+
+
+(3)  + 
+
+
+
+
+(4)  − 
+
+3) If  = , , ,  = 2, 3 and  = , , , , then, [ ∩  # ] is
+(1) 4
+(2) 8
+(3) 6
+(4) 12
+
+
+
+4) If the ordered pairs (a, -1) and (5, b) belong to , %/% = 2 + 3 is, then the values of a and b are
+(1) −13, 2
+(2) 2, 13
+(3) 2, −13
+(4) −2, 13
+5) The function : ℕ ⟶ ℕ is defined by  = 2 , Then the type of function  is
+(1) Not one-to-one but onto
+(2) One-to-one but not onto
+(3) One-to-one and onto
+(4) not one-to-one and not onto
+
+6) If  =  + 1 , then  )% + 2* is
+(1) y+3
+
+(2) y+5
+
+(3) y+7
+
+(4) y+9
+
+7) If  = + +  where m and n are integers, −2 = 7 and 3 = 2, then m and n are equal to
+(1) −1, 5
+(2) −1, −5
+(3) 1, −9
+(4) 1, 9
+
+8) The function . which maps temperature in degree Celsius (C) into temperature in degree Fahrenheit
+0
+
+(F) is defined by . = / where / = 1  + 32. The Fahrenheit degree is 95o then the value of C
+
+will be
+(1) 37
+
+(2) 36
+
+(3) 35
+
+(4) 29
+
+9) If  =  − 2 , 2 = 2 − 1 and if 32 = 23 , then the value of  is
+
+(1) −3
+(2) 3
+(3) 4
+(4) 13
+
+10) If  =
+(1)
+
+
+
+98
+
+
+
+
+
+and 2 =
+(2)
+
+
+
+9:
+
+
+
+8
+
+, then the value of 323% is
+(3)
+
+
+
+9;
+
+11) If  = 2 − 3 , then the value of 31 −  is
+(1) 9 − 5
+(2) 5 − 9
+(3) 5 + 9
+
+
+12) If  + 1 −  = 2 then,    =
+(1) 1
+(2) −1
+
+(3) 5
+
+
+
+(4)
+
+
+
+98
+
+(4) 5 − 9
+(4) −9
+
+13) If  is a constant function of value <. Then the value of 1 + 2 + ⋯ + 100 is
+
+
+(1) <
+
+(2) 10
+
+?
+
+(3) 100
+
+? 
+
+
+
+(4) <<
+
+14) If  =
+and 2 =
+then, the value of 32AB _________ function.
+@
+@
+(1) a constant
+(2) an identity
+(3) a quadratic
+(4) a cubic
+15) If  is an identity function, then the value of 1 + 2 + 3 is
+(1) 1
+(2) 0
+(3) −1
+(4) −3
+
+*** A.Subbaraj., B.T.Asst., Govt. High School, IRUNCHIRAI, VNR DT., 9965771582 ***
+
+www.kalvikural.com
+
+www.kalvkural.com
+SSLC - MATHS
+UNIT-II : NUMBERS AND SEQUENCES
+1) What is the H.C.F of the least prime number and the least composite number?
+(1) 1
+(2) 2
+(3) 3
+(4) 4
+2) If ‘a’ and ‘b’ are two positive integers where a>b and ‘b’ is a factor of ‘a’, then HCF of (a, b) is
+C
+(1) b
+(2) a
+(3) ab
+(4) D
+3) If m and n are co-prime numbers, then + and  are
+(1) co-prime
+(2) not co-prime
+(3) even
+
+(4) odd
+
+4) If 3 is the least prime factor of number a and 7 is the least prime factor of b, then the least prime
+factor of a+ b is
+(1) a+b
+(2) 2
+(3) 5
+(4) 10
+5) The remainder when the difference between 60002 and 601 is divided by 6 is
+(1) 2
+(2) 1
+(3) 0
+(4) 3
+6) If 44 ≡ 8 +3 12, 113 ≡ 5 +3 12 , then 44 x 113 ≡ _____ +3 12 is
+(1) 4
+(2) 3
+(3) 2
+(4) 1
+C @
+
+K
+7) If  = −1 and J = J?
+, then the value L is
+
+(1)
+
+@
+<
+
+(2)
+
+@
+L
+
+(3)
+
+@
+
+ML<
+
+(4)
+
+@
+
+ <
+
+8) The first term of an A.P. whose 8th and 12th terms are 39 and 59 respectively
+(1) 5
+(2) 6
+(3) 4
+(4) 3
+9) In the Arithmetric Series, NJ = O + 2O + 3O + … + 100 , k is a positive integer and also k is a factor
+of 100, then NJ is
+1<
+1<<<
+<<<
+<
+(1) 5000 +
+(2)
++ 50
+(3)
++ 10
+(4) 1000 +
+Q
+
+Q
+
+Q
+
+Q
+
+10) How many terms are there in the G.P., 5, 20, 80, 320, . . . , 20480 ?
+(1) 5
+(2) 6
+(3) 7
+(4) 9
+11) If pth, qth and rth terms of an A.P. are a, b and c respectively, then the value of
+R − S + S − T + T − R is
+(1) 0
+(2)  +  + 
+(3) T + R + S
+(4) TRS
+12) Sum of infinity terms of a G.P is 12 and the first term is 8. What is the fourth term of the G.P is
+M
+L
+M
+
+(1)
+(2)
+(3)
+(4)
+U
+
+U
+
+<
+
+4
+
+13) A square is drawn by joining the mid points of the sides of a given square iin the same way and this
+process continues indefinitely. If the side of the first square is 4 cm, then the sum of the areas of all
+the squares is
+(2) 16 cm2
+(3) 32 cm2
+(4) 64 cm2
+(1) 8 cm2
+14) A boy saves Rs.1 on the first day, Rs.2 on the second day, Rs.4 on the third day and so on. How
+much did the boy will save up to 20 days?
+(1) 20 + 1
+(2) 20 − 1
+(3) 2 < − 1
+(4) 2  − 1
+15) The sum of first ‘n’ terms of the series a, 3a, 5a, . . . is
+(1) na
+(2) (2n-1)a
+(3)  
+
+(4)  
+
+16) If p, q, r, x, y, z are in A.P, then 5p+3, 5q+3, 5r+3, 5x+3, 5y+3, 5z+3 form
+(1) a G.P.
+(2) an A.P.
+(3) a constant sequence.(4) neither an A.P nor a G.P.
+17) In an A.P. if the pth term is ‘q’ and qth term is ‘p’, then its nth is
+(1) T + R − 
+(2) T + R + 
+(3) T − R + 
+
+18) Sum of first ‘n’ terms of the series √2 + √8 + √18 + … is
+JJ?
+JJ?
+(1)
+(2) √
+(3)
+√
+
+(4) T − R − 
+(4) 1
+
+*** A.Subbaraj., B.T.Asst., Govt. High School, IRUNCHIRAI, VNR DT., 9965771582 ***
+
+www.kalvikural.com
+
+www.kalvkural.com
+UNIT-III : ALGEBRA
+1) Which of the following are linear equation in three variables?
+(i) 2 = V
+(ii) 2BA + %3B% + V.V = 2
+(iii)  + 2% + V = 3
+(iv)  − % − V = 7
+(1) (i) and (iii) only (2) (i) and (iv)
+(3) (iv) only
+
+(4) All of the above
+
+2) Graphically an infinite number of solutions represents?
+(1) three planes with no point in common
+(2) three planes intersecting at a single point
+(3) three planes intersecting in a line or coinciding with one another
+(4) None of the above
+3) Which of the following is correct?
+(i)
+Every polynomial has finite number of multiples
+(ii)
+LCM of two polynomials of degree 2 may be a constant
+(iii) HCF of two polynomials may be a constant
+(iv)
+Degree of HCF of two polynomials is always less than degree of LCM.
+(1) (i) and (ii)
+(2) (iii) and (iv)
+(3) (iii) only
+(4) (iv) only
+4) The HCF of two polynomials T and R is 2 + 2 and LCM is 24 + 2  − 2. If
+T = 8 4 + 32 + 32 then R is equal to
+(1) 4 4 − 16
+(2) 6 4 − 24
+(3) 12 4 + 24
+(4) 12 4 − 24
+5) Consider the following statements.
+(i) The HCF of  + % and  M − % M is +% . (ii) The HCF of  + % and  M + % M is +% .
+(iv) The HCF of  − % and  M − % M is −% .
+(iii) The HCF of  − % and  M + % M is −% .
+Which of the statements given above are correct?
+(1) (i) and (ii)
+(2) (ii) and (iii)
+(3) (i) and (iv)
+(4) (ii) and (iv)
+  ?1?X
+
+6) For what set of values 
+is undefined?
+ ?M?1
+(1) −3, −5
+(2) −5
+(3) −2, −3, −5
+  ?U?
+
+  ?1
+
+7)   ?M?1 X   ?X?M =
+(1)  + 2
+
+8) If
+(1)
+
+Z
+
+=  then
+
+[
+C ?
+C @
+
+Z ?[ 
+Z @[ 
+
+41   ?X<
+
+
+
+(2) ?
+
+is
+(2)
+
+(3) LM ? <
+
+?C
+@C
+
+(3)
+
+@C
+?C
+
+(4) −2, −3
+
+
+(4) ?
+
+(4)
+
+C @
+C ?
+
+9) The squareroot of 4+ − 24+ + 36 = 0 is
+(1) |4+ − 3|
+(2) |2+ − 3|
+(3) |2+++ − 3 | (4) |+ − 3|
+
+10) The real roots of the quadratic equation  −  − 1 = 0 are
+(1) 1, 1
+
+(2) −1, 1
+
+(3)
+
+?√1 @√1
+
+,
+
+(4) no real roots
+
+11) The product of the sum and product of roots of equation  −   −  +   + 4 −  4  = 0
+is
+(1) )
+
+C ?CD?D 
+C@D
+
+C?D
+
+(2) C@D
+
+C@D
+
+(3) ) C?D
+
+C@D
+
+(4) C ?CD?D
+
+12) A quadratic polynomial whose one zero 5 and sum of the zeroes is 0 is given by
+(1)  − 25
+(2)  − 5
+(3)  − 5
+(4)  − 5 + 5
+13) Axis of symmetry in the term of vertical line separates parabola in
+(1) 3 equal parts
+(2) 5 equal parts
+(3) 2 equal parts
+(4) 4 equal parts
+14) The parabola % = −3 4 is
+(1) open upward
+(3) open rightward
+
+(2) open downward
+(4) open leftward
+
+*** A.Subbaraj., B.T.Asst., Govt. High School, IRUNCHIRAI, VNR DT., 9965771582 ***
+
+www.kalvikural.com
+
+www.kalvkural.com
+15) Choose the correct answer.
+(i) Every scalar matrix is an identity matrix
+(ii) Every identity matrix is a scalar matrix
+(iii) Every diagonal matrix is an identity matrix
+(iv) Every null matrix is a scalar matrix
+(1) (i) and (iii)
+(2) (iii) only
+(3) (iv) only
+
+(4) (ii) and (iv)
+
+2 −1 4
+5 0 3
+16) If 2 = ]
+^ and  + 2 = ]
+^ then B =
+3 2 5
+1 6 2
+8 −1 −2
+8 −1 2
+8 1 2
+(1) ]
+^ (2) ]
+^ (3) ]
+^
+−1 10 −1
+−1 10 −1
+1 10 1
+
+8
+1
+(4) ]
+−1 10
+
+1
+2 _−2` = 6 then  is
+
+(2) 3
+
+17) If 4 3
+(1) 4
+%
+3
+(1) % = 4
+
+18) If  = 
+
+(3) 2
+
+2
+^
+−1
+
+(4) 1
+
+0
+1 0
+ ,a = 
+ and  = 16a for
+0 1
+4
+(2) % = 5
+(3) % = −4
+
+19) If P and Q are matrices, then which of the following is true?
+(3) b + c ≠ c + b
+(1) bc ≠ cb
+(2) be e ≠ b
+
+(4) % = 16
+(4) All are true
+
+1 2
+1 2 3
+20) If  = _3 4`
+and  = 
+
+then which of the following products can be made from
+4 5 6 f4
+5 6 4f
+these matrices?
+(ii) 
+(iii) 
+(iv) 
+(i) 
+(1) (i) only
+(2) (ii) and (iii) only (3) (iii) and (iv) only (4) All the above three
+UNIT - 4 : GEOMETRY
+
+1) If triangle PQR is similar to LMN such that 4PQ=LM and QR=6 cm, then MN is equal to
+(1) 12 cm
+(2) 24 cm
+(3) 10 cm
+(4) 36 cm
+2) In the given figure, DE || AC , which of the following is true?
+
+C9
+
+(1)  = D?C
+
+(2)  =
+
+C?D
+C9
+
+(3)  =
+
+C9
+
+D@C
+
+
+
+(4) =
+9
+
+C
+D
+
+3) S and T are points on sides PQ and PR respectively of ∆bc. If PS=3 cm, SQ=6 cm, PT=5 cm and
+TR=10 cm, then QR =
+(1) 4ST
+(2) 5ST
+(3) 3ST
+(4) 3QR
+4) In figure, DE || BC. h =  − 3,  = 2, h =  − 2 and = 2 + 3 , Find the value of .
+
+(1) 3
+
+(2) 6
+
+(3) 9
+
+(4) 12
+
+5) The ratio of the areas of two similar triangles is equal to
+(1) The ratio of their corresponding sides
+(2) The cube of the ratio of their corresponding sides
+(3) The ratio of their corresponding altitudes
+(4) The square of the ratio of their corresponding sides
+6) If ABC is a triangle and AD bisects ∠ ,  = 4 cm, h = 6 cm, h = 8 cm, then the value of
+AC is
+X
+4
+4
+
+(2) 4 cm
+(3) X cm
+(4) cm
+(1) 4 cm
+*** A.Subbaraj., B.T.Asst., Govt. High School, IRUNCHIRAI, VNR DT., 9965771582 ***
+
+www.kalvikural.com
+
+www.kalvkural.com
+7) In a triangle, the internal bisector of an angle bisects the opposite side. Find the nature of the
+triangle.
+(1) righe angle
+(2) equilateral
+3) scalene
+(4) isosceles
+8) The height of an equilateral triangle whose side  units is
+(1)
+
+C
+
+(2) √2
+
+(3)
+
+√4
+
+
+
+(4)
+
+√4
+
+L
+
+9) The perimeter of a right triangle is 40 cm. Its hypotenuse is 15 cm, then the area of the triangle is
+(1) 100 cm 2
+(2) 200 cm 2
+(3) 160 cm 2
+(4) 225 cm 2
+10) A line which intersects a circle at two distinct points is called
+(1) point of contact (2) secant
+(3) diameter
+
+(4) tangent
+
+11) If the angle between two radii of a circle is 130j , then the angle between the tangents at the end of
+the radii is
+(2) 90j
+(3) 40j
+(4) 70j
+(1) 50j
+12) In figure, ∠k = 60j and k = 6 cm , then the radius of the circle is
+
+4
+
+(1) √3 cm
+
+(2) 2 cm
+
+(1) 23 cm
+
+(2) 24 cm
+
+(3) 3√3 cm
+
+(4) 2√3 cm
+
+(3) 27 cm
+
+(4) 30 cm
+
+13) In the given figure, if k = 6 cm and k = 15 cm , the value of k + h is equal to
+
+14) Two concentric circles of radii a and b where a>b are given. The length of the chord of the larger
+circle which touches the smaller circle is
+(1) √ − 
+(2) 2√ − 
+(3) √ + 
+(4) 2√ + 
+15) Three circles are drawn with the vertices of a triangle as centres such that each circle touches the
+other two if the sides of the triangle are 2 cm, 3 cm and 4 cm, find the diameter of the smallest circle.
+(1) 1 cm
+(2) 3 cm
+(3) 5 cm
+(4) 4 cm
+UNIT - 5 : CO-ORDINATE GEOMETRY
+1) Find the ratio in which the line segment joining the points−3, 10 and 6, −8 is internally divided
+by −1, 6 is
+(1) 7 : 2
+(2) 3 : 4
+(3) 2 : 7
+(4) 5 : 3
+2) If the points 0, 0, , 0 and 0,  are collinear, then
+(1)  = 
+(2)  +  = 0
+(3)  = 0
+
+ 9?
+
+3) If the midpoint of the line segment joining the points   ,
+then find the values of , %.
+(1) 6, −1
+(2) −6 , 1
+(3) −2, 1
+
+(4)  ≠ 
+
+ and  + 1, % − 3 is 5, −2,
+(4) 3, 5
+
+4) The area of triangle formed by the points ,  + , ,  +  and ,  +  is
+(1)  +  + 
+(2) 
+(3)  +  + 
+(4) 0
+
+5) The four vertices of a quadrilateral are 1, 2, −5, 6, 7, −4 andO , −2taken in order. If the area
+of quadrilateral is zero then find the value of O
+(1) −4
+(2) −2
+(3) 6
+(4) 3
+
+6) Find the equation of the straight line passes through the point 5, 3 which is parallel to the y-axis is
+(1) % = 5
+(2) % = 3
+(3)  = 5
+(4)  = 3
+*** A.Subbaraj., B.T.Asst., Govt. High School, IRUNCHIRAI, VNR DT., 9965771582 ***
+
+www.kalvikural.com
+
+www.kalvkural.com
+
+7) Find the slope of the straight line 2% =  + 8.
+
+(1)
+(2) 1
+(3) 8
+8) Find the value of T , given that the line
+(1) −4
+(2) −6
+
+9
+
+(4) 2
+
+=  − T passes through the point −4, 4 is
+(3) 0
+(4) 8
+
+9) Find the slope and the y-intercept of the straight line 3% − √3 + 1 = 0 is
+ @
+ @
+(1)
+, 4
+(2) − , 4
+(3) √3 , 1
+(4) −√3 , 3
+√4
+
+√4
+
+10) Find the value of ‘’ if the lines 7% =  + 4 and 2% = 3 −  are parallel.
+U
+U
+(1)  =
+(2)  = −
+(3)  =
+(4)  = −
+U
+
+U
+
+11) A line passing through the point 2, 2 and the axes enclose an area l. The intercepts on the axes
+made by the line are given by the roots of
+(1)  − 2+∝= 0 (2)  + 2 + 2 ∝= 0 (3)  −  + 2 ∝= 0 (4) None of these
+
+12) Find theequation of the line passing through the point 0, 4 and is parallel to the line
+3 + 5% + 15 = 0 is
+(1) 3 + 5% + 15 = 0 (2) 3 + 5% − 20 = 0 (3) 2 + 7% − 20 = 0
+(4) 4 + 3% − 15 = 0
+13) In a right angled triangle , right angled at B, if the side BC is parallel to x-axis, then the slope of
+AB is
+
+(1) √3
+(2)
+(3) 1
+(4) not defined
+√4
+
+14) The y – intercept of the straight line 3 − 4% + 8 = 0 is
+@M
+4
+(1) 4
+(2) M
+(3) 2
+
+(4)
+
+
+
+15) The lines% = 5 − 3 , % = 2 + 9 intersect at A. The coordinates of A are
+(1) 2, 7
+(2) 2, 3
+(3) 4, 17
+(4) −4, 23
+UNIT – 6 : TRIGONOMETRY
+
+1) From the figure, the value of 3Bno + 3.o is
+
+(1)
+
+C?D
+
+p
+
+p
+
+D?p
+
+(2) C?D
+
+D
+
+(3) C
+
+2) Bn + .1 − BA is equal to
+(1) Bn
+(2) BA
+
+(4) C?p
+(3) 3Bn
+
+(4) 3B
+
+3) If  = S BAo 3Bq , % = SBAo BAq and V = S3Bo, then  + % + V is equal to
+(1) S
+
+(2) S
+
+(3)
+
+r
+
+4) If 3Bo + 3B o = 1 , then BA o + BAL o is equal to
+(1) 1
+(2) 0
+(3) −1
+5) If .o + 3.o = 3 , then . o + 3. o is equal to
+(1) 4
+(2) 7
+(3) 6
+
+(4) 2S
+
+(4) None of these
+
+(4) 9
+
+6) If +3Bo + BAo =  and +BAo − 3Bo =  , then  +  is equal to
+(1) + − 
+(2) + + 
+(3) + 
+(4)  − +
+sCJt
+
+sCJt
+
+7) uvpt@ + uvpt? equal to
+(1) 2.o
+(2) 2Bno
+
+(3) 23Bno
+
+(4) 2.o Bno
+
+*** A.Subbaraj., B.T.Asst., Govt. High School, IRUNCHIRAI, VNR DT., 9965771582 ***
+
+www.kalvikural.com
+
+8) The value of 
+(1)
+
+4
+
+pjs  t
+
+
+4
+
+−
+
+4
+
+pju t
+
+(2) 3
+
+www.kalvkural.com
+
+ is equal to
+
+(3) 0
+
+9) If sinl + y = 1 , then cosl − y can be reduced to
+(1) BAl
+(2) 3By
+(3) BA2y
+
+10) If  = Bno and % = .o, then   −  % is equal to
+(1) 
+(2)  − 
+(3)  + 
+
+(4) −3
+(4) 3B2y
+(4)  
+
+11) The angle of elevation of the top of tree from a point at a distance of 250 m from its base is 60j .
+The height of the tree is
+1<
+(3)
+m
+(4) 200√3 m
+(1) 250 m
+(2) 250√3 m
+√4
+
+12) The angle of depression of a boat from a 50√3 m high bridge is 30j . The horizontal distance of the
+boat from the bridge is
+(1) 150 m
+(2) 150√3 m
+(3) 60 m
+(4) 60√3 m
+13) A ladder of length 14 m just reaches the top of a wall. If the ladder makes an angle of 60j with the
+horizontal, then the height of the wall is
+(2) 28√3 m
+(3) 7√3 m
+(4) 35√3 m
+(1) 14√3 m
+
+14) The top of two poles of height 18.5 m and 7 m are connected by a wire. If the wire makes an angle of
+measure 30j with horizontal, then the length of the wire is
+(1) 23 m
+(2) 18 m
+(3) 28 m
+(4) 25.5 m
+15) The banks of a river are parallel. A swimmer starts from a point on one of the banks and swims in a
+straight line inclined to the bank at 45j and reaches the opposite bank at a point 20 m, from the point
+opposite to the starting point. The breadth of the river is equal to _____. √2 = 1.414
+(1) 12.12 m
+(2) 14.14 m
+(3) 16.16 m
+(4) 18.18 m
+UNIT – 7 : MENSURATION
+1) The curved surface area of a right circular cone of height 15 cm and base diameter 16 cm is
+(1) 60} Sq.cm
+(2) 66} Sq.cm
+(3) 120} Sq.cm
+(4) 136} Sq.cm
+
+2) If N denotes the total surface area of a sphereof radius r and N denotes the total surface area of a
+cylinder of base radius r and height 2r, then
+(1) N = N
+(2) N > N
+(3) N < N
+(4) N = 2N
+3) The ratio of the volumes of two spheres is 8:27. If r and R are the radii of spheres respectively, then
+ − S: S is
+(1) 1 : 2
+(2) 1 : 3
+(3) 2 : 3
+(4) 4 : 9
+4) The radius of a wire is decreased to one-third of the original. If volume remains the same, then the
+length will be increased __________ of the original.
+(1) 3 times
+(2) 6 times
+(3) 9 times
+(4) 27 times
+5) The height of a cone is 60 cm. A small cone is cut off at the top by a plane parallel to the base and its
+ s
+
+volume is XL
+(1) 45 cm
+
+the volume the original cone. The height of the smaller cone is
+(2) 30 cm
+(3) 15 cm
+(4) 20 cm
+
+6) A solid frustum is of height 8 cm. If the radii of its lower and upper ends are 3 cm and 9 cm
+respectively, then its smaller cone is
+(1) 15 cm
+(2) 12 cm
+(3) 10 cm
+(4) 17 cm
+7) A solid is hemispherical at the bottom and conical above. If the curved surface areas f the two parts
+are equal, then the ratio of its radius and the height of its conical part is
+(1) 1 : 3
+(2) 1 : √3
+(3) 1 : 1
+(4) √3 : 1
+8) The material of a cone is converted into the shape of a cylinder of equal radius. If the height of the
+cylinder is 5 cm, then height of the cone is
+(1) 10 cm
+(2) 15 cm
+(3) 18 cm
+(4) 24 cm
+*** A.Subbaraj., B.T.Asst., Govt. High School, IRUNCHIRAI, VNR DT., 9965771582 ***
+
+www.kalvikural.com
+
+www.kalvkural.com
+
+9) The curved surface area of a cylinder is 264 + and its volume is 924 +4 . The ratio of diameter to
+its height is
+(1) 3 : 7
+(2) 7 : 3
+(3) 6 : 7
+(4) 7 : 6
+10) When Karuna divided surface area of a sphere by the sphere’s volume, he got the answer as 4. What
+is the radius of the sphere?
+(1) 24 cm
+(2) 6 cm
+(3) 54 cm
+(4) 4.5 cm
+11) A spheridal steel ball is melted to make 8 new identical balls. Then the radius of each new ball is
+how much times the radius of the original ball?
+
+
+
+
+(1)
+(2)
+(3)
+(4)
+4
+
+L
+
+M
+
+12) A semicircular thin sheet of a metal of diameter 28 cm is bent and an open conical cup is made.
+What is the capacity of the cup?
+<<<
+U<<
+<UM
+ √3 Cu.cm (2) 300√3 Cu.cm
+(3)   √3 Cu.cm (4) 
+ √3 Cu.cm
+(1) 
+4
+
+4
+
+4
+
+13) A cone of height 9 cm with diameter of its base 18 cm is carved out from a wooden solid sphere of
+radius 9 cm. The percentage of wood wasted is
+(1) 45%
+(2) 56%
+(3) 67%
+(4) 75%
+14) A cylinder having radius 1 m and height 5 m is completely filled with milk. In how many conical
+flasks can this milk be filled if the flask radius and height is 50 cm each?
+(1) 50
+(2) 500
+(3) 120
+(4) 160
+15) A floating boat having a length 3 m and breadth 2 m is floating on a lake. The boat sinks by 1 cm
+whdn a man gets into it. The mass of the man is (density of wated is 1000 kg/+4 )
+(1) 50 Kgs
+
+(2) 60 Kgs
+
+(3) 70 Kgs
+
+(4) 80 Kgs
+
+UNIT – 8 : STATISTICS AND PROBABILITY
+1) The range of first 10 prime numbers is
+(1) 9
+(2) 20
+
+(3) 27
+
+(4) 5
+
+2) If the smallest value and co-efficient of range of a data are 25 and 0.5 respectively. Then the largest
+value is
+(1) 25
+(2) 75
+(3) 100
+(4) 12.5
+3) If the observations 1, 2, 3, . . . , 50 have the variance  and the observations 51, 52, 53, . . . , 100
+
+have the variance  then  is
+(1)
+
+
+
+(2) 1
+
+(3)
+
+
+
+4) If the standard deviation of a variable  is 4 and if % =
+(1) 4
+(2) 3.5
+(3) 3
+
+(4) 0
+
+4?1
+L
+
+, then the standard deviation of % is
+(4) 2.5
+
+5) If the data is multiplied by 4, then the corresponding variance is get multiplied by
+(1) 4
+(2) 16
+(3) 2
+(4) None
+6) If the co-efficient of variation and standard deviation of a data are 35% and 7.7% respectively then
+the mean is
+(1) 20
+(2) 30
+(3) 25
+(4) 22
+7) The batsman A is more consistent than batsman B if
+(1) C.V of A > C.V of B
+2) C.V of A < C.V of B
+(3) C.V of A = C.V of B
+
+4) C.V of A ≥ C.V of B
+
+8) If an evem occurs surely, then its probability is
+
+(1) 1
+(2) 0
+(3)
+
+4
+
+(4) L
+
+9) A letter is selected at random from the word ‘PROBABILITY’. The probability that it is not a vowel
+is
+L
+U
+4
+X
+(1) 
+(2) 
+(3) 
+(4) 
+*** A.Subbaraj., B.T.Asst., Govt. High School, IRUNCHIRAI, VNR DT., 9965771582 ***
+
+www.kalvikural.com
+
+www.kalvkural.com
+10) In a competition containing two events A and B, the probability of winning the events A and B are
+
+
+
+
+
+4
+
+and respectively and the probability of winning both the events is
+. The probability of winning
+L
+
+only one event is
+
+1
+
+U
+(2)
+(3)
+(4)
+(1)
+
+
+
+
+LL
+
+0
+
+0
+
+0
+
+0
+
+0
+
+11) A number  is chosen at random from - 4, - 3, - 2, - 1, 0, 1, 2, 3, 4. The probability that || ≤ 3 is
+4
+L
+U
+(1)
+(2)
+(3)
+(4)
+12) If the probability of non-happening of an event is q, then the probability of happening of the event is
+[
+(1) 1 − R
+(2) R
+(3)
+(4) 2R
+13) In one thousand lottery tickets, there are 50 prizes to be given. The probability of Mani winning a
+prize who bought one ticket is
+
+
+
+
+(1) 1<
+(2) <<
+(3) <<<
+(4) <
+14) When three coins are tossed, the probability of getting the same face on all the three coin is
+
+
+4
+
+(1) M
+(2) L
+(3) M
+(4) 4
+15) A box contains some milk chocolates and some coco chocolates and there are 60 chocolates in the
+box. If the probability of taking a milk chocolate is 4 then the number of coco chocolates is
+(1) 40
+(2) 50
+(3) 20
+(4) 30
+
+1
+1
+
+1
+2
+
+1
+3
+
+2
+1
+
+3
+2
+
+2
+1
+
+3
+1
+
+2
+3
+
+3
+2
+
+4
+4
+
+4
+2
+
+4
+2
+
+5
+2
+
+5
+3
+
+ANSWERS
+UNIT - 1 : RELATIONS AND FUNCTIONS
+5
+6
+7
+8
+9
+10
+11
+12
+2
+2
+1
+3
+2
+4
+4
+1
+
+13
+2
+
+UNIT - II : NUMBERS AND SEQUENCES
+6
+7
+8
+9
+10 11 12 13 14
+1
+4
+3
+2
+3
+1
+1
+3
+3
+
+15
+3
+
+6
+1
+
+7
+2
+
+UNIT - III : ALGEBRA
+8
+9 10 11 12 13
+1
+2
+3
+1
+1
+3
+
+14
+2
+
+UNIT - IV : GEOMETRY
+6
+7
+8
+9
+10
+1
+2
+3
+1
+2
+
+15
+4
+
+14
+2
+
+16
+2
+
+15
+2
+
+17
+1
+
+18
+3
+
+16 17
+4 1
+
+18
+1,3
+
+19 20
+1 3
+
+1
+2
+
+2
+3
+
+3
+3
+
+4
+3
+
+5
+4
+
+11
+1
+
+12
+3
+
+13
+3
+
+14
+2
+
+15
+1
+
+1
+3
+
+2
+3
+
+3
+1
+
+4
+4
+
+UNIT - V : COORDINATE GEOMETRY
+5
+6
+7
+8
+9
+10
+11
+4
+3
+1
+2
+1
+4
+4
+
+12
+2
+
+13
+4
+
+14
+3
+
+15
+3
+
+1
+3
+
+2
+4
+
+3
+2
+
+4
+1
+
+5
+2
+
+UNIT - VI : TRIGONOMETRY
+6
+7
+8
+9
+10
+11
+2
+3
+4
+3
+4
+2
+
+12
+1
+
+13
+3
+
+14
+1
+
+15
+2
+
+1
+4
+
+2
+3
+
+3
+1
+
+4
+3
+
+5
+3
+
+UNIT - VII : MENSURATION
+6
+7
+8
+9
+10
+3
+2
+2
+2
+4
+
+12
+4
+
+13
+4
+
+14
+3
+
+15
+2
+
+3
+2
+
+UNIT - VIII : STATISTICS AND PROBABILITY
+4
+5
+6
+7
+8
+9
+10
+11
+12
+3
+2
+4
+2
+1
+2
+2
+4
+1
+
+13
+4
+
+14
+2
+
+15
+3
+
+1
+3
+
+2
+2
+
+11
+3
+
+*** A.Subbaraj., B.T.Asst., Govt. High School, IRUNCHIRAI, VNR DT., 9965771582 ***
+
+www.kalvikural.com
+
+
